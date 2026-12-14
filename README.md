@@ -1,19 +1,14 @@
-# JAMIA LaTeX paper template
+# Schizophrenia taxonomy manuscript draft
 
-The American Medical Informatics Association (JAMIA) paper basic template, inspired by [the LaTeX template of AMIA](https://github.com/emir-munoz/amia-paper-template) for the same reasons.
+- `main.tex`: 12-point, double-spaced research manuscript with a 215-word structured abstract and four main tables.
+- `supplementary.tex`: full taxonomy, judging rubrics and 20-report inventory.
+- `combined.tex`: main manuscript followed by all appendices for convenient course review.
+- `citation.bib`: bibliography records for future editing; compilation currently uses `references.tex`, so no BibTeX step is required.
 
-## Usage
-1. You can upload the template to [Overleaf](https://www.overleaf.com/) after downloading it. 
-**OR**, after Forking the repository, click “New Project” and “Import from GitHub” in Overleaf.
+Select `main.tex`, `combined.tex` or `supplementary.tex` as the Overleaf main document. Compile using pdfLaTeX. Tables, node definitions and text remain editable. The supplied 8-point, two-column visual template is a publication-look example; the draft instead follows JAMIA's current double-spaced submission instructions.
 
-2. Go to Menu, change Compiler from `pdfLaTeX` to `XeLaTeX`
+The main prose is approximately 4,000 words. Counts exclude abstract, table contents, references and supplement. Complete author affiliation/contact details and confirm funding, competing interests and contribution statements before submission. The manuscript transparently reports conversational LLM construction and separate API judging. It does not claim expert validation or successful automatic annotation.
 
-## Bibliography
-This template uses `vancouver`.
+Latest C results compare HPO-only with HPO plus additions. The old local-only C scores are excluded. Descriptive union coverage is reported separately from paired annotation-quality judgments.
 
-## Example
-The complete example is in the `build` folder.
-
-<p align="center">
-  <img src="./img/example.png" width="1000">
-</p>
+The compiled preview supplied with the draft is rendered from the matching Word version. Local TeX compilation was unavailable because the Tectonic bundle was not cached. Overleaf compilation still requires confirmation. No hashes, credentials or raw API request logs are included.

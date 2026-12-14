@@ -1,141 +1,47 @@
-\documentclass[twocolumn, 8pt]{article}
-
-\usepackage{lipsum}
-\usepackage{JAMIA}
-
-\title{My Cool Title Here}
-\author[1, 2]{Author One, MD}
-\author[2]{Author Two, PhD}
-\author[1]{Author Three, PhD}
-\affil[1]{Institution One, Country;}
-\affil[2]{Institution Two, Country}
-\date{}
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{setspace,longtable,booktabs,array,amsmath}
+\usepackage[hidelinks]{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\doublespacing
 
 \begin{document}
-
-% make title and abstract
-%==============================
-\par\noindent\rule[-7pt]{15.5cm}{0.2em}
-\begin{strip}
-    \begin{minipage}{.88\textwidth}
-        \maketitle
-        \small
-        \abstractSection
-        {This is a cool work. Cool works must be accepted. So, accept this work.} % Objective
-        {} % Materials and Methods
-        {} % Results
-        {} % Discussion
-        {} % Conclusion
-        {deep learning, machine learning} % Key words
-        
-        \par\noindent\rule[-7pt]{15.5cm}{0.2em}
-        \hspace{2cm}
-    \end{minipage}
-\end{strip}
-%==============================
-
-
-% Introduction
-%==============================
-\section*{Introduction}
-
-\begin{figure*}
-    \centering
-    \setlength{\abovecaptionskip}{0pt}
-    % \includegraphics[width=0.9\textwidth, trim=1.7cm 7cm 8.5cm 2cm, clip]{img/figure1.pdf} % Could crop PDF
-    \includegraphics[width=0.4\textwidth]{img/example.png}
-    \caption{This is a image.}
-    \label{fig::local_pred_model}
-\end{figure*}
-
-\lipsum[3-8] \cite{he2016deep} \textcolor{red}{\textbf{CITE HERE!}}
-%==============================
-
-\begin{table*}[hbt!]
-\setlength{\abovecaptionskip}{5pt}
-\caption{This is Table 1.}
-\label{tab::conv}
-\centering
-% \resizebox{\textwidth}{!}{
-\resizebox{13cm}{!}{
-    \begin{tabular}{lccccccc}
-        \toprule
-        & \multicolumn{7}{c}{\textbf{Table}} \\
-        \cline{2-8}
-        & \textbf{Table} & \textbf{Table} & \textbf{Table} & \textbf{Table} & \textbf{Table} & \textbf{Table} & \textbf{Table}\\
-        \midrule
-        \textbf{Table*} &&&&&& \\
-        \quad \# Within 6 Table &  &  &  &  &  &  & \\
-        \quad \# Within 12 Table &  &  &  &  &  &  & \\
-        \cline{1-8}
-        \# Average Table &  &  &  &  &  &  & \\
-        \cline{1-8}
-        \multicolumn{8}{l}{\small \quad*Table: table table}\\
-    \end{tabular}
-}
-\end{table*}
-
-\begin{table*}[hbt!]
-\setlength{\abovecaptionskip}{5pt}
-\caption{This is Table 2.}
-\centering
-\resizebox{13cm}{!}{
-\begin{tabular}{cccccc}
-    \toprule
-    \textbf{Table} & \textbf{Table} & \textbf{Within 6 Table} & \textbf{Within 12 Table} & \textbf{Within 24 Table} & \textbf{No Table} \\ 
-    \midrule
-    \multirow{4}{*}{\textbf{Big Table}}   
-        & Table &  &  &  &  \\
-        & Table &  &  &  &  \\
-        & Table &  &  &  &  \\
-        & Table &  &  &  &  \\
-    \cline{1-6}
-\end{tabular}
-}
-\label{tab::reuslt}
-\end{table*}
-
-% Materials and Methods
-%==============================
-\section*{Materials and Methods}
-\subsection*{Study overview}
-
-\lipsum[3-9]
-%==============================
-
-% Results
-%==============================
-\section*{Results}
-
-\lipsum[3] \textbf{Table \ref{tab::conv}}
-
-\textbf{Table \ref{tab::reuslt}} \lipsum[4]
-%==============================
-
-% Discussion
-%==============================
-\section*{Discussion}
-
-\lipsum[3-6]
-%==============================
-
-% Conclusion
-%==============================
-\section*{Conclusion}
-
-\lipsum[3-4]
-%==============================
-
-% Funding
-%==============================
-\section*{Funding}
-\lipsum[3-4]
-%==============================
-
-% Reference
-%==============================
-\bibliographystyle{vancouver}
-{\footnotesize \bibliography{citation}}
-%==============================
-
-\end{document} 
+\begin{titlepage}
+{\Large\bfseries A Guideline Driven Taxonomy of Positive and Negative Symptoms in Schizophrenia\par}
+\vspace{1cm}
+Michelle Dai
+\par BINF G4003 course project
+\par Author affiliation, degree and correspondence details: to be completed before submission.
+\par Main text: 3901 words excluding headings, tables, abstract and references.
+\par Abstract: 215 words.
+\par Keywords: Schizophrenia; Phenotype; Ontologies; Natural Language Processing; Large Language Models
+\end{titlepage}
+\section*{ABSTRACT}
+\textbf{Objective:} To develop a guideline-driven, Human Phenotype Ontology (HPO)-aligned taxonomy for encoding positive and negative symptoms in schizophrenia narratives and evaluate representation coverage and annotation fidelity.\par
+\textbf{Materials and Methods:} We screened concepts from clinical guidance and diagnostic descriptions, aligned retained targets with a frozen HPO release, and constructed a source-guided hierarchy inspired by DISTILL. We analyzed 20 published reports and used two large language model (LLM) judges to assess 10 definitions, 10 relations and paired HPO-only versus HPO-plus-local annotations for 10 paragraphs.\par
+\textbf{Results:} Screening retained 61 of 201 review entries. The representation contained 78 defined nodes and 75 candidate subtype links across five levels. Twenty-five clinical concepts had direct/close HPO alignments. Among 144 positive/negative-related findings, descriptive full-mapping coverage increased from 67.4\% to 85.4\%. Both judges completed all evaluations. GPT rated local additions lower for evidence support and specificity but higher for context and information preservation; Claude showed opposite mean directions.\par
+\textbf{Discussion:} Descriptive union coverage and annotation quality measured different properties. Local concepts complemented selected HPO mappings, but additive annotations introduced redundancy and unsupported specificity. Judge disagreement, selected samples and absence of independent clinical adjudication limit validity claims.\par
+\textbf{Conclusion:} The taxonomy provides a reviewable representation of clinical symptom distinctions. Coverage gains did not establish consistent annotation-quality improvement. Independent adjudication and evaluation of an integrated annotation policy are needed.\par
+\clearpage
+\input{body}
+\section*{ACKNOWLEDGMENTS}
+This work was prepared as a BINF G4003 course project. Additional acknowledgments require author confirmation.
+\section*{COMPETING INTERESTS}
+Declaration to be completed by the author before submission.
+\section*{FUNDING}
+Funding statement to be confirmed by the author before submission.
+\section*{AUTHOR CONTRIBUTIONS}
+Author contribution statement to be confirmed before submission. LLM assistance is disclosed separately and does not confer authorship.
+\section*{DATA AVAILABILITY}
+The accompanying supplement lists the taxonomy, definitions, provenance and typed links. Case evidence derives from the publications listed in Appendix C. Evaluation inputs and outputs are maintained locally; a public archival location and redistribution permissions have not been established.
+\section*{ETHICS STATEMENT}
+This analysis reused published case narratives and did not recruit participants or access private clinical records. No institutional ethics determination is claimed.
+\section*{USE OF ARTIFICIAL INTELLIGENCE}
+Conversational LLM assistance supported concept extraction, normalization, local definitions, candidate hierarchy construction, case mapping and manuscript drafting. GPT-6.2 Sol and Claude Sonnet 5.5 provided source-based rubric judgments through separate API calls, as described in Methods. AI outputs have not received independent clinical adjudication. The author must review the draft, verify its scientific claims and references, and take responsibility for the final text. No generative artwork was used.
+\input{references}
+\section*{SUPPLEMENTARY MATERIAL}
+Appendix A contains the complete taxonomy. Appendices B and C provide judging details and the case-report inventory. Compile supplementary.tex separately for journal submission.
+\end{document}
