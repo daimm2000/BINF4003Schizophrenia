@@ -1,7 +1,12 @@
 \ProvidesPackage{JAMIA}
+\usepackage{iftex}
+\ifPDFTeX\PackageError{JAMIA}{Select XeLaTeX in Overleaf}{This template uses fontspec.}\fi
 
 \usepackage[letterpaper, margin=2cm, top=2.54cm]{geometry}
-%\usepackage{fontspec}
+\usepackage{fontspec}
+\IfFontExistsTF{Arial}{\newcommand{\JAMIASans}{\fontspec{Arial}}}{\newcommand{\JAMIASans}{\fontspec{TeX Gyre Heros}}}
+\IfFontExistsTF{Arial Bold}{\newcommand{\JAMIABold}{\fontspec{Arial Bold}}}{\newcommand{\JAMIABold}{\fontspec{TeX Gyre Heros}\bfseries}}
+\IfFontExistsTF{Gillius ADF No2 Cond}{\newcommand{\JAMIAAffil}{\fontspec{Gillius ADF No2 Cond}}}{\newcommand{\JAMIAAffil}{\fontspec{TeX Gyre Heros}}}
 \usepackage{titlesec}
 \usepackage{sectsty}
 \usepackage{xcolor}
@@ -35,20 +40,20 @@
     \thispagestyle{empty}
     \bgroup\setlength{\parindent}{0pt}
     \begin{flushleft}
-        \LARGE{\fontspec{Arial Bold}\@title}
+        \LARGE{\JAMIABold\@title}
 
         \renewcommand{\Authfont}{\large\bfseries}
-        \renewcommand{\Affilfont}{\normalsize\normalfont\fontspec{Gillius ADF No2 Cond}}
+        \renewcommand{\Affilfont}{\normalsize\normalfont\JAMIAAffil}
         \setlength{\affilsep}{0.4cm}
         \vspace{0.4cm}
-        {\fontspec{Arial}\@author}
+        {\JAMIASans\@author}
 
     \end{flushleft}\egroup
 }
 
 \renewcommand\AB@affilsepx{\vspace{-0.3cm},  \protect\Affilfont} % make affil as a line
-\renewcommand\AB@authnote[1]{\textsuperscript{\fontspec{Arial}#1}} % change the font style for number
-\renewcommand\AB@affilnote[1]{\textsuperscript{\fontspec{Gillius ADF No2 Cond}#1}} % change the font style for number
+\renewcommand\AB@authnote[1]{\textsuperscript{\JAMIASans#1}} % change the font style for number
+\renewcommand\AB@affilnote[1]{\textsuperscript{\JAMIAAffil#1}} % change the font style for number
 \makeatother
 %==============================
 
@@ -57,7 +62,7 @@
 %==============================
 % Abstract
 \newcommand{\abstractSection}[6]{%
-    {\fontspec{Arial}
+    {\JAMIASans
     \begin{spacing}{1.5}
         \noindent\textbf{ABSTRACT}
     \end{spacing}
@@ -82,12 +87,12 @@
     \ifodd\value{page}
         \textsf{\textbf{\thepage}}
     \else
-        \footnotesize\textsf{\textit{Journal of the American Medical Informatics Association,} 2024, Vol. xx, No. x}
+        \footnotesize\textsf{\textit{Schizophrenia taxonomy | BINF G4003 course manuscript}}
 \fi}
 
 \fancyhead[R]{
     \ifodd\value{page}
-        \footnotesize\textsf{\textit{Journal of the American Medical Informatics Association,} 2024, Vol. xx, No. x}
+        \footnotesize\textsf{\textit{Schizophrenia taxonomy | BINF G4003 course manuscript}}
     \else
         \textsf{\textbf{\thepage}}
 \fi}
@@ -108,8 +113,8 @@
 
 %==============================
 % Section, subsection, subsubsection
-\allsectionsfont{\fontspec{Arial}\fontsize{12}{13}\selectfont\MakeUppercase} % font style, size, uppercase
-\subsectionfont{\fontspec{Arial}\mdseries\fontsize{10}{12}\selectfont}
+\allsectionsfont{\JAMIASans\fontsize{12}{13}\selectfont\MakeUppercase} % font style, size, uppercase
+\subsectionfont{\JAMIASans\mdseries\fontsize{10}{12}\selectfont}
 \subsubsectionfont{\fontsize{9}{11}\selectfont}
 %==============================
 

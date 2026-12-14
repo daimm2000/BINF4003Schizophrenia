@@ -1,14 +1,21 @@
-# Schizophrenia taxonomy manuscript draft
+# JAMIA template version
 
-- `main.tex`: 12-point, double-spaced research manuscript with a 215-word structured abstract and four main tables.
-- `supplementary.tex`: full taxonomy, judging rubrics and 20-report inventory.
-- `combined.tex`: main manuscript followed by all appendices for convenient course review.
-- `citation.bib`: bibliography records for future editing; compilation currently uses `references.tex`, so no BibTeX step is required.
+Adapted from JinqianPan/JAMIA-paper-template. Main scientific text and all reported numerical results are unchanged.
 
-Select `main.tex`, `combined.tex` or `supplementary.tex` as the Overleaf main document. Compile using pdfLaTeX. Tables, node definitions and text remain editable. The supplied 8-point, two-column visual template is a publication-look example; the draft instead follows JAMIA's current double-spaced submission instructions.
+## Overleaf
+1. Upload this folder's files (or import the source ZIP).
+2. Select **XeLaTeX** as compiler. This is required by the template's fontspec package.
+3. Choose `main.tex` for the two-column manuscript or `combined.tex` for the manuscript followed by the full single-column appendices.
+4. Recompile; Overleaf runs BibTeX for the Vancouver bibliography automatically.
 
-The main prose is approximately 4,000 words. Counts exclude abstract, table contents, references and supplement. Complete author affiliation/contact details and confirm funding, competing interests and contribution statements before submission. The manuscript transparently reports conversational LLM construction and separate API judging. It does not claim expert validation or successful automatic annotation.
+`submission_main.tex` and `submission_combined.tex` preserve the earlier double-spaced submission layout; they use `submission_body.tex`. `supplementary.tex` remains available separately.
 
-Latest C results compare HPO-only with HPO plus additions. The old local-only C scores are excluded. Descriptive union coverage is reported separately from paired annotation-quality judgments.
+## Template adaptations
+- Full-width title and structured abstract; two-column main text; four full-width table floats.
+- Template sans-serif title/headings and superscript numeric citations; Vancouver bibliography generated from citation.bib.
+- XeLaTeX font fallbacks preserve compilation when Arial or Gillius fonts are unavailable.
+- Accurate course-manuscript running header replaces the template's fictitious journal volume/issue/year.
+- Standard article uses 10-point type. The original template's 8pt option is unsupported by the article class and falls back to 10pt.
+- Complete author affiliation/contact details and declarations still require confirmation before journal submission.
 
-The compiled preview supplied with the draft is rendered from the matching Word version. Local TeX compilation was unavailable because the Tectonic bundle was not cached. Overleaf compilation still requires confirmation. No hashes, credentials or raw API request logs are included.
+Local TeX compilation could not be completed: the required TeX bundle is not cached and the environment cannot resolve the download host. This source version has been checked for input references, matching environments, preservation of text/numbers and two-column compatibility; visual PDF verification remains pending in Overleaf. Existing Word/PDF files in the repository show the earlier single-column submission layout.

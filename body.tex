@@ -64,11 +64,15 @@ The representation contained 78 nodes: 61 clinical concepts, 15 proposed interme
 
 The distinction between alogia and reduced speech quantity illustrates the representation strategy. The local indicator preserves reduced verbal output without requiring the complete domain construct. HPO Poor speech was an insufficient-evidence candidate for alogia because the frozen entry lacked a definition establishing the intended quantity/elaboration meaning. In contrast, auditory hallucination had a direct HPO alignment. Local definition writing therefore served both existing alignments and additional distinctions; it did not amount to defining 78 novel symptoms.
 
-\begin{center}\small\singlespacing
-\textbf{Table 1. Clinical screening, candidate alignment and representation structure}
-\begin{longtable}{p{0.665\linewidth}p{0.235\linewidth}}
+\begin{table*}[!t]
+\centering\small\singlespacing
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+\caption{Clinical screening, candidate alignment and representation structure}
+\label{tab:results1}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.665\textwidth@{}}
+p{0.235\linewidth}}
 \toprule
-\textbf{Measure} & \textbf{Count}\\\midrule\endhead
+\textbf{Measure} & \textbf{Count}\\\midrule
 Source-concept occurrences / integrated entries & 242 / 201\\
 Screening: retained / outside scope / context / deferred & 61 / 45 / 35 / 60\\
 HPO alignments: direct / close & 12 / 13\\
@@ -78,24 +82,28 @@ Nodes: clinical / intermediate / clinical grouping & 61 / 15 / 2\\
 Retained is\_a / has\_indicator / member\_of links & 75 / 11 / 10\\
 Rejected candidate links & 9\\
 Maximum levels including root / is\_a edge depth & 5 / 4\\
-\bottomrule\end{longtable}
-Alignment directions describe the HPO candidate relative to the clinical target. Counts describe candidate judgments. Intermediate and grouping nodes are not additional symptom matching targets.
-\end{center}
+\bottomrule\end{tabular*}
+\par\vspace{3pt}\begin{minipage}{\textwidth}\footnotesize Alignment directions describe the HPO candidate relative to the clinical target. Counts describe candidate judgments. Intermediate and grouping nodes are not additional symptom matching targets.\end{minipage}
+\end{table*}
 \subsection*{Coverage of the 20-report corpus}
 The ledger contained 326 evidence records: 221 reported, 59 historical, 34 explicitly absent and 12 uncertain. The affirmed/historical denominator was 280, including 144 positive/negative-related records. Within that primary scope, HPO provided 97 full correspondences (67.4\%), and the descriptive union provided 123 (85.4\%), an increase of 26 records or 18.1 percentage points (Table 2). Across all 280 eligible records, full coverage increased from 181 (64.6\%) to 207 (73.9\%), a 9.3-point difference. Selected HPO candidates involved 45 distinct identifiers within the primary scope and 87 across all affirmed/historical records.
 
 These totals are pooled evidence-record proportions, not averages of publication percentages or counts of independent patients. The extension retained HPO coverage for out-of-scope findings rather than requiring every finding to map to a local concept. The union cannot decrease under its scoring rule. Its higher coverage therefore demonstrates complementarity of the existing candidate judgments, while leaving extraction completeness, mapping correctness and candidate-search misses open to review.
 
-\begin{center}\small\singlespacing
-\textbf{Table 2. Descriptive full-mapping coverage across 20 published reports}
-\begin{longtable}{p{0.291\linewidth}p{0.111\linewidth}p{0.159\linewidth}p{0.159\linewidth}p{0.18\linewidth}}
+\begin{table*}[!t]
+\centering\small\singlespacing
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+\caption{Descriptive full-mapping coverage across 20 published reports}
+\label{tab:results2}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.291\textwidth@{}}
+p{0.111\linewidth}p{0.159\linewidth}p{0.159\linewidth}p{0.18\linewidth}}
 \toprule
-\textbf{Evidence scope} & \textbf{Eligible records} & \textbf{HPO-only full} & \textbf{Union full} & \textbf{Gain (pp)}\\\midrule\endhead
+\textbf{Evidence scope} & \textbf{Eligible records} & \textbf{HPO-only full} & \textbf{Union full} & \textbf{Gain (pp)}\\\midrule
 Positive/negative-related & 144 & 97 (67.4\%) & 123 (85.4\%) & 18.1\\
 All reported/historical findings & 280 & 181 (64.6\%) & 207 (73.9\%) & 9.3\\
-\bottomrule\end{longtable}
-Union uses the better existing HPO/local grade per record. It is descriptive complementarity, not an evaluated automatic selection policy, precision, recall or accuracy. Explicitly absent and uncertain records are excluded from these denominators. pp, percentage points.
-\end{center}
+\bottomrule\end{tabular*}
+\par\vspace{3pt}\begin{minipage}{\textwidth}\footnotesize Union uses the better existing HPO/local grade per record. It is descriptive complementarity, not an evaluated automatic selection policy, precision, recall or accuracy. Explicitly absent and uncertain records are excluded from these denominators. pp, percentage points.\end{minipage}
+\end{table*}
 \subsection*{Definition and relationship judgments}
 Both models completed the definition and relationship samples. For definitions, GPT mean scores were 3.78 for source fidelity, 3.70 for boundary clarity and 3.60 for operational clarity. Claude means were 3.70, 2.90 and 3.00, respectively (Table 3). GPT abstained on one source-fidelity judgment, leaving nine numeric scores for that criterion. All other definition means used ten scores. Claude assigned operational clarity a score of three for every definition. Exact inter-model agreement was 7/29 numeric criterion pairs, whereas 27/29 differed by no more than one point.
 
@@ -103,11 +111,15 @@ Among retained relationships, subsumption means were 4.00 for GPT and 4.25 for C
 
 Across relationship criteria, the models agreed exactly on 3/24 numeric pairs and within one point on 16/24. Linear-weighted kappa was 0.219 for relationships and -0.015 for definitions. Nonapplicable relationship criteria and the single definition abstention were excluded. The low agreement estimates should be interpreted alongside the small selected samples and differences in how the models used the score scale, rather than treated as population-level reliability estimates.
 
-\begin{center}\small\singlespacing
-\textbf{Table 3. Definition and relation judgments: mean score (assessed n)}
-\begin{longtable}{p{0.18\linewidth}p{0.318\linewidth}p{0.201\linewidth}p{0.201\linewidth}}
+\begin{table*}[!t]
+\centering\small\singlespacing
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+\caption{Definition and relation judgments: mean score (assessed n)}
+\label{tab:results3}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.18\textwidth@{}}
+p{0.318\linewidth}p{0.201\linewidth}p{0.201\linewidth}}
 \toprule
-\textbf{Sample} & \textbf{Criterion} & \textbf{GPT-6.2 Sol} & \textbf{Claude Sonnet 5.5}\\\midrule\endhead
+\textbf{Sample} & \textbf{Criterion} & \textbf{GPT-6.2 Sol} & \textbf{Claude Sonnet 5.5}\\\midrule
 Definitions & A1 Source fidelity & 3.78 (9) & 3.70 (10)\\
 Definitions & A2 Boundary clarity & 3.70 (10) & 2.90 (10)\\
 Definitions & A3 Operational clarity & 3.60 (10) & 3.00 (10)\\
@@ -117,9 +129,9 @@ Retained links & B3 Placement & 3.50 (4) & 4.00 (4)\\
 Challenge links & B1 Subsumption & 1.00 (3) & 3.00 (3)\\
 Challenge links & B2 Relation type & 1.33 (3) & 3.33 (3)\\
 Challenge links & B3 Placement & 3.67 (3) & 3.33 (3)\\
-\bottomrule\end{longtable}
-Scores range from 1 to 5. B1/B3 apply only to is\_a links. Challenge links are rejected proposals, not retained hierarchy edges. Placement scores cannot establish the validity of a relation.
-\end{center}
+\bottomrule\end{tabular*}
+\par\vspace{3pt}\begin{minipage}{\textwidth}\footnotesize Scores range from 1 to 5. B1/B3 apply only to is\_a links. Challenge links are rejected proposals, not retained hierarchy edges. Placement scores cannot establish the validity of a relation.\end{minipage}
+\end{table*}
 \subsection*{Revised HPO-plus-extension comparison}
 Both models completed all 20 revised C submissions. Six paragraph pairs received 12 additional candidate annotations in total; four pairs had identical baseline and extended submissions. Each criterion had ten numeric scores per condition and model. GPT rated the extended condition lower for evidence support and specificity, with mean paired differences of -0.60 and -0.50, but higher for context fidelity and information preservation, with differences of +0.30 and +0.20. Claude showed the opposite directions: +0.10, +0.20, -0.10 and -0.20 (Table 4). No criterion showed the same direction of mean improvement in both judges.
 
@@ -127,11 +139,15 @@ For GPT evidence support, eight pairs tied and two favored baseline; for Claude,
 
 Across the 20 revised submissions, criterion-specific exact inter-model agreement ranged from 15\% to 50\%, while agreement within one point ranged from 70\% to 90\%. Linear-weighted kappa ranged from 0.014 for information preservation to 0.245 for evidence support. These values summarize paired scores on the same submissions and should not be confused with extension-minus-baseline differences. Complete raw rationales and paragraph identifiers remain available for examining individual disagreements.
 
-\begin{center}\small\singlespacing
-\textbf{Table 4. Revised paired case-annotation judgments}
-\begin{longtable}{p{0.111\linewidth}p{0.097\linewidth}p{0.152\linewidth}p{0.166\linewidth}p{0.152\linewidth}p{0.222\linewidth}}
+\begin{table*}[!t]
+\centering\small\singlespacing
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+\caption{Revised paired case-annotation judgments}
+\label{tab:results4}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.111\textwidth@{}}
+p{0.097\linewidth}p{0.152\linewidth}p{0.166\linewidth}p{0.152\linewidth}p{0.222\linewidth}}
 \toprule
-\textbf{Judge} & \textbf{Criterion} & \textbf{HPO only} & \textbf{HPO + local} & \textbf{Paired delta} & \textbf{Higher/tie/lower}\\\midrule\endhead
+\textbf{Judge} & \textbf{Criterion} & \textbf{HPO only} & \textbf{HPO + local} & \textbf{Paired delta} & \textbf{Higher/tie/lower}\\\midrule
 GPT & C1 & 3.20 & 2.60 & -0.60 & 0/8/2\\
 GPT & C2 & 2.50 & 2.00 & -0.50 & 0/6/4\\
 GPT & C3 & 3.10 & 3.40 & +0.30 & 3/6/1\\
@@ -140,9 +156,9 @@ Claude & C1 & 2.80 & 2.90 & +0.10 & 1/9/0\\
 Claude & C2 & 2.80 & 3.00 & +0.20 & 2/8/0\\
 Claude & C3 & 3.50 & 3.40 & -0.10 & 1/7/2\\
 Claude & C4 & 2.90 & 2.70 & -0.20 & 0/8/2\\
-\bottomrule\end{longtable}
-n=10 per condition and criterion. Delta is extension minus baseline. C1, evidence support; C2, specificity; C3, context fidelity; C4, information preservation. Six pairs contain additions; four are identical submissions. All numeric-pair medians of the paired difference are zero.
-\end{center}
+\bottomrule\end{tabular*}
+\par\vspace{3pt}\begin{minipage}{\textwidth}\footnotesize n=10 per condition and criterion. Delta is extension minus baseline. C1, evidence support; C2, specificity; C3, context fidelity; C4, information preservation. Six pairs contain additions; four are identical submissions. All numeric-pair medians of the paired difference are zero.\end{minipage}
+\end{table*}
 \section*{DISCUSSION}
 \subsection*{Representation coverage and annotation fidelity}
 The study produced a source-linked symptom representation and showed why representation coverage and annotation fidelity require separate evaluation. The local concepts increased descriptive union coverage, particularly within the intended positive/negative scope. However, the revised paired experiment did not establish a consistent quality advantage over HPO-only annotations. A vocabulary can offer an adequate concept while a submitted annotation still chooses it incorrectly, adds unsupported detail or mishandles time. The results therefore support further investigation of useful clinical distinctions, not an unconditional claim that adding local concepts improves annotation.
