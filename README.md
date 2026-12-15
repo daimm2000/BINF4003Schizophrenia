@@ -1,21 +1,7 @@
-# JAMIA template version
+# A Guideline-Driven Taxonomy of Positive and Negative Symptoms in Schizophrenia
 
-Adapted from JinqianPan/JAMIA-paper-template. Main scientific text and all reported numerical results are unchanged.
+Michelle Dai | BINF G4003
 
-## Overleaf
-1. Upload this folder's files (or import the source ZIP).
-2. Select **XeLaTeX** as compiler. This is required by the template's fontspec package.
-3. Choose `main.tex` for the two-column manuscript or `combined.tex` for the manuscript followed by the full single-column appendices.
-4. Recompile; Overleaf runs BibTeX for the Vancouver bibliography automatically.
+Compile main.tex or combined.tex with XeLaTeX twice. The combined manuscript includes all three appendices. Use supplementary.tex for the separate supplement. The submission files use double spacing. All targets share body.tex and references.tex. The two-column layout adapts JinqianPan/JAMIA-paper-template.
 
-`submission_main.tex` and `submission_combined.tex` preserve the earlier double-spaced submission layout; they use `submission_body.tex`. `supplementary.tex` remains available separately.
-
-## Template adaptations
-- Full-width title and structured abstract; two-column main text; four full-width table floats.
-- Template sans-serif title/headings and superscript numeric citations; Vancouver bibliography generated from citation.bib.
-- XeLaTeX font fallbacks preserve compilation when Arial or Gillius fonts are unavailable.
-- Accurate course-manuscript running header replaces the template's fictitious journal volume/issue/year.
-- Standard article uses 10-point type. The original template's 8pt option is unsupported by the article class and falls back to 10pt.
-- Complete author affiliation/contact details and declarations still require confirmation before journal submission.
-
-Local TeX compilation could not be completed: the required TeX bundle is not cached and the environment cannot resolve the download host. This source version has been checked for input references, matching environments, preservation of text/numbers and two-column compatibility; visual PDF verification remains pending in Overleaf. Existing Word/PDF files in the repository show the earlier single-column submission layout.
+The documents folder contains reading copies. The taxonomy folder contains 106 nodes, 230 relationships, 92 HPO comparisons and a source key. The nearest candidate is not necessarily suitable for coding. Clinical adjudication is pending.

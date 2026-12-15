@@ -10,37 +10,59 @@
 
 \begin{document}
 \begin{titlepage}
-{\Large\bfseries A Guideline Driven Taxonomy of Positive and Negative Symptoms in Schizophrenia\par}
+{\Large\bfseries A Guideline-Driven Taxonomy of Positive and Negative Symptoms in Schizophrenia\par}
 \vspace{1cm}
 Michelle Dai
 \par BINF G4003 course project
 \par Author affiliation, degree and correspondence details: to be completed before submission.
-\par Main text: 3901 words excluding headings, tables, abstract and references.
-\par Abstract: 215 words.
-\par Keywords: Schizophrenia; Phenotype; Ontologies; Natural Language Processing; Large Language Models
+\par Keywords: Schizophrenia, positive symptoms, negative symptoms, clinical taxonomy, Human Phenotype Ontology
 \end{titlepage}
 \section*{ABSTRACT}
-\textbf{Objective:} To develop a guideline-driven, Human Phenotype Ontology (HPO)-aligned taxonomy for encoding positive and negative symptoms in schizophrenia narratives and evaluate representation coverage and annotation fidelity.\par
-\textbf{Materials and Methods:} We screened concepts from clinical guidance and diagnostic descriptions, aligned retained targets with a frozen HPO release, and constructed a source-guided hierarchy inspired by DISTILL. We analyzed 20 published reports and used two large language model (LLM) judges to assess 10 definitions, 10 relations and paired HPO-only versus HPO-plus-local annotations for 10 paragraphs.\par
-\textbf{Results:} Screening retained 61 of 201 review entries. The representation contained 78 defined nodes and 75 candidate subtype links across five levels. Twenty-five clinical concepts had direct/close HPO alignments. Among 144 positive/negative-related findings, descriptive full-mapping coverage increased from 67.4\% to 85.4\%. Both judges completed all evaluations. GPT rated local additions lower for evidence support and specificity but higher for context and information preservation; Claude showed opposite mean directions.\par
-\textbf{Discussion:} Descriptive union coverage and annotation quality measured different properties. Local concepts complemented selected HPO mappings, but additive annotations introduced redundancy and unsupported specificity. Judge disagreement, selected samples and absence of independent clinical adjudication limit validity claims.\par
-\textbf{Conclusion:} The taxonomy provides a reviewable representation of clinical symptom distinctions. Coverage gains did not establish consistent annotation-quality improvement. Independent adjudication and evaluation of an integrated annotation policy are needed.\par
+\textbf{Objective} To organize clinical findings relevant to schizophrenia and assess how well the Human Phenotype Ontology (HPO) preserves their meaning.
+
+\textbf{Materials and Methods} We extracted terms and definitions from diagnostic standards, guidelines and assessment instruments. We constructed a hierarchy independently of HPO, separating subtype relations from conditional evidence and symptom group membership. We compared clinical concepts with HPO definitions and ancestral constraints.
+
+\textbf{Results} The taxonomy contained 53 clinical phenomena, 28 conditional indicators and 11 related findings. Its 106 nodes were connected by 230 relationships. Nine of 92 clinical concepts had Exact HPO matches and 12 had Close matches (combined 22.8\%). Correspondence was higher for phenomena (30.2\%) than for indicators (14.3\%). Eight concepts qualified for direct identifier reuse. Only 10 of 110 subtype links had distinct Exact or Close endpoints, all involving hallucinations or delusions.
+
+\textbf{Discussion} Clinical role influenced the interpretation of coverage. A term could preserve an observation while omitting its clinical significance, or imply restrictions unsupported by the observation.
+
+\textbf{Conclusion} Separating findings from the evidence used to infer them makes the limits of HPO representation explicit. Independent clinical review and testing on patient narratives are needed.
 \clearpage
-\input{submission_body}
-\section*{ACKNOWLEDGMENTS}
-This work was prepared as a BINF G4003 course project. Additional acknowledgments require author confirmation.
-\section*{COMPETING INTERESTS}
-Declaration to be completed by the author before submission.
-\section*{FUNDING}
-Funding statement to be confirmed by the author before submission.
-\section*{AUTHOR CONTRIBUTIONS}
-Author contribution statement to be confirmed before submission. LLM assistance is disclosed separately and does not confer authorship.
-\section*{DATA AVAILABILITY}
-The accompanying supplement lists the taxonomy, definitions, provenance and typed links. Case evidence derives from the publications listed in Appendix C. Evaluation inputs and outputs are maintained locally; a public archival location and redistribution permissions have not been established.
-\section*{ETHICS STATEMENT}
-This analysis reused published case narratives and did not recruit participants or access private clinical records. No institutional ethics determination is claimed.
-\section*{USE OF ARTIFICIAL INTELLIGENCE}
-Conversational LLM assistance supported concept extraction, normalization, local definitions, candidate hierarchy construction, case mapping and manuscript drafting. GPT-6.2 Sol and Claude Sonnet 5.5 provided source-based rubric judgments through separate API calls, as described in Methods. AI outputs have not received independent clinical adjudication. The author must review the draft, verify its scientific claims and references, and take responsibility for the final text. No generative artwork was used.
+\input{body}
+\#\# Acknowledgments
+
+This work was prepared for BINF G4003.
+
+\#\# Competing interests
+
+Author declaration pending.
+
+\#\# Funding
+
+Author confirmation pending.
+
+\#\# Author contributions
+
+Author confirmation pending.
+
+\#\# Data availability
+
+The supplement provides definitions, relationships and concept-level mappings. Machine-readable tables accompany the manuscript. Source materials remain subject to their respective licenses.
+
+\#\# Ethics statement
+
+This terminology study used published materials and ontology entries. It involved no recruitment or access to private clinical records.
+
+\#\# Use of artificial intelligence
+
+Conversational AI assisted with extraction, definition synthesis, hierarchy construction, HPO comparisons and drafting. The proposed classifications await independent clinical adjudication.
+
+\#\# Supplementary material
+
+Appendix A lists concepts and sources, Appendix B lists relationships and Appendix C reports HPO comparisons.
 \input{references}
-\section*{SUPPLEMENTARY MATERIAL}
-Appendix A contains the complete taxonomy. Appendices B and C provide judging details and the case-report inventory. Compile supplementary.tex separately for journal submission.\clearpage\setstretch{1.15}\input{appendix_taxonomy}\input{appendix_evaluation}\input{appendix_cases}\end{document}
+\clearpage\onecolumn
+\input{appendix_taxonomy}
+\input{appendix_evaluation}
+\input{appendix_cases}
+\end{document}

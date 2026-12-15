@@ -1,251 +1,194 @@
-# A Guideline Driven Taxonomy of Positive and Negative Symptoms in Schizophrenia
+# A Guideline-Driven Taxonomy of Positive and Negative Symptoms in Schizophrenia
 
-Michelle Dai
-
-Main text: 3901 words excluding headings, tables, abstract and references. Abstract: 215 words.
+Michelle Dai | BINF G4003
 
 ## Abstract
 
-**Objective.** To develop a guideline-driven, Human Phenotype Ontology (HPO)-aligned taxonomy for encoding positive and negative symptoms in schizophrenia narratives and evaluate representation coverage and annotation fidelity.
+**Objective** To organize clinical findings relevant to schizophrenia and assess how well the Human Phenotype Ontology (HPO) preserves their meaning.
 
-**Materials and Methods.** We screened concepts from clinical guidance and diagnostic descriptions, aligned retained targets with a frozen HPO release, and constructed a source-guided hierarchy inspired by DISTILL. We analyzed 20 published reports and used two large language model (LLM) judges to assess 10 definitions, 10 relations and paired HPO-only versus HPO-plus-local annotations for 10 paragraphs.
+**Materials and Methods** We extracted terms and definitions from diagnostic standards, guidelines and assessment instruments. We constructed a hierarchy independently of HPO, separating subtype relations from conditional evidence and symptom group membership. We compared clinical concepts with HPO definitions and ancestral constraints.
 
-**Results.** Screening retained 61 of 201 review entries. The representation contained 78 defined nodes and 75 candidate subtype links across five levels. Twenty-five clinical concepts had direct/close HPO alignments. Among 144 positive/negative-related findings, descriptive full-mapping coverage increased from 67.4% to 85.4%. Both judges completed all evaluations. GPT rated local additions lower for evidence support and specificity but higher for context and information preservation; Claude showed opposite mean directions.
+**Results** The taxonomy contained 53 clinical phenomena, 28 conditional indicators and 11 related findings. Its 106 nodes were connected by 230 relationships. Nine of 92 clinical concepts had Exact HPO matches and 12 had Close matches (combined 22.8%). Correspondence was higher for phenomena (30.2%) than for indicators (14.3%). Eight concepts qualified for direct identifier reuse. Only 10 of 110 subtype links had distinct Exact or Close endpoints, all involving hallucinations or delusions.
 
-**Discussion.** Descriptive union coverage and annotation quality measured different properties. Local concepts complemented selected HPO mappings, but additive annotations introduced redundancy and unsupported specificity. Judge disagreement, selected samples and absence of independent clinical adjudication limit validity claims.
+**Discussion** Clinical role influenced the interpretation of coverage. A term could preserve an observation while omitting its clinical significance, or imply restrictions unsupported by the observation.
 
-**Conclusion.** The taxonomy provides a reviewable representation of clinical symptom distinctions. Coverage gains did not establish consistent annotation-quality improvement. Independent adjudication and evaluation of an integrated annotation policy are needed.
+**Conclusion** Separating findings from the evidence used to infer them makes the limits of HPO representation explicit. Independent clinical review and testing on patient narratives are needed.
 
-**Keywords:** Schizophrenia; Phenotype; Ontologies; Natural Language Processing; Large Language Models
+**Keywords** Schizophrenia, positive symptoms, negative symptoms, clinical taxonomy, Human Phenotype Ontology
 
-## Background and Significance
+# Background and significance
 
-Schizophrenia narratives describe perceptual experiences, beliefs, emotional expression and motivated behavior at different levels of detail. Assessment guidelines identify clinically important phenomena, but a guideline does not itself provide a reusable structure for encoding every narrative description. The Canadian assessment guideline addresses diagnostic features alongside risk, functioning and differential considerations.[1] European Psychiatric Association guidance distinguishes five negative symptom domains and identifies limitations of historical assessment items.[2] Diagnostic descriptions also specify distinctions within positive symptoms, including different hallucination modalities and experiences involving thought or agency.[3] These sources contain complementary knowledge, but their terms cannot simply be combined into an undifferentiated symptom list.
+A patient gives short answers throughout an interview. A researcher searching for reduced speech output would want to retrieve that observation. A researcher studying alogia would also want to know whether the patient had opportunities to elaborate, whether the interviewer asked only closed questions, and whether guardedness could explain the replies. Assigning both concepts from the same observation would obscure the distinction that the second researcher needs.
 
-A clinical taxonomy can organize this knowledge into defined concepts linked by justified subtype relationships. Such organization supports representation at the specificity permitted by the text: a command auditory hallucination is an auditory hallucination, whereas an unspecified hallucination cannot be assigned an auditory modality without further evidence. Related observations also require distinct meanings. Reduced social interaction concerns behavior, while asociality concerns reduced social motivation. Confusing them can add an interpretation that the narrative does not establish. A useful representation must therefore accommodate both detailed descriptions and incomplete information.
+Clinical guidelines and diagnostic manuals describe what to assess in schizophrenia [1–3]. Rating instruments separate aspects of a presentation into items that can be scored. These sources serve different purposes. An item may capture an observable behavior, a subjective experience or a clinician's interpretation of several observations. Combining their labels into a single list leaves the reader to decide which meanings can be inherited and which require additional evidence.
 
-The Human Phenotype Ontology (HPO) provides an established vocabulary for phenotype annotation and computational comparison.[4] Its seizure subontology offers a relevant precedent: clinically informed restructuring supported descriptions at multiple granularities and propagation through subtype relationships.[5] That work motivates evaluating what a representation preserves from patient data, rather than treating a larger concept count as sufficient evidence of usefulness. For schizophrenia, the practical question is whether guideline-grounded local concepts complement existing HPO candidates without encouraging unsupported specificity.
+The Human Phenotype Ontology (HPO) provides identifiers and hierarchical relationships for sharing phenotype data [4]. Work on seizure phenotypes illustrates how clinical distinctions can guide the organization of an ontology [5]. For schizophrenia, the relevant question is how much meaning survives when a finding is represented by an HPO identifier. A code that captures hearing a sound may omit whether a voice gave a command. A more specific code can introduce an equally consequential error if it implies a feature the patient never described.
 
-## Objective
+# Objective
 
-We followed the application-oriented principles of Ontology Development 101, which emphasize scope, terminology reuse, iterative class construction and separation of classes from other relationships.[6] We also adapted the recursive category-proposal and assignment approach of DISTILL.[7] Our objective was to develop a guideline-driven, HPO-aligned taxonomy of positive and negative symptoms and evaluate its suitability for encoding published schizophrenia narratives. We examined descriptive mapping coverage and separately assessed definitions, relations and case annotations using explicit large language model (LLM) judging rubrics. The study evaluates a local representation, not an official HPO revision or a diagnostic decision system.
+We developed a taxonomy of findings relevant to positive and negative symptoms in schizophrenia and examined how closely HPO represents each finding. We asked which distinctions require separate concepts, when an observation supports a symptom inference, and how often HPO provides an equivalent or closely corresponding term.
 
-## Materials and Methods
+# Materials and methods
 
-### Clinical sources and concept screening
+## Source selection and concept formation
 
-Initial extraction used three source families: the Canadian assessment and diagnosis guideline, EPA negative symptom assessment guidance, and the World Health Organization ICD-10 Clinical Descriptions and Diagnostic Guidelines, restricted to schizophrenia section F20.[1,2,8] We extracted explicitly described symptoms, subjective experiences and observable manifestations from predefined diagnostic and assessment sections. Historical assessment vocabulary and relevant context were retained for subsequent review. Each occurrence remained traceable to a source location. Normalization shortened wording without assuming that similar labels were synonymous. The resulting inventory comprised source occurrences, subsequently integrated into review entries rather than presumed independent symptoms.
+We purposively selected diagnostic standards, assessment guidelines, consensus descriptions and symptom instruments. Sources included Canadian and European Psychiatric Association guidance, the ICD-11 clinical descriptions, ICD-10 diagnostic guidelines and DSM-5-TR [1–3,6,7]. Assessment materials included the Scales for the Assessment of Positive and Negative Symptoms, the Positive and Negative Syndrome Scale, the Brief Negative Symptom Scale (BNSS), the Clinical Assessment Interview for Negative Symptoms and the Psychotic Symptom Rating Scales. We used the available manuals, forms and instrument publications. Access to individual rating anchors was incomplete.
 
-Screening preceded HPO alignment. We retained positive or negative symptom constructs, source-supported subtypes and necessary indicators or contrasts when their meaning was sufficiently clear for text encoding. We separated contextual qualifiers from symptom classes, excluded concepts outside the selected scope, and deferred expressions lacking adequate meaning or boundaries. Assessment origin alone was not an exclusion criterion: a scale item could remain if it denoted a clear clinical phenomenon. Conversely, an evaluative label such as poor rapport did not automatically justify a distinct symptom class. HPO match availability did not determine inclusion.
+We extracted each document separately, recording the original expression, its location and any accompanying definition or description. We distinguished explicit definitions from examples and retained the source wording alongside proposed clinical labels. We compared expressions in context before consolidating equivalent meanings. We retained distinctions in perceptual modality, direction of thought access, the experience of an event and the belief offered to explain it.
 
-Definitions were subsequently reviewed using WHO ICD-11 clinical descriptions and glossary entries, EPA domain definitions, and additional professional sources where needed.[2,3] WHO ICD-11 therefore supplemented definition development but was not a fourth original extraction source. Definition records included the preferred label, local operational wording, source locator and boundary information. Source-derived components, composed subtypes and organizational categories were explicitly distinguished from directly source-grounded clinical definitions. All were paraphrases or local operational formulations. Definition availability was not treated as evidence of independent clinical validation.
+The normalization review traced 341 source records across 186 entries. One entry could express several findings, and several records could support the same concept. We reviewed 126 normalized candidates for clinical relevance, definitional support and independence from other concepts. We represented attributes and assessment modalities separately from the findings they qualified. When an original source lacked a definition, we sought a corresponding definition in another authoritative source and recorded where local synthesis remained necessary.
 
-Screening also preserved disagreements across sources instead of resolving them by majority mention. A concept appearing in several publications was not automatically better defined, because those publications could repeat terminology or address different purposes. Historical subtype wording remained evidence about a description rather than a current diagnostic classification. We did not infer that a phenomenon was specific to schizophrenia merely because a schizophrenia guideline mentioned it. These rules distinguish clinical relevance from diagnostic specificity.
+## Building and testing the hierarchy
 
-### HPO alignment and local representation
+We constructed the clinical hierarchy before examining HPO candidates. We used iterative grouping and refinement informed by ontology development principles and knowledge-guided taxonomy learning [8,9]. For each proposed subtype relation, we compared the child and parent definitions and sought an example that would satisfy the child while violating the parent. We considered a more specific parent when its defining restrictions applied to every instance. Multiple parents were permissible when the child satisfied each independently.
 
-We used the supplied HPO release dated September 1, 2026, containing 19,894 active terms. Candidate retrieval ranked token overlap across active labels, synonyms and definitions, supplemented by previously identified and targeted candidates. Retrieval considered the complete release rather than a restricted list of schizophrenia terms. Only selected candidates received semantic review; retrieval was neither embedding-based nor an exhaustive semantic adjudication of the ontology. Candidate-ranking scores were not acceptance thresholds.
+We distinguished three relationships. A subtype inherits the defining restrictions of its parents. A conditional indicator can support a clinical interpretation when specified conditions hold. Membership places a finding in a positive or negative symptom retrieval group and records its role. Only subtype links support automatic inheritance. We examined alternative explanations for indicators and tested graph behavior with 51 predefined questions about retrieval and inference.
 
-The conversational LLM compared clinical meanings with candidate HPO definitions and ancestry. Relationships were recorded as direct, close, broader, narrower, related, insufficient evidence or unresolved. Broader and narrower describe the HPO candidate relative to the clinical concept. Direct and close candidates counted as accepted alignments under the current review; other categories preserved important differences or uncertainty. A shared label or synonym did not establish equivalence. A missing definition could prevent a defensible correspondence but did not prove that HPO lacked a suitable concept. Official HPO definitions remained unchanged.
+## HPO search and semantic review
 
-Local concepts retained meanings needed for annotation even when an accepted HPO alignment was unavailable. Local identifiers therefore signify project representations, not necessarily new clinical constructs or demonstrated gaps in HPO. The definition revision preserved the previously proposed hierarchy and alignment decisions pending reassessment. This versioning decision allowed evaluation of a stable candidate structure, but it also means that the revised definitions did not receive a complete new edge-by-edge alignment audit before judging.
+We searched all 19,894 active terms in the September 1, 2026 HPO release. Searches used character sequences of length four in labels and synonyms, stemmed definition words and expanded queries incorporating source expressions. Each route returned up to 80 ranked hits. We inspected neighboring terms and compared candidate definitions, synonyms and ancestral restrictions. The clinical concept, including its required inherited constraints, was the unit of comparison. Organizational classes and retrieval groups were excluded from the clinical denominator.
 
-### Hierarchy construction
+We asked whether every instance of the clinical concept satisfied the HPO definition and whether the converse held. Exact required both directions under the selected interpretation. Broader meant that HPO included the clinical concept and additional instances. Narrower meant that the HPO term covered a subset. Close indicated the same central event with a limited unresolved difference. Related indicated material overlap with different defining conditions. We recorded No adequate match when the search yielded no suitable candidate and Unresolved when the evidence did not support a decision.
 
-The conversational LLM constructed the candidate hierarchy in four documented rounds. First, it proposed alternative organizations and selected a phenomenon-type hierarchy with separate clinical groupings. Second, it assigned each retained clinical target to a candidate concept without unverified synonym merging. Third, it refined branches supported by sources, including hallucination modality and auditory content, delusional themes, altered agency and pleasure-related distinctions. Fourth, refinement stopped when no further source-supported distinctions were selected. This combined organization of specific concepts with proposal of broader categories follows the iterative orientation of Ontology Development 101.[6]
+We distinguished the nearest semantic candidate from an identifier suitable for use without adding unsupported information. A broader alternative had to preserve a meaningful clinical feature. We withheld direct reuse when an ancestor contradicted the intended sense. We also inspected HPO identifiers selected for multiple clinical concepts to determine whether a shared representation would obscure a distinction.
 
-For each proposed subtype relation, the governing criterion was subsumption: every instance satisfying the child definition must also satisfy the parent definition. In logical notation, Child(x) implies Parent(x) for all x. Candidate review considered whether a counterexample could satisfy the child without satisfying the parent, and whether the connection instead represented an indicator or grouping relationship. The recorded graph distinguishes is_a, has_indicator and member_of. These labels are modeling conventions in the local representation, not a claim that all links have formal ontology axioms. Patient findings, assertion and time remain in a separate annotation layer.
+## Analysis
 
-DISTILL informed recursive category proposal, concept assignment and use of ancestry during refinement.[7] Its real-world drug vectors and numerical information-gain stopping rule were not implemented. Our stopping decision was source-guided judgment, with no computed epsilon or information-gain threshold. Construction and initial semantic review occurred within the conversational LLM workflow; later API judges evaluated selected artifacts independently of that conversation. Neither stage constituted independent expert adjudication. A supplemental structural check examined retained endpoints, duplicate edges, cycles and maximum subtype depth. Such checks assess graph structure, not clinical truth.
+We report counts and percentages for the entire inventory and separately by clinical role and symptom dimension. Exact plus Close measures semantic proximity. We examined sensitivity to three readings of the same evidence. The strict reading applied explicit entry requirements literally. The hierarchy-aware reading tested their compatibility with related classes. The primary interpretation weighed the defining event against contextual qualifications and recorded unresolved inheritance concerns separately.
 
-The intended competency questions concerned annotation and retrieval: which reported findings are specific auditory hallucinations; which social observations explicitly establish diminished drive; and which descriptions support only a broad or uncertain code? These questions guided scope, but no completed query-performance experiment is reported. Maximum depth was measured only along is_a paths, counting the root as the first level. Indicator and grouping links were excluded from this depth calculation. Multiple parents were permitted when each proposed subsumption was justified.
+For each direct local subtype link, we checked whether its endpoints had distinct HPO identifiers meeting the mapping criterion. We then looked for a direct parent or a more distant ancestor in the same direction. The analysis was descriptive. The same AI-assisted review process informed construction and mapping, with no independent clinical adjudication.
 
-### Case corpus and descriptive mapping coverage
+# Results
 
-We assembled 20 PubMed-indexed reports with identifiable index-patient narratives and a reported schizophrenia diagnosis. Selection was purposive, combining eight previously shortlisted reports with twelve additional reports identified through targeted searches. Narrative accessibility and useful symptom detail guided inclusion; no systematic search yield or formal independent quality appraisal is claimed. One index narrative was analyzed per publication. Previously used reports, including the Molnar case,[9] remained exposed development material. Cross-publication patient duplication was not exhaustively excluded.
+## Composition and evidence
 
-The conversational LLM extracted psychiatric, behavioral, cognitive, motor and functional observations from available patient sections and case-specific abstracts. Generic background statements, relatives, literature-review tables, aggregate scale totals and unrelated medical findings were excluded as index-patient symptom evidence. Repeated mentions of a normalized phenomenon within an article were combined, retaining evidence locations and stage information. Records represented reported, historical, explicitly absent or uncertain findings. Reported and historical records entered affirmed-finding coverage; absence and uncertainty remained separate. The primary scope was positive/negative-related findings, assigned before calculating coverage. This scope classification was exploratory rather than independently validated.
+Of 126 candidates, 19 represented attributes and four represented modalities. Four were consolidated with other concepts, six were deferred and one was excluded. The resulting 92 clinical concepts comprised 53 phenomena, 28 conditional indicators and 11 related findings (Table 1). Of the 53 phenomena, 40 concerned positive symptoms and 13 concerned negative symptoms.
 
-Each record received a full, partial or unresolved correspondence for HPO and for the 61 local clinical targets. Full required an adequate representation of the reported phenomenon at its stated granularity. Broader, narrower, related or uncertain interpretations were partial. The additional organizational nodes were not matching targets. Full coverage was the number of full correspondences divided by eligible records. Descriptive HPO-plus-local coverage used the better existing grade for each record. Thus, its increase is union coverage by construction, not an automatic routing experiment or accuracy against a reference standard. We report both the primary symptom scope and the broader affirmed-finding denominator.
+An explicit original definition supported 32 concepts. Original descriptive or operational material supported 28, and another authoritative source supplied the definition for 18. Three definitions combined supported components and 11 required local synthesis. These differences in evidence are important when interpreting agreement with an ontology term.
 
-Coverage depended on the adequacy of each selected correspondence, not on exact string identity. A synonym could support candidate retrieval while still requiring a boundary review. Likewise, a broad HPO candidate could be useful without receiving full credit for a more specific observation. We did not automatically add parent findings to inflate the evidence denominator. An improvement or resolution statement retained the earlier finding as historical evidence, and unreported information was not converted into explicit absence.
+**Table 1. Clinical findings by dimension and role.**
 
-### Source-based LLM evaluation
+| Role | Positive | Negative | Total |
+| --- | --- | --- | --- |
+| Phenomenon | 40 | 13 | 53 |
+| Conditional indicator | 9 | 19 | 28 |
+| Related finding | 7 | 4 | 11 |
+| Total | 56 | 36 | 92 |
 
-We used GPT-6.2 Sol and Claude Sonnet 5.5 with medium reasoning effort, as recorded by the API requests and returned model identifiers. Effort settings are provider-specific and do not establish equal computational budgets. Each item received one stateless request per model, with no browsing or tools. Task A sampled 10 definitions; task B sampled 10 relationships; revised task C comprised two submissions for each of 10 focal paragraphs from 10 publications. The reported analysis includes 40 successful judgments per model. Earlier local-only C results were excluded from this comparison.
+## Hierarchical organization
 
-Task A supplied the target definition, clinical source excerpts and neighboring definitions. It scored source fidelity, boundary clarity and operational clarity. Neighbor availability varied: some targets had several clinically informative contrasts, whereas others had only a broad parent. Task B supplied the proposed typed relation, endpoint definitions, source material and a comparison catalog. It scored subsumption validity, relation-type correctness and placement specificity. Seven sampled links were retained candidates; three previously rejected subtype proposals served as challenge items. Their retained/rejected status was hidden. Subsumption and placement were not applicable to indicator or membership links.
+The taxonomy contained 106 nodes. The 92 clinical concepts and 12 organizational classes formed a directed acyclic graph rooted at Psychiatric clinical finding. Two retrieval groups sat outside the subtype hierarchy. The longest path spanned six levels including the root. Seven concepts had multiple direct parents.
 
-Task C reviewed submitted annotations against the focal paragraph, cited supporting passages and neighboring context within the same section where available. Seventeen reports had usable XML paragraph caches; the three reports supported only by earlier web review were ineligible for these packets. Sampling preserved the previously selected ten paragraphs and considered publication balance and scope/assertion diversity, not prior mapping success. Annotations included proposed findings, concepts, patient attribution, assertion, time and evidence references. Judges could challenge the extraction itself. Earlier extracted findings were submissions to assess, not reference answers.
+Of 110 subtype links, 32 joined clinical concepts, 67 connected a clinical concept to an organizational class and 11 connected organizational classes. The graph also contained 28 indicator links and 92 qualified membership links, for 230 relationships. All 51 internal checks passed.
 
-The revised contrast was HPO-only versus HPO plus local additions. The baseline retained all existing HPO candidate annotations, including imperfect mappings. The extended submission preserved that baseline and added local candidates unless a frozen direct/close HPO counterpart already appeared for the same evidence. Selection did not consult earlier full/partial/unresolved grades or judge scores. This was an additive comparison, not replacement of weak HPO candidates. Both submissions received identical source passages and the same comparison catalog. Concept identifiers were masked and condition order shuffled. Earlier verdicts, construction decisions and expected gains were withheld. Clinical wording could still reveal origin, so complete blinding is not claimed.
+A command auditory hallucination inherits the properties of a verbal auditory hallucination, an auditory hallucination and a hallucination. A search for hallucinations can therefore retrieve a command experience. In contrast, poverty of speech and reduced spontaneous elaboration share a speech and language parent with alogia. Either observation can prompt assessment of alogia without automatically classifying the patient as having it.
 
-Task C scored evidence support, appropriate specificity, context fidelity and information preservation. All criteria used anchored integer scores from 1 to 5: fundamental failure, major limitations, material partial fulfillment, minor limitations and full fulfillment. Insufficient evidence and nonapplicability were explicit statuses without numeric scores. Rubrics did not reward annotation count or hierarchy depth. We summarized each criterion using assessed-score means and medians. For each paragraph and criterion, the paired difference equaled the extended score minus the baseline score. We also counted higher, equal and lower scores, and separated paragraphs with additions from unchanged submissions. No composite quality score or inferential significance test was used.
+## Correspondence with HPO
 
-For model m and criterion r, the mean was the sum of numeric scores divided by the number of assessed items, denoted V(m,r). Paired differences used only paragraphs with numeric scores in both conditions. Inter-model agreement was summarized using exact agreement, agreement within one point, and linear-weighted Cohen's kappa. Linear disagreement weights were the absolute score difference divided by four. Expected disagreement used the product of marginal score proportions. These descriptive statistics concern agreement between judges, not agreement with clinical truth.
+Nine concepts had an Exact match (9.8%) and 12 had a Close match (13.0%). Related was the largest category (34/92, 37.0%). In 32 comparisons, one definition encompassed the other (Table 2). The search yielded a selected candidate for 87 concepts, encompassing 57 distinct HPO identifiers.
 
-## Results
+**Table 2. HPO scope relative to each clinical concept.**
 
-### Concept inventory, alignment and hierarchy
+| Relation | Count | Percent |
+| --- | --- | --- |
+| Exact | 9 | 9.8 |
+| Close | 12 | 13.0 |
+| Broader | 22 | 23.9 |
+| Narrower | 10 | 10.9 |
+| Related | 34 | 37.0 |
+| No adequate match | 3 | 3.3 |
+| Unresolved | 2 | 2.2 |
 
-Extraction produced 242 source-concept occurrences and 201 integrated review entries. Screening retained 61, placed 45 outside scope, designated 35 as context or qualifiers, and deferred 60 (Table 1). Among retained concepts, 12 alignments were direct and 13 close, yielding an accepted candidate alignment rate of 25/61 (41.0%). Other judgments were 16 broader, one narrower, 13 related, five insufficient-evidence and one unresolved correspondence. Sixty concepts had selected candidate identifiers representing 33 distinct HPO terms. These counts describe reviewed candidates rather than confirmed ontology deficits.
+Exact or Close correspondence was more frequent for phenomena (16/53, 30.2%) than for conditional indicators (4/28, 14.3%) or related findings (1/11, 9.1%). The corresponding proportions were 16/56 (28.6%) for positive and 5/36 (13.9%) for negative findings. The groups differed in composition, particularly in the proportion of conditional indicators.
 
-The representation contained 78 nodes: 61 clinical concepts, 15 proposed intermediate categories and two clinical grouping nodes. All had local definitions. Provenance comprised 37 source-grounded definitions, 13 source-derived components, 13 source-composed subtypes, one ontology-assisted definition, 12 organizational definitions and two grouping definitions. There were 75 retained candidate is_a links, 11 indicator links and 10 membership links, alongside nine rejected proposals. The subtype graph had no detected cycles and reached five levels including the root. Positive and negative clinical groupings remained outside that subtype path. Appendix A lists all nodes and typed links.
+## Identifier reuse and information loss
 
-The distinction between alogia and reduced speech quantity illustrates the representation strategy. The local indicator preserves reduced verbal output without requiring the complete domain construct. HPO Poor speech was an insufficient-evidence candidate for alogia because the frozen entry lacked a definition establishing the intended quantity/elaboration meaning. In contrast, auditory hallucination had a direct HPO alignment. Local definition writing therefore served both existing alignments and additional distinctions; it did not amount to defining 78 novel symptoms.
+Eight concepts met the criteria for direct identifier reuse. For another 42, a broader term could preserve part of the meaning under specified conditions. These 50 options used 21 HPO identifiers. The remaining 42 concepts lacked an option meeting the reuse criteria.
 
-**Table 1. Clinical screening, candidate alignment and representation structure**
+Somatic hallucinations illustrate the distinction between entry meaning and inherited meaning. The local definition specifies an internally located bodily sensation. Visceral hallucination (HP:5200215) describes internal sensations, yet the higher-level Hallucination entry (HP:0000738) invokes external space. We retained the entry-level Exact judgment and withheld automatic reuse.
 
-| Measure | Count |
-|---|---|
-| Source-concept occurrences / integrated entries | 242 / 201 |
-| Screening: retained / outside scope / context / deferred | 61 / 45 / 35 / 60 |
-| HPO alignments: direct / close | 12 / 13 |
-| HPO candidate broader / narrower | 16 / 1 |
-| Related / insufficient evidence / unresolved | 13 / 5 / 1 |
-| Nodes: clinical / intermediate / clinical grouping | 61 / 15 / 2 |
-| Retained is_a / has_indicator / member_of links | 75 / 11 / 10 |
-| Rejected candidate links | 9 |
-| Maximum levels including root / is_a edge depth | 5 / 4 |
+Eighteen identifiers were selected for multiple clinical concepts. Six clusters showed a loss of distinction under a meaningful shared representation. Three mixed common scope with partial associations, and nine arose from imperfect comparisons. For example, an auditory code can preserve the sound component of thought echo while omitting the experience of hearing one's own thoughts.
 
-Alignment directions describe the HPO candidate relative to the clinical target. Counts describe candidate judgments. Intermediate and grouping nodes are not additional symptom matching targets.
+## Sensitivity and structural comparison
 
-### Coverage of the 20-report corpus
+The strict interpretation yielded 17 Exact or Close mappings (18.5%), the hierarchy-aware interpretation 19 (20.7%) and the primary interpretation 21 (22.8%). The corresponding Exact counts were 10, two and nine. Combining Exact and Close therefore obscured substantial variation in judgments of equivalence.
 
-The ledger contained 326 evidence records: 221 reported, 59 historical, 34 explicitly absent and 12 uncertain. The affirmed/historical denominator was 280, including 144 positive/negative-related records. Within that primary scope, HPO provided 97 full correspondences (67.4%), and the descriptive union provided 123 (85.4%), an increase of 26 records or 18.1 percentage points (Table 2). Across all 280 eligible records, full coverage increased from 181 (64.6%) to 207 (73.9%), a 9.3-point difference. Selected HPO candidates involved 45 distinct identifiers within the primary scope and 87 across all affirmed/historical records.
+No direct subtype link had two Exact endpoints. Allowing Close endpoints made 10 of 110 links comparable. Eight corresponded to direct HPO links and two to longer paths in the same direction. All ten involved one of two parents, Hallucinations or Delusions. The remaining 100 links could not be evaluated under this criterion.
 
-These totals are pooled evidence-record proportions, not averages of publication percentages or counts of independent patients. The extension retained HPO coverage for out-of-scope findings rather than requiring every finding to map to a local concept. The union cannot decrease under its scoring rule. Its higher coverage therefore demonstrates complementarity of the existing candidate judgments, while leaving extraction completeness, mapping correctness and candidate-search misses open to review.
+# Discussion
 
-**Table 2. Descriptive full-mapping coverage across 20 published reports**
+The strongest correspondence with HPO occurred among clinical phenomena. Restricting the analysis to those phenomena would yield a proximity estimate of 30.2%. Including the observations and related findings that clinicians may document brings that estimate to 22.8%. The denominator therefore changes the question being answered. The first estimate concerns symptom constructs, while the second also reflects the vocabulary needed to describe evidence for those constructs.
 
-| Evidence scope | Eligible records | HPO-only full | Union full | Gain (pp) |
-|---|---|---|---|---|
-| Positive/negative-related | 144 | 97 (67.4%) | 123 (85.4%) | 18.1 |
-| All reported/historical findings | 280 | 181 (64.6%) | 207 (73.9%) | 9.3 |
+## Implications for clinical retrieval
 
-Union uses the better existing HPO/local grade per record. It is descriptive complementarity, not an evaluated automatic selection policy, precision, recall or accuracy. Explicitly absent and uncertain records are excluded from these denominators. pp, percentage points.
+The distinction between inheritance and evidence changes which records a search would return. A researcher interested in speech quantity could retrieve poverty of speech directly. A researcher interested in alogia could retrieve assessed cases and separately inspect records containing suggestive observations. Keeping these results separate would let the researcher broaden a search without silently changing the case definition.
 
-### Definition and relationship judgments
+This distinction also matters when comparing symptom dimensions. Conditional indicators comprised 19 of 36 negative findings and nine of 56 positive findings. A lower correspondence rate for the negative group may partly reflect the kinds of concepts selected. The observed difference cannot establish a general deficit in HPO representation of negative symptoms.
 
-Both models completed the definition and relationship samples. For definitions, GPT mean scores were 3.78 for source fidelity, 3.70 for boundary clarity and 3.60 for operational clarity. Claude means were 3.70, 2.90 and 3.00, respectively (Table 3). GPT abstained on one source-fidelity judgment, leaving nine numeric scores for that criterion. All other definition means used ten scores. Claude assigned operational clarity a score of three for every definition. Exact inter-model agreement was 7/29 numeric criterion pairs, whereas 27/29 differed by no more than one point.
+## Implications for ontology alignment
 
-Among retained relationships, subsumption means were 4.00 for GPT and 4.25 for Claude, based on four subtype links. Relation-type means were 5.00 and 4.00 across all seven retained links; placement means were 3.50 and 4.00 across four subtype links. For the three challenge proposals, GPT means were 1.00, 1.33 and 3.67, and Claude means were 3.00, 3.33 and 3.33. Placement scores do not override invalid subsumption. The largest retained placement disagreement concerned alogia under Speech or language finding, scored one by GPT and five by Claude. These results identify review targets rather than certify the full graph.
+The nearest HPO term and the most defensible coding choice answer different questions. A close candidate can identify precisely where meanings diverge. A broader identifier may be preferable for exchange if the receiving system would infer an unsupported feature from the closer candidate. In such cases a local qualifier could preserve the omitted information, provided that its meaning remains accessible to the recipient.
 
-Across relationship criteria, the models agreed exactly on 3/24 numeric pairs and within one point on 16/24. Linear-weighted kappa was 0.219 for relationships and -0.015 for definitions. Nonapplicable relationship criteria and the single definition abstention were excluded. The low agreement estimates should be interpreted alongside the small selected samples and differences in how the models used the score scale, rather than treated as population-level reliability estimates.
+Structural agreement was concentrated in two branches. A change in the interpretation of either parent could affect several comparisons simultaneously. The ten links provide useful examples for review but little evidence about the organization of other branches, particularly negative symptoms. Independent assessment of local parent choices remains necessary even where HPO offers no comparable pair.
 
-**Table 3. Definition and relation judgments: mean score (assessed n)**
+## Limitations and next steps
 
-| Sample | Criterion | GPT-6.2 Sol | Claude Sonnet 5.5 |
-|---|---|---|---|
-| Definitions | A1 Source fidelity | 3.78 (9) | 3.70 (10) |
-| Definitions | A2 Boundary clarity | 3.70 (10) | 2.90 (10) |
-| Definitions | A3 Operational clarity | 3.60 (10) | 3.00 (10) |
-| Retained links | B1 Subsumption | 4.00 (4) | 4.25 (4) |
-| Retained links | B2 Relation type | 5.00 (7) | 4.00 (7) |
-| Retained links | B3 Placement | 3.50 (4) | 4.00 (4) |
-| Challenge links | B1 Subsumption | 1.00 (3) | 3.00 (3) |
-| Challenge links | B2 Relation type | 1.33 (3) | 3.33 (3) |
-| Challenge links | B3 Placement | 3.67 (3) | 3.33 (3) |
+The sources were selected purposively. Access to scale materials varied, and repeated descriptions across documents do not constitute independent corroboration. Several definitions depend on local interpretation. Search ranking may have missed relevant HPO terms, and natural-language descriptions can leave necessary conditions ambiguous. The sensitivity analyses share evidence and a reviewer and cannot estimate interrater reliability.
 
-Scores range from 1 to 5. B1/B3 apply only to is_a links. Challenge links are rejected proposals, not retained hierarchy edges. Placement scores cannot establish the validity of a relation.
+The internal questions test whether the graph implements its intended behavior. They cannot determine whether clinicians endorse its definitions or whether the representation improves retrieval. Independent reviewers should examine the source evidence, challenge multiple-parent placements and assess mapping direction without seeing the proposed decisions. A subsequent study could compare HPO alone with HPO supplemented by local concepts on unseen narratives, measuring evidence support, specificity, context fidelity and information preservation.
 
-### Revised HPO-plus-extension comparison
+# Conclusion
 
-Both models completed all 20 revised C submissions. Six paragraph pairs received 12 additional candidate annotations in total; four pairs had identical baseline and extended submissions. Each criterion had ten numeric scores per condition and model. GPT rated the extended condition lower for evidence support and specificity, with mean paired differences of -0.60 and -0.50, but higher for context fidelity and information preservation, with differences of +0.30 and +0.20. Claude showed the opposite directions: +0.10, +0.20, -0.10 and -0.20 (Table 4). No criterion showed the same direction of mean improvement in both judges.
-
-For GPT evidence support, eight pairs tied and two favored baseline; for Claude, nine tied and one favored extension. On the six pairs with additions, evidence-support differences averaged -1.00 for GPT and +0.17 for Claude. Some identical submissions received different specificity or context scores in separate calls. Thus, small mean changes partly reflected judge variability. Qualitative issues included duplicate broad/specific annotations, inappropriate inference of externally controlled actions, and a thought-broadcasting code that reversed whose thoughts were accessible. The judges did not resolve every issue consistently.
-
-Across the 20 revised submissions, criterion-specific exact inter-model agreement ranged from 15% to 50%, while agreement within one point ranged from 70% to 90%. Linear-weighted kappa ranged from 0.014 for information preservation to 0.245 for evidence support. These values summarize paired scores on the same submissions and should not be confused with extension-minus-baseline differences. Complete raw rationales and paragraph identifiers remain available for examining individual disagreements.
-
-**Table 4. Revised paired case-annotation judgments**
-
-| Judge | Criterion | HPO only | HPO + local | Paired delta | Higher/tie/lower |
-|---|---|---|---|---|---|
-| GPT | C1 | 3.20 | 2.60 | -0.60 | 0/8/2 |
-| GPT | C2 | 2.50 | 2.00 | -0.50 | 0/6/4 |
-| GPT | C3 | 3.10 | 3.40 | +0.30 | 3/6/1 |
-| GPT | C4 | 2.80 | 3.00 | +0.20 | 3/6/1 |
-| Claude | C1 | 2.80 | 2.90 | +0.10 | 1/9/0 |
-| Claude | C2 | 2.80 | 3.00 | +0.20 | 2/8/0 |
-| Claude | C3 | 3.50 | 3.40 | -0.10 | 1/7/2 |
-| Claude | C4 | 2.90 | 2.70 | -0.20 | 0/8/2 |
-
-n=10 per condition and criterion. Delta is extension minus baseline. C1, evidence support; C2, specificity; C3, context fidelity; C4, information preservation. Six pairs contain additions; four are identical submissions. All numeric-pair medians of the paired difference are zero.
-
-## Discussion
-
-### Representation coverage and annotation fidelity
-
-The study produced a source-linked symptom representation and showed why representation coverage and annotation fidelity require separate evaluation. The local concepts increased descriptive union coverage, particularly within the intended positive/negative scope. However, the revised paired experiment did not establish a consistent quality advantage over HPO-only annotations. A vocabulary can offer an adequate concept while a submitted annotation still chooses it incorrectly, adds unsupported detail or mishandles time. The results therefore support further investigation of useful clinical distinctions, not an unconditional claim that adding local concepts improves annotation.
-
-The additive C design is especially informative about this separation. It preserved imperfect baseline annotations and could add a narrower candidate without removing a broader or conflicting one. This exposes the cost of treating extension as simple accumulation. Duplicate annotations can obscure whether one finding has multiple descriptions or whether several findings are asserted. A subsequent integrated annotation policy should specify when a local representation supplements, refines or replaces an HPO candidate. That policy must be fixed before evaluation and applied without selecting whichever output obtains the higher judge score.
-
-The taxonomy offers a concrete contribution beyond a guideline list: explicit clinical definitions, a proposed subtype structure and distinct indicator/grouping relations that can be inspected and revised. This approach is compatible with reuse of HPO without implying that every unmatched target requires a new official term. The seizure subontology precedent illustrates the value of clinically coherent concepts and inference across granularities.[5] Our work has not demonstrated comparable propagation benefits. The present comparison concerns candidate annotations and does not isolate the effect of hierarchy from definitions, concept availability or annotation choices.
-
-### Evaluation limitations and next steps
-
-LLM judgments were useful for locating problems but were not a clinical reference standard. The two judges disagreed on both score levels and the direction of condition differences, and repeated identical submissions sometimes received different scores. Task A also exposed a design limitation: boundary clarity depends on relevant contrast definitions and source evidence, which were unevenly available across targets. A future review should specify clinically confusable concepts for each definition, distinguish overlap from incorrect boundaries, and permit abstention when the supplied material cannot support the distinction.
-
-The hierarchy remains a candidate clinical model. Definition revisions were not followed by independent re-adjudication of every relation, and structural consistency does not prove semantic subsumption. The relationship sample included only four retained subtype links, three other retained links and three challenge proposals. These deliberately selected items cannot estimate accuracy across all 75 subtype links. Claims about domain membership likewise require caution: an indicator may justify recording an observation without justifying a complete negative symptom domain. Expert review should examine source fidelity and counterexamples separately from placement preferences.
-
-The case corpus is small, purposive and enriched for detailed or unusual published presentations. It does not represent routine clinical documentation, prevalence or treatment response. Normalized within-article records combine repeated mentions and may mix stages, limiting independence. Scope assignments and extraction completeness lack an adjudicated reference set. Ten paragraphs from accessible reports underwent judging, leaving much of the 20-report corpus unevaluated by that procedure. Molnar and other previously used reports were exposed throughout development, so neither corpus analysis should be described as a held-out evaluation.
-
-Next steps should prioritize independent clinical adjudication, a fixed annotation policy and evidence-based competency tests. These tests could ask whether broad auditory-hallucination retrieval includes supported command-hallucination annotations while excluding unspecified hallucinations, or whether reduced social interaction can be retrieved without asserting reduced motivation. Such tests would evaluate the practical consequences of graph structure. A larger publication-separated evaluation with clinically adjudicated findings would then permit retrieval precision and recall. Until that work is completed, the appropriate claim is a reproducible, reviewable local representation with descriptive coverage gains and mixed source-based quality judgments.
-
-A further limitation concerns what counts as a symptom instance. A taxonomy classifies clinical phenomena, whereas a patient may exhibit several phenomena that share components. Treating the patient as the instance of every symptom class can confuse co-occurrence with subsumption. Our typed links reduce this ambiguity by recording domain indicators separately, but the current representation does not fully formalize those semantics. Future specification should define whether links apply to symptom episodes, observations or domain-level assessments before implementing automatic inference over patient records.
-
-## Conclusion
-
-A guideline-driven, HPO-aligned taxonomy organized 61 clinical concepts within a 78-node representation and increased descriptive full-mapping coverage in published positive/negative symptom findings. Source-based LLM evaluation identified important limitations and did not show consistent annotation-quality improvement from local additions. Future validation should test an integrated annotation policy, adjudicate clinical boundaries and evaluate the consequences of hierarchy through explicit retrieval tasks.
+The taxonomy separates 53 clinical phenomena from 39 indicators and related findings while retaining links between them. HPO supplied an Exact or Close candidate for 21 of 92 concepts, and eight met the criteria for direct reuse. These findings identify where clinical meaning may be lost during coding and which decisions require review before the taxonomy is applied to patient narratives.
 
 ## Acknowledgments
 
-This work was prepared as a BINF G4003 course project. Additional acknowledgments require author confirmation.
+This work was prepared for BINF G4003.
 
 ## Competing interests
 
-Declaration to be completed by the author before submission.
+Author declaration pending.
 
 ## Funding
 
-Funding statement to be confirmed by the author before submission.
+Author confirmation pending.
 
 ## Author contributions
 
-Author contribution statement to be confirmed before submission. LLM assistance is disclosed separately and does not confer authorship.
+Author confirmation pending.
 
 ## Data availability
 
-The accompanying supplement lists the taxonomy, definitions, provenance and typed links. Case evidence derives from the publications listed in Appendix C. Evaluation inputs and outputs are maintained locally; a public archival location and redistribution permissions have not been established.
+The supplement provides definitions, relationships and concept-level mappings. Machine-readable tables accompany the manuscript. Source materials remain subject to their respective licenses.
 
 ## Ethics statement
 
-This analysis reused published case narratives and did not recruit participants or access private clinical records. No institutional ethics determination is claimed.
+This terminology study used published materials and ontology entries. It involved no recruitment or access to private clinical records.
 
 ## Use of artificial intelligence
 
-Conversational LLM assistance supported concept extraction, normalization, local definitions, candidate hierarchy construction, case mapping and manuscript drafting. GPT-6.2 Sol and Claude Sonnet 5.5 provided source-based rubric judgments through separate API calls, as described in Methods. AI outputs have not received independent clinical adjudication. The author must review the draft, verify its scientific claims and references, and take responsibility for the final text. No generative artwork was used.
-
-## References
-
-1. Addington D, Abidi S, Garcia-Ortega I, et al. Canadian Guidelines for the Assessment and Diagnosis of Patients with Schizophrenia Spectrum and Other Psychotic Disorders. Can J Psychiatry. 2017;62:594-603. doi:10.1177/0706743717719899. https://doi.org/10.1177/0706743717719899
-
-2. Galderisi S, Mucci A, Dollfus S, et al. EPA guidance on assessment of negative symptoms in schizophrenia. Eur Psychiatry. 2021;64:e23. doi:10.1192/j.eurpsy.2021.11. https://doi.org/10.1192/j.eurpsy.2021.11
-
-3. World Health Organization. Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders. Geneva: World Health Organization; 2024. https://www.who.int/publications/i/item/9789240077263
-
-4. Gargano MA, Matentzoglu N, Coleman B, et al. The Human Phenotype Ontology in 2024: phenotypes around the world. Nucleic Acids Res. 2024;52:D1333-D1346. doi:10.1093/nar/gkad1005. https://doi.org/10.1093/nar/gkad1005
-
-5. Lewis-Smith D, Galer PD, Balagura G, et al. Modeling seizures in the Human Phenotype Ontology according to contemporary ILAE concepts makes big phenotypic data tractable. Epilepsia. 2021;62:1293-1305. doi:10.1111/epi.16908. https://doi.org/10.1111/epi.16908
-
-6. Noy NF, McGuinness DL. Ontology Development 101: A Guide to Creating Your First Ontology. Stanford Knowledge Systems Laboratory Technical Report KSL-01-05; 2001. https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html
-
-7. Fang Y, Ryan P, Weng C. Knowledge-guided generative artificial intelligence for automated taxonomy learning from drug labels. J Am Med Inform Assoc. 2024;31:2065-2075. doi:10.1093/jamia/ocae105. https://doi.org/10.1093/jamia/ocae105
-
-8. World Health Organization. The ICD-10 classification of mental and behavioural disorders: clinical descriptions and diagnostic guidelines. Geneva: World Health Organization; 1992. https://www.who.int/docs/default-source/classification/other-classifications/9241544228_eng.pdf
-
-9. Molnar MJ, Jimoh IJ, Zeke H, et al. Early-Onset Schizophrenia With Predominantly Negative Symptoms: A Case Study of a Drug-Naive Female Patient Treated With Cariprazine. Front Pharmacol. 2020;11:477. doi:10.3389/fphar.2020.00477. https://doi.org/10.3389/fphar.2020.00477
+Conversational AI assisted with extraction, definition synthesis, hierarchy construction, HPO comparisons and drafting. The proposed classifications await independent clinical adjudication.
 
 ## Supplementary material
 
-Appendix A provides all 78 node definitions and the 96 retained typed links. Appendix B provides the full judging rubrics and sampled A/B items. Appendix C lists the 20 case reports and article-level descriptive coverage.
+Appendix A lists concepts and sources, Appendix B lists relationships and Appendix C reports HPO comparisons.
+
+# References
+
+1. Addington D, Abidi S, Garcia-Ortega I, et al. Canadian Guidelines for the Assessment and Diagnosis of Patients with Schizophrenia Spectrum and Other Psychotic Disorders. Can J Psychiatry. 2017;62:594-603. doi:10.1177/0706743717719899.
+
+2. Galderisi S, Mucci A, Dollfus S, et al. EPA guidance on assessment of negative symptoms in schizophrenia. Eur Psychiatry. 2021;64:e23. doi:10.1192/j.eurpsy.2021.11.
+
+3. World Health Organization. Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders. Geneva: World Health Organization; 2024.
+
+4. Gargano MA, Matentzoglu N, Coleman B, et al. The Human Phenotype Ontology in 2024: phenotypes around the world. Nucleic Acids Res. 2024;52:D1333-D1346. doi:10.1093/nar/gkad1005.
+
+5. Lewis-Smith D, Galer PD, Balagura G, et al. Modeling seizures in the Human Phenotype Ontology according to contemporary ILAE concepts makes big phenotypic data tractable. Epilepsia. 2021;62:1293-1305. doi:10.1111/epi.16908.
+
+6. World Health Organization. The ICD-10 classification of mental and behavioural disorders: clinical descriptions and diagnostic guidelines. Geneva: World Health Organization; 1992.
+
+7. American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders. 5th ed, text revision. Washington, DC: American Psychiatric Association Publishing, 2022.
+
+8. Noy NF, McGuinness DL. Ontology Development 101: A Guide to Creating Your First Ontology. Stanford Knowledge Systems Laboratory Technical Report KSL-01-05; 2001.
+
+9. Fang Y, Ryan P, Weng C. Knowledge-guided generative artificial intelligence for automated taxonomy learning from drug labels. J Am Med Inform Assoc. 2024;31:2065-2075. doi:10.1093/jamia/ocae105.

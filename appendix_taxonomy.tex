@@ -1,611 +1,136 @@
-\section*{Appendix A. Complete taxonomy}
-Candidate representation: 78 nodes and 96 retained typed links. These local definitions and alignments have not received independent clinical adjudication. The subtype hierarchy is distinct from indicator and clinical grouping links.
-\paragraph{WHO24} Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders \url{https://www.who.int/publications/i/item/9789240077263}
-\paragraph{WHO92} The ICD-10 classification of mental and behavioural disorders: clinical descriptions and diagnostic guidelines \url{https://www.who.int/docs/default-source/classification/other-classifications/9241544228_eng.pdf}
-\paragraph{EPA21} EPA guidance on assessment of negative symptoms in schizophrenia \url{https://doi.org/10.1192/j.eurpsy.2021.11}
-\paragraph{APA18} Poverty of content of speech \url{https://dictionary.apa.org/poverty-of-content-of-speech}
-\paragraph{DIPAD} Diagnostic interview for psychoses and affective disorders: training manual, updated for OPCRIT 4.0 \url{https://www.phenxtoolkit.org/toolkit_content/supplemental_info/psychiatric/additional_info/DI-PAD_quick_reference_guide.pdf}
-\paragraph{ROB18} Is it time to revise the diagnostic criteria for apathy in brain disorders? The 2018 international consensus group \url{https://www.cambridge.org/core/journals/european-psychiatry/article/is-it-time-to-revise-the-diagnostic-criteria-for-apathy-in-brain-disorders-the-2018-international-consensus-group/5A3A2F39C4A322DCCAD6B044B4AF5CB1}
-\paragraph{HPO26} Human Phenotype Ontology, frozen user-supplied hp.obo \url{https://hpo.jax.org/browse/term/HP:5200424}
-\paragraph{LOCAL} Project operational scope and organizational definitions, v0.4
-\subsection*{Delusion [SCZTX:0001]}
-A firmly held belief that conflicts with available evidence, persists despite contrary evidence, and is not ordinarily shared within the person's cultural or religious context.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.0 Delusion, p. 693
-\par HPO alignment: HP:0000746 (Close). is\_a parents: Thought-content finding.
-\par Boundary note: Unusual beliefs alone are insufficient. Impossible content is not required by this operational definition; retain the difference from the frozen HPO wording.
-\subsection*{Hallucinations [SCZTX:0002]}
-A perception-like experience occurring without the appropriate external sensory stimulus, in any sensory modality; the person's recognition that it is hallucinatory can vary.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB27.2 Hallucinations, p. 697
-\par HPO alignment: HP:0000738 (Close). is\_a parents: Perceptual finding.
-\par Boundary note: Distinguish an illusion, which misinterprets an actual stimulus. Do not require external localization merely because the HPO candidate does.
-\subsection*{Disorganized thinking [SCZTX:0003]}
-Disruption of associative thinking, usually evident in speech as abrupt shifts to unrelated or weakly related topics without recognition of the disconnected or illogical progression.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB25.02 Disorganized thinking, p. 692
-\par HPO alignment: HP:0025769 (Close). is\_a parents: Thought-form finding.
-\par Boundary note: Rapid thought alone does not establish disorganization; distinguish the thought process from the observable speech manifestation.
-\subsection*{Grossly disorganized behavior [SCZTX:0004]}
-Marked behavioral disorganization in which actions, posture or movement are unpredictable or fail to form a coherent sequence directed toward a goal.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB23.6 Disorganized behaviour, p. 685; WHO24: 6A25.0 Positive symptoms: disorganized behaviour, p. 193
-\par HPO alignment: No selected ID (Unresolved). is\_a parents: Behavioral finding.
-\par Boundary note: The source glossary defines disorganized behaviour; grossly is the retained project severity qualifier without a validated cutoff. Eccentricity, aggression or disinhibition alone is insufficient.
-\subsection*{Auditory hallucination [SCZTX:0007]}
-Hearing voices or other sounds when no corresponding auditory stimulus is present, beyond experiences confined to falling asleep or awakening.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB27.20 Auditory hallucinations, p. 698
-\par HPO alignment: HP:0008765 (Direct). is\_a parents: Hallucinations.
-\par Boundary note: Include verbal and nonverbal sounds; distinguish intrusive thoughts, real sounds and sleep-transition-only experiences.
-\subsection*{Somatic hallucination [SCZTX:0008]}
-A perception-like experience of an unusual event or state inside the body without an appropriate stimulus, such as an internal object or an electrical bodily event.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB27.25 Somatic hallucinations, p. 698
-\par HPO alignment: HP:5200214 (Close). is\_a parents: Hallucinations.
-\par Boundary note: Distinguish external tactile sensations and a belief about bodily change without a sensory experience.
-\subsection*{Thought withdrawal [SCZTX:0009]}
-An experience that an outside person or force removes thoughts from one's mind.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.12 Thought withdrawal, p. 695
-\par HPO alignment: HP:5200227 (Related). is\_a parents: Altered agency experience.
-\par Boundary note: External removal is essential; an interruption or emptying of thought without that experience is thought blocking, not withdrawal.
-\subsection*{Thought insertion [SCZTX:0010]}
-An experience that thoughts are placed into one's mind by another agent rather than arising as one's own thoughts.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.11 Thought insertion, p. 695
-\par HPO alignment: HP:0025776 (Direct). is\_a parents: Altered agency experience.
-\par Boundary note: Unwanted or intrusive thoughts are insufficient without the experienced external origin.
-\subsection*{Thought broadcasting [SCZTX:0012]}
-An experience that other people have access to one's thoughts and thereby know what one is thinking.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.10 Thought broadcasting, p. 695
-\par HPO alignment: HP:0025777 (Direct). is\_a parents: Altered agency experience.
-\par Boundary note: Distinguish fear that others might guess thoughts from an experienced direct accessibility of thoughts.
-\subsection*{Delusional perception [SCZTX:0013]}
-A real perception is assigned a delusional meaning or interpretation; the abnormality concerns the meaning attributed to what is perceived rather than the presence of the stimulus.
-\par Role: Clinical concept. Definition provenance: Ontology-assisted operational definition.
-\par Sources: WHO92: F20 characteristic symptom group (b): delusional perception named, p. 87; HPO26: HP:5200424 definition
-\par HPO alignment: HP:5200424 (Direct). is\_a parents: Thought-content finding.
-\par Boundary note: Not a hallucination; a real percept is present. Do not claim independent guideline verification merely because ICD-10 names the term.
-\subsection*{Externally controlled feelings [SCZTX:0014]}
-An experience that one's feelings are controlled by another person or external force instead of being under one's own control.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: WHO24: MB26.1 Experiences of influence, passivity and control, p. 695
-\par HPO alignment: HP:5200419 (Related). is\_a parents: Altered agency experience.
-\par Boundary note: An explanatory delusional belief may be absent. A feeling of being emotionally influenced in an ordinary interpersonal sense is insufficient.
-\subsection*{Externally controlled actions [SCZTX:0015]}
-An experience that one's actions or bodily behavior are controlled by another person or external force instead of being under one's own control.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: WHO24: MB26.1 Experiences of influence, passivity and control, p. 695
-\par HPO alignment: HP:5200419 (Related). is\_a parents: Altered agency experience.
-\par Boundary note: An explanatory delusional belief may be absent. Do not infer this experience from unusual actions alone.
-\subsection*{Flattened affect [SCZTX:0016]}
-Absence or near absence of observable emotional expression.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB24.62 Flat affect, p. 689
-\par HPO alignment: HP:5200328 (Broader). is\_a parents: Emotional expression finding.
-\par Boundary note: This is the flat end of expressive reduction, not a report of absent inner feeling. It is more severe than WHO blunted affect.
-\subsection*{Avolition [SCZTX:0017]}
-Reduced initiation and sustained pursuit of goal-directed activity associated with diminished motivation to undertake or continue that activity.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: EPA21: Box 1: Avolition; WHO24: MB22.0 Avolition, p. 682
-\par HPO alignment: HP:0000745 (Close). is\_a parents: Motivational or interest finding.
-\par Boundary note: Low activity alone does not establish low motivation. Physical limitations, lack of opportunity and other causes require separate documentation.
-\subsection*{Alogia [SCZTX:0018]}
-Reduced verbal production, manifested by decreased speech quantity and reduced spontaneous expansion of what is said.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: EPA21: Box 1: Alogia
-\par HPO alignment: HP:0002465 (Insufficient evidence). is\_a parents: Speech or language finding.
-\par Boundary note: Operationalized using EPA Box 1. Do not equate with vague but plentiful speech, dysarthria, or all forms of poor speech; WHO MB23.K emphasizes unprompted content and elaboration differently.
-\subsection*{Anhedonia [SCZTX:0019]}
-Diminished pleasure experienced during an activity and/or diminished pleasure expected from a future activity.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: EPA21: Box 1: Anhedonia
-\par HPO alignment: HP:0012154 (Direct). is\_a parents: Pleasure finding.
-\par Boundary note: Separate consummatory experience from anticipatory expectation. Reduced participation alone does not establish reduced pleasure.
-\subsection*{Poverty of speech content [SCZTX:0022]}
-Speech that conveys little substantive information despite an adequate amount of verbal output, often because it is vague, repetitive or lacking meaningful detail.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: APA18: Entry: poverty of content of speech; definition, updated 19 April 2018
-\par HPO alignment: HP:0002465 (Insufficient evidence). is\_a parents: Speech or language finding.
-\par Boundary note: A reduction in information quality, distinct from a reduction in number of words. The source is a professional glossary, not a guideline.
-\subsection*{Suspiciousness [SCZTX:0025]}
-A tendency to interpret other people's actions with distrust, apprehension or hostility, perceiving their behavior as potentially threatening.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.9 Suspiciousness, p. 697
-\par HPO alignment: HP:0011999 (Close). is\_a parents: Thought-content finding.
-\par Boundary note: Does not by itself establish a fixed persecutory delusion or a psychotic disorder.
-\subsection*{Blunted affect [SCZTX:0026]}
-Reduced observable emotional expression through facial activity, vocal modulation or expressive bodily gestures.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: EPA21: Box 1: Blunted affect; WHO24: MB24.61 Blunted affect, p. 689
-\par HPO alignment: HP:5200328 (Close). is\_a parents: Emotional expression finding.
-\par Boundary note: Uses the EPA domain meaning. WHO reserves blunted for severe reduction below flat; these severity conventions are not silently equated. Subjective emotion may remain present.
-\subsection*{Command auditory hallucination [SCZTX:0039]}
-An auditory hallucination in which a perceived voice instructs the person to perform an action.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB27.20 Auditory hallucinations, p. 698; WHO92: F20.0 clinical description (b): voices giving commands, p. 89
-\par HPO alignment: HP:0008765 (Broader). is\_a parents: Auditory hallucination.
-\par Boundary note: Perceiving an instruction does not establish compliance, intent or dangerousness.
-\subsection*{Reduced initiation of goal-directed activity [SCZTX:0053]}
-Reduced spontaneous starting of goal-directed activities, considered as the initiation component of motivational impairment.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: EPA21: Box 1: Avolition, initiation component
-\par HPO alignment: HP:0000745 (Related). is\_a parents: Behavioral finding.
-\par Boundary note: Record behavioral initiation separately from an attribution of reduced motivation; environmental opportunity and ability must be considered.
-\subsection*{Reduced persistence in goal-directed activity [SCZTX:0054]}
-Reduced continuation or sustained pursuit of goal-directed activities after they have begun, considered as the persistence component of motivational impairment.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: EPA21: Box 1: Avolition, persistence component
-\par HPO alignment: HP:0000745 (Related). is\_a parents: Behavioral finding.
-\par Boundary note: Stopping an activity alone does not establish avolition or its cause.
-\subsection*{Consummatory anhedonia [SCZTX:0055]}
-Diminished pleasure while actually participating in or experiencing an activity.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: EPA21: Box 1: Anhedonia, consummatory component
-\par HPO alignment: HP:0012154 (Broader). is\_a parents: Anhedonia.
-\par Boundary note: Requires current or recalled experience of pleasure, not merely low activity or low expectation of future pleasure.
-\subsection*{Anticipatory anhedonia [SCZTX:0056]}
-Diminished expected pleasure from an activity that has not yet occurred.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: EPA21: Box 1: Anhedonia, anticipatory component
-\par HPO alignment: HP:0012154 (Broader). is\_a parents: Anhedonia.
-\par Boundary note: Distinguish anticipated pleasure from motivation, expected effort and pleasure experienced during the activity.
-\subsection*{Asociality [SCZTX:0057]}
-Reduced social engagement associated with a diminished desire to form or sustain interpersonal relationships.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: EPA21: Box 1: Asociality
-\par HPO alignment: HP:5200320 (Close). is\_a parents: Social interaction finding.
-\par Boundary note: Reduced contact alone does not establish diminished social drive; fear, exclusion or lack of opportunity can produce similar behavior.
-\subsection*{Reduced social drive [SCZTX:0058]}
-Reduced desire for, or active seeking of, social interaction and interpersonal connection.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: EPA21: Box 2: Diminished social drive; EPA21: Box 1: Asociality, drive component
-\par HPO alignment: HP:5200320 (Related). is\_a parents: Motivational or interest finding.
-\par Boundary note: The symptom definition does not import the duration, primary-cause or diagnostic requirements for the full deficit syndrome.
-\subsection*{Reduced social interaction [SCZTX:0059]}
-Reduced participation in interpersonal relationships or social exchanges, including retreat from previously maintained social contact.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB23.Q Social withdrawal, p. 687
-\par HPO alignment: HP:5200310 (Close). is\_a parents: Social interaction finding.
-\par Boundary note: A behavioral description; no reduced desire, primary negative symptom or asociality is inferred from contact reduction alone.
-\subsection*{Reduced facial emotional expression [SCZTX:0060]}
-Reduced visible facial movement or variation that normally communicates emotion.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: EPA21: Box 1: Blunted affect, facial component; EPA21: Box 2: Restricted affect, facial expression
-\par HPO alignment: HP:0004673 (Close). is\_a parents: Emotional expression finding.
-\par Boundary note: Facial expression only; do not infer diminished inner emotion or a motor cause from this observation.
-\subsection*{Reduced vocal emotional expression [SCZTX:0061]}
-Reduced variation in vocal modulation or intonation that normally communicates emotion during speech.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: EPA21: Box 1: Blunted affect, voice component; EPA21: Box 2: Restricted affect, vocal modulation
-\par HPO alignment: HP:0031435 (Related). is\_a parents: Emotional expression finding.
-\par Boundary note: Expressive vocal quality rather than amount of speech; low volume or dysarthria alone is insufficient.
-\subsection*{Reduced expressive gestures [SCZTX:0062]}
-Reduced use or intensity of body gestures that normally convey emotional expression.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: EPA21: Box 1: Blunted affect, body-gesture component; EPA21: Box 2: Restricted affect, expressive gestures
-\par HPO alignment: HP:5200055 (Related). is\_a parents: Emotional expression finding.
-\par Boundary note: Refers to emotional expressiveness, not every reduction in movement or all conversational gestures.
-\subsection*{Reduced speech quantity [SCZTX:0063]}
-A reduction in the amount of spoken output, evident as fewer words or unusually brief verbal responses.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: EPA21: Box 1: Alogia, word-quantity component
-\par HPO alignment: HP:0002465 (Insufficient evidence). is\_a parents: Speech or language finding.
-\par Boundary note: Quantity is distinct from informational content and unprompted elaboration. A motor speech disorder or contextually appropriate brevity must not automatically be coded as alogia.
-\subsection*{Reduced spontaneous elaboration [SCZTX:0064]}
-Reduced unprompted expansion of spoken responses, with little additional explanation or detail beyond the minimum elicited by a question.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: EPA21: Box 1: Alogia, spontaneous-elaboration component
-\par HPO alignment: HP:0002465 (Insufficient evidence). is\_a parents: Speech or language finding.
-\par Boundary note: Distinguish from low information content in otherwise lengthy speech. This is a locally separated component, not a newly established official HPO class.
-\subsection*{Restricted affect [SCZTX:0065]}
-A limitation of outward affective expression, reflected in reduced facial expressiveness, expressive gestures or modulation of the voice.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: EPA21: Box 2: Restricted affect
-\par HPO alignment: HP:5200328 (Broader). is\_a parents: Emotional expression finding.
-\par Boundary note: Uses the deficit-syndrome feature description, not the syndrome diagnosis. Do not automatically equate with WHO constricted affect or impose a severity grade absent from EPA Box 2.
-\subsection*{Diminished emotional range [SCZTX:0066]}
-A reduction in the subjective variety or intensity of emotions experienced by the person.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: EPA21: Box 2: Diminished emotional range
-\par HPO alignment: HP:0030213 (Related). is\_a parents: Subjective emotional experience finding.
-\par Boundary note: Experienced emotion is distinct from outward emotional expression and from pleasure alone; observation of a flat face is insufficient.
-\subsection*{Reduced interests [SCZTX:0067]}
-A reduction in engagement with or curiosity about ideas, events and the surrounding world.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: EPA21: Box 2: Curbing of interests
-\par HPO alignment: HP:0000741 (Related). is\_a parents: Motivational or interest finding.
-\par Boundary note: Interest is distinct from pleasure and observable activity; no deficit-syndrome duration or primary-cause criterion is imported.
-\subsection*{Diminished sense of purpose [SCZTX:0068]}
-A reduction in personally meaningful aims and in the drive to initiate or sustain activity directed toward those aims.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: EPA21: Box 2: Diminished sense of purpose
-\par HPO alignment: HP:0000745 (Related). is\_a parents: Motivational or interest finding.
-\par Boundary note: Record aimlessness and reduced purposeful drive when documented; inactivity alone is insufficient. This feature does not diagnose deficit syndrome.
-\subsection*{Thought blocking [SCZTX:0082]}
-An abrupt interruption in the flow of thought, often accompanied by sudden silence and an experience that the mind has become empty.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB25.3 Thought blocking, p. 692
-\par HPO alignment: HP:5200227 (Close). is\_a parents: Thought-form finding.
-\par Boundary note: External removal of thoughts is not required and must not be inferred; distinguish thought withdrawal.
-\subsection*{Referential experience [SCZTX:0112]}
-An interpretation of coincidental or ordinary events as having unusual personal significance, at an intensity below a delusional conviction.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.8 Referential thinking, p. 696
-\par HPO alignment: HP:5200424 (Related). is\_a parents: Thought-content finding.
-\par Boundary note: Not synonymous with delusion of reference. Degree of conviction and openness to alternatives must be documented or remain unknown.
-\subsection*{Thought echo [SCZTX:0120]}
-An auditory hallucinatory experience in which one hears one's own thoughts as spoken aloud while thinking them or shortly afterward.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: DIPAD: Definitions: Thought Echo, item 49, p. 9; WHO92: F20 characteristic symptom group (a): thought echo named, p. 87
-\par HPO alignment: HP:0025778 (Direct). is\_a parents: Perceptual finding.
-\par Boundary note: Distinct from obsessive mental repetition and ordinary inner speech; the source is an interview manual rather than an independent guideline definition.
-\subsection*{Delusion of control [SCZTX:0121]}
-A delusional conviction that an external person or force controls one's thoughts, feelings, impulses or behavior.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.01 Delusion of being controlled, p. 693
-\par HPO alignment: HP:5200419 (Direct). is\_a parents: Delusion.
-\par Boundary note: Requires delusional conviction, unlike passivity experiences that can occur without an explanatory delusion.
-\subsection*{Commentary auditory hallucination [SCZTX:0124]}
-An auditory hallucination in which a perceived voice gives an ongoing commentary on the person's actions or behavior.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB27.20 Auditory hallucinations, p. 698; WHO92: F20 characteristic symptom group (c): running commentary, p. 87
-\par HPO alignment: HP:0008765 (Broader). is\_a parents: Auditory hallucination.
-\par Boundary note: Describes the voice content, not actual observation or commentary by another person.
-\subsection*{Discussing auditory hallucinations [SCZTX:0125]}
-An auditory hallucination in which two or more perceived voices discuss the person with one another.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB27.20 Auditory hallucinations, p. 698; WHO92: F20 characteristic symptom group (c): voices discussing the patient, p. 87
-\par HPO alignment: HP:0008765 (Broader). is\_a parents: Auditory hallucination.
-\par Boundary note: Distinct from the person hearing one voice address them; document the reported voice configuration without inferring speakers exist.
-\subsection*{Religious-identity delusion [SCZTX:0128]}
-A delusion whose content assigns the person a religious identity or status not accepted as plausible within the relevant cultural or religious context.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB26.0 Delusion, p. 693; WHO24: MB26.08 Religious delusion, p. 694; WHO92: F20 characteristic symptom group (d): religious identity example, p. 87
-\par HPO alignment: HP:5200429 (Broader). is\_a parents: Religious delusion.
-\par Boundary note: Combination of a general delusion definition and a named historical example; religious identity or faith alone is not pathological.
-\subsection*{Political-identity delusion [SCZTX:0129]}
-A delusion whose content assigns the person an extraordinary political identity or status unsupported by reality and outside culturally accepted beliefs.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB26.0 Delusion, p. 693; WHO92: F20 characteristic symptom group (d): political identity example, p. 87
-\par HPO alignment: HP:0000746 (Broader). is\_a parents: Delusion.
-\par Boundary note: Political beliefs, activism or disagreement alone are insufficient. The source names an example rather than defining an independent class.
-\subsection*{Delusion of extraordinary abilities [SCZTX:0130]}
-A delusion that the person possesses exceptional or superhuman abilities beyond what is supported by reality.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB26.05 Grandiose delusion, p. 694; WHO92: F20 characteristic symptom group (d): superhuman powers and abilities, p. 87
-\par HPO alignment: HP:5200417 (Broader). is\_a parents: Grandiose delusion.
-\par Boundary note: Requires delusional conviction; confidence, aspiration or an objectively exceptional skill is insufficient.
-\subsection*{Overvalued idea [SCZTX:0133]}
-A persistent unreasonable belief held with less rigidity than a delusion, such that the person can acknowledge the possibility that it is mistaken.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.6 Overvalued ideas, p. 696
-\par HPO alignment: HP:5200402 (Close). is\_a parents: Thought-content finding.
-\par Boundary note: Uses the first WHO formulation. The same entry also discusses plausible dominant ideas; these alternative usages require reviewer attention rather than automatic merging.
-\subsection*{Incoherent speech [SCZTX:0135]}
-Speech whose organization is so severely disrupted that its meaning is essentially incomprehensible to the listener.
-\par Role: Clinical concept. Definition provenance: Source-derived component definition.
-\par Sources: WHO24: MB25.03 Incoherence, p. 692
-\par HPO alignment: HP:0002546 (Insufficient evidence). is\_a parents: Speech or language finding.
-\par Boundary note: Incomprehensibility due solely to articulation problems, an unfamiliar language or hearing difficulty is insufficient; do not infer all thought-disorganization subtypes.
-\subsection*{Neologism [SCZTX:0137]}
-Use of invented words with private meanings, or use of existing words in an idiosyncratic sense inconsistent with their usual meaning.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB25.2 Neologisms, p. 692
-\par HPO alignment: HP:5200007 (Narrower). is\_a parents: Speech or language finding.
-\par Boundary note: Context matters: creative language, technical vocabulary and culturally shared usage are not automatically symptoms. WHO includes idiosyncratic existing-word use.
-\subsection*{Apathy [SCZTX:0144]}
-A reduction from the person's prior functioning in goal-directed activity across behavioral, cognitive, emotional or social dimensions.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: ROB18: Section 3.2 Criterion A and Table 1, Criterion A; WHO24: MB24.4 Apathy, p. 688
-\par HPO alignment: HP:0000741 (Direct). is\_a parents: Motivational or interest finding.
-\par Boundary note: Uses the transdiagnostic 2018 consensus construct rather than the narrower WHO indifference wording. This finding does not import full syndrome duration, impairment or exclusion criteria.
-\subsection*{Persecutory delusion [SCZTX:0156]}
-A delusion that the person or someone close to them is being targeted for harm, harassment, deception or a conspiracy.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.07 Persecutory delusion, p. 694
-\par HPO alignment: HP:5200415 (Close). is\_a parents: Delusion.
-\par Boundary note: Distinguish mistrust or possible real victimization without delusional conviction.
-\subsection*{Delusion of reference [SCZTX:0157]}
-A delusion that events or features of the environment carry a special meaning directed specifically at the person.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.03 Delusion of reference, p. 693
-\par HPO alignment: HP:0000746 (Broader). is\_a parents: Delusion.
-\par Boundary note: Requires delusional conviction; below that intensity use referential experience rather than assuming psychosis.
-\subsection*{Delusion of exalted ancestry [SCZTX:0158]}
-A grandiose delusion that the person has an exalted, royal, divine or otherwise exceptionally important ancestry.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB26.05 Grandiose delusion, p. 694; WHO92: F20.0 clinical description (a): exalted birth example, p. 89
-\par HPO alignment: HP:5200417 (Broader). is\_a parents: Grandiose delusion.
-\par Boundary note: Specific content is a normalized historical example, not a separately defined WHO glossary category; ancestry claims require contextual evidence.
-\subsection*{Delusion of special mission [SCZTX:0159]}
-A delusion that the person has been assigned an exceptional mission or uniquely important task.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB26.0 Delusion, p. 693; WHO92: F20.0 clinical description (a): special mission example, p. 89
-\par HPO alignment: HP:5200417 (Related). is\_a parents: Delusion.
-\par Boundary note: A special mission is not necessarily grandiose or religious. Do not force either parent solely from this label.
-\subsection*{Delusion of bodily change [SCZTX:0160]}
-A delusion that the person's body, bodily structure or bodily functioning has undergone an unsupported change.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB26.09 Somatic delusion, p. 694; WHO92: F20.0 clinical description (a): bodily change example, p. 89
-\par HPO alignment: HP:0000746 (Broader). is\_a parents: Somatic delusion.
-\par Boundary note: A belief about the body is distinct from a hallucinated bodily sensation; actual physical change must not be dismissed without evidence.
-\subsection*{Delusional jealousy [SCZTX:0161]}
-A delusion that the person's sexual or romantic partner is unfaithful.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.06 Delusion of jealousy, p. 694
-\par HPO alignment: HP:5200416 (Direct). is\_a parents: Delusion.
-\par Boundary note: Jealous emotion, insecurity or substantiated infidelity alone is insufficient.
-\subsection*{Threatening auditory hallucination [SCZTX:0162]}
-An auditory hallucination in which a perceived voice threatens harm to the person.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB27.20 Auditory hallucinations, p. 698; WHO92: F20.0 clinical description (b): threatening voices example, p. 89
-\par HPO alignment: HP:0008765 (Broader). is\_a parents: Auditory hallucination.
-\par Boundary note: Threat content does not establish an actual external threat or intent to act; distinguish a command from a threat.
-\subsection*{Nonverbal auditory hallucination [SCZTX:0163]}
-An auditory hallucination consisting of perceived sounds without spoken words, such as humming, whistling or wordless laughter.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB27.20 Auditory hallucinations, p. 698; WHO92: F20.0 clinical description (b): non-verbal auditory examples, p. 89
-\par HPO alignment: HP:0008765 (Broader). is\_a parents: Auditory hallucination.
-\par Boundary note: Nonverbal refers to lack of linguistic content, not absence of a sound; exclude corresponding real environmental sounds.
-\subsection*{Olfactory hallucination [SCZTX:0164]}
-Perception of a smell when no corresponding olfactory stimulus is present.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB27.24 Olfactory hallucinations, p. 698
-\par HPO alignment: HP:5200200 (Direct). is\_a parents: Hallucinations.
-\par Boundary note: Do not infer a psychiatric cause; distinguish altered interpretation of a real odor.
-\subsection*{Gustatory hallucination [SCZTX:0165]}
-Perception of a taste when no corresponding gustatory stimulus is present.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB27.21 Gustatory hallucinations, p. 698
-\par HPO alignment: HP:5200201 (Direct). is\_a parents: Hallucinations.
-\par Boundary note: Distinguish an unusual taste caused by an actual substance or a documented sensory distortion with a stimulus.
-\subsection*{Visual hallucination [SCZTX:0166]}
-Perception of visual forms, objects or scenes without a corresponding visual stimulus, beyond experiences confined to falling asleep or awakening.
-\par Role: Clinical concept. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB27.27 Visual hallucinations, p. 698
-\par HPO alignment: HP:0002367 (Direct). is\_a parents: Hallucinations.
-\par Boundary note: Distinguish an illusion, sleep-transition experiences and a belief about something not actually perceived.
-\subsection*{Sexual somatic hallucination [SCZTX:0167]}
-A somatic hallucination involving sexual or genital sensations experienced within the body without a corresponding stimulus.
-\par Role: Clinical concept. Definition provenance: Source-composed subtype definition.
-\par Sources: WHO24: MB27.25 Somatic hallucinations, p. 698; WHO92: F20.0 clinical description (c): sexual or other bodily sensations, p. 89
-\par HPO alignment: HP:5200214 (Broader). is\_a parents: Somatic hallucination.
-\par Boundary note: The retained local label restricts this to internal bodily experience. External tactile sexual sensations require separate classification; actual sexual contact or harm must not be reclassified without evidence.
-\subsection*{Clinical finding [SCZTX:ROOT]}
-A reported or observed psychological, perceptual, communicative or behavioral phenomenon represented within this project's schizophrenia symptom-focused scope.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category ROOT; WHO24: 6A25 symptom domains, p. 191; EPA21: Box 1: five negative symptom domains
-\par HPO alignment: No selected ID (not assessed). is\_a parents: None.
-\par Boundary note: A local umbrella, not a diagnosis, exhaustive psychiatry taxonomy or assertion that every finding is schizophrenia-specific.
-\subsection*{Perceptual finding [SCZTX:PERCEPT]}
-A clinical finding concerning a perception-like experience or the sensory modality in which that experience is reported.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category PERCEPT; WHO24: MB27 Symptoms or signs involving perception, p. 697
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Clinical finding.
-\par Boundary note: This branch currently represents hallucinations; its label does not imply all perceptual findings have been included.
-\subsection*{Thought-content finding [SCZTX:CONTENT]}
-A clinical finding concerning what a person believes or the personal meaning attributed to thoughts, events or perceptions, rather than the organization of thinking.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category CONTENT; WHO24: MB26 Symptoms or signs involving content of thought, p. 693
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Clinical finding.
-\par Boundary note: Content is separated operationally from thought form and sensory experience; a source chapter grouping does not itself prove every proposed is\_a edge.
-\subsection*{Altered agency experience [SCZTX:AGENCY]}
-A clinical finding concerning the experienced authorship, ownership, accessibility or control of one's thoughts, feelings or actions.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category AGENCY; WHO24: MB26.1 and MB26.10--12, p. 695
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Clinical finding.
-\par Boundary note: A local umbrella over related experiences, not a claim that all require an explanatory delusion.
-\subsection*{Motivational or interest finding [SCZTX:MOTIVE]}
-A clinical finding concerning the drive, interest or purpose involved in starting and sustaining goal-directed activity.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category MOTIVE; WHO24: MB22 motivation or energy group and MB22.0 Avolition, p. 682; EPA21: Boxes 1 and 2: motivation, interest and purpose
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Clinical finding.
-\par Boundary note: This local branch does not include all energy symptoms or establish the cause of reduced activity; apathy placement remains reviewable.
-\subsection*{Pleasure finding [SCZTX:PLEASURE]}
-A clinical finding concerning pleasure experienced during an activity or pleasure anticipated from a future activity.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category PLEASURE; EPA21: Box 1: Anhedonia
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Clinical finding.
-\par Boundary note: Local organizational definition; pleasure is distinguished from desire, opportunity and activity level.
-\subsection*{Emotional expression finding [SCZTX:EXPRESSION]}
-A clinical finding concerning outward communication of emotion through the face, voice or bodily gestures.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category EXPRESSION; EPA21: Box 1: Blunted affect; WHO24: MB24.60--62 expressive affect, p. 689
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Clinical finding.
-\par Boundary note: Observed expression does not determine the intensity or range of inner emotional experience.
-\subsection*{Subjective emotional experience finding [SCZTX:EXPERIENCE]}
-A clinical finding concerning the person's subjectively experienced range or intensity of emotion.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category EXPERIENCE; EPA21: Box 2: Diminished emotional range
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Clinical finding.
-\par Boundary note: Local scope umbrella for experienced emotion; neither expression nor pleasure alone defines this entire category.
-\subsection*{Speech or language finding [SCZTX:SPEECH]}
-A clinical finding concerning observable spoken output, its amount, spontaneous elaboration, informational content, lexical form or comprehensibility.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category SPEECH; EPA21: Box 1: Alogia; WHO24: MB25.03 and MB25.2, p. 692; APA18: Definition
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Clinical finding.
-\par Boundary note: Local umbrella across several clinical constructs; language performance is not automatically evidence of a thought disorder.
-\subsection*{Thought-form finding [SCZTX:THOUGHT\_FORM]}
-A clinical finding concerning the organization, continuity or coherence of thought processes, usually inferred from how ideas are expressed.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category THOUGHT\_FORM; WHO24: MB25 Symptoms or signs involving form of thought, p. 691
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Clinical finding.
-\par Boundary note: Distinguished from what is believed; observable speech and inferred thought processes remain separately identifiable.
-\subsection*{Behavioral finding [SCZTX:BEHAVIOR]}
-A clinical finding concerning the organization or goal direction of overt actions or patterns of activity.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category BEHAVIOR; WHO24: MB23 group and MB23.6 Disorganized behaviour, p. 684
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Clinical finding.
-\par Boundary note: A restricted local umbrella; it is not the entire WHO appearance-or-behaviour grouping.
-\subsection*{Social interaction finding [SCZTX:SOCIAL]}
-A clinical finding concerning the amount or pattern of observable interpersonal engagement and contact.
-\par Role: Proposed intermediate category. Definition provenance: Local organizational definition.
-\par Sources: LOCAL: Operational category SOCIAL; WHO24: MB23.Q Social withdrawal, p. 687
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Clinical finding.
-\par Boundary note: Reduced interaction does not entail reduced desire for relationships or establish asociality.
-\subsection*{Grandiose delusion [SCZTX:GRANDIOSE]}
-A delusion involving exaggerated personal importance, power, knowledge, identity or a special connection to a deity or prominent person.
-\par Role: Proposed intermediate category. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.05 Grandiose delusion, p. 694
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Delusion.
-\par Boundary note: Not every unusual identity or mission is necessarily grandiose. Preserve contextual and conviction requirements of delusion.
-\subsection*{Religious delusion [SCZTX:RELIGIOUS]}
-A delusion with religious or spiritual content that is not accepted as a possible belief by others in the relevant religious or cultural community.
-\par Role: Proposed intermediate category. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.08 Religious delusion, p. 694
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Delusion.
-\par Boundary note: Religious practice, strong faith and minority beliefs are insufficient without delusional characteristics and cultural assessment.
-\subsection*{Somatic delusion [SCZTX:SOMATIC]}
-A delusion focused on the functioning, appearance or condition of the body.
-\par Role: Proposed intermediate category. Definition provenance: Source-grounded clinical definition.
-\par Sources: WHO24: MB26.09 Somatic delusion, p. 694
-\par HPO alignment: No selected ID (not assessed). is\_a parents: Delusion.
-\par Boundary note: A bodily belief is distinct from an abnormal bodily sensory experience; actual medical illness must be considered independently.
-\subsection*{Positive symptom grouping [SCZTX:POS]}
-A project grouping for delusions, hallucinations, disorganized thinking or behavior, and experiences of influence, passivity or control.
-\par Role: Clinical grouping. Definition provenance: Local clinical grouping definition.
-\par Sources: LOCAL: Positive-domain grouping; WHO24: 6A25.0 Positive symptoms in primary psychotic disorders, p. 193
-\par HPO alignment: No selected ID (not assessed). is\_a parents: None.
-\par Boundary note: A membership grouping, not a clinical superclass or diagnosis. Psychomotor/catatonic findings are separately classified by WHO; grouping membership is not an is\_a claim.
-\subsection*{Five negative domains grouping [SCZTX:NEG]}
-A project grouping of the five consensus negative symptom domains: anhedonia, avolition, asociality, blunted affect and alogia.
-\par Role: Clinical grouping. Definition provenance: Local clinical grouping definition.
-\par Sources: LOCAL: Five-negative-domain grouping; EPA21: Box 1: five consensus domains; WHO24: 6A25.1 Negative symptoms in primary psychotic disorders, p. 194
-\par HPO alignment: No selected ID (not assessed). is\_a parents: None.
-\par Boundary note: Membership does not establish persistence, primary etiology, deficit syndrome or a patient diagnosis. Related observations are linked separately as indicators.
-\subsection*{is\_a links (75)}
-\begin{center}\small\singlespacing
-\textbf{Subject is\_a object}
-\begin{longtable}{p{0.45\linewidth}p{0.45\linewidth}}
-\toprule
-\textbf{Subject} & \textbf{Object}\\\midrule\endhead
-Perceptual finding & Clinical finding\\
-Thought-content finding & Clinical finding\\
-Altered agency experience & Clinical finding\\
-Motivational or interest finding & Clinical finding\\
-Pleasure finding & Clinical finding\\
-Emotional expression finding & Clinical finding\\
-Subjective emotional experience finding & Clinical finding\\
-Speech or language finding & Clinical finding\\
-Thought-form finding & Clinical finding\\
-Behavioral finding & Clinical finding\\
-Social interaction finding & Clinical finding\\
-Grandiose delusion & Delusion\\
-Religious delusion & Delusion\\
-Somatic delusion & Delusion\\
-Delusion & Thought-content finding\\
-Hallucinations & Perceptual finding\\
-Disorganized thinking & Thought-form finding\\
-Grossly disorganized behavior & Behavioral finding\\
-Auditory hallucination & Hallucinations\\
-Somatic hallucination & Hallucinations\\
-Thought withdrawal & Altered agency experience\\
-Thought insertion & Altered agency experience\\
-Thought broadcasting & Altered agency experience\\
-Delusional perception & Thought-content finding\\
-Externally controlled feelings & Altered agency experience\\
-Externally controlled actions & Altered agency experience\\
-Flattened affect & Emotional expression finding\\
-Avolition & Motivational or interest finding\\
-Alogia & Speech or language finding\\
-Anhedonia & Pleasure finding\\
-Poverty of speech content & Speech or language finding\\
-Suspiciousness & Thought-content finding\\
-Blunted affect & Emotional expression finding\\
-Command auditory hallucination & Auditory hallucination\\
-Reduced initiation of goal-directed activity & Behavioral finding\\
-Reduced persistence in goal-directed activity & Behavioral finding\\
-Consummatory anhedonia & Anhedonia\\
-Anticipatory anhedonia & Anhedonia\\
-Asociality & Social interaction finding\\
-Reduced social drive & Motivational or interest finding\\
-Reduced social interaction & Social interaction finding\\
-Reduced facial emotional expression & Emotional expression finding\\
-Reduced vocal emotional expression & Emotional expression finding\\
-Reduced expressive gestures & Emotional expression finding\\
-Reduced speech quantity & Speech or language finding\\
-Reduced spontaneous elaboration & Speech or language finding\\
-Restricted affect & Emotional expression finding\\
-Diminished emotional range & Subjective emotional experience finding\\
-Reduced interests & Motivational or interest finding\\
-Diminished sense of purpose & Motivational or interest finding\\
-Thought blocking & Thought-form finding\\
-Referential experience & Thought-content finding\\
-Thought echo & Perceptual finding\\
-Delusion of control & Delusion\\
-Commentary auditory hallucination & Auditory hallucination\\
-Discussing auditory hallucinations & Auditory hallucination\\
-Religious-identity delusion & Religious delusion\\
-Political-identity delusion & Delusion\\
-Delusion of extraordinary abilities & Grandiose delusion\\
-Overvalued idea & Thought-content finding\\
-Incoherent speech & Speech or language finding\\
-Neologism & Speech or language finding\\
-Apathy & Motivational or interest finding\\
-Persecutory delusion & Delusion\\
-Delusion of reference & Delusion\\
-Delusion of exalted ancestry & Grandiose delusion\\
-Delusion of special mission & Delusion\\
-Delusion of bodily change & Somatic delusion\\
-Delusional jealousy & Delusion\\
-Threatening auditory hallucination & Auditory hallucination\\
-Nonverbal auditory hallucination & Auditory hallucination\\
-Olfactory hallucination & Hallucinations\\
-Gustatory hallucination & Hallucinations\\
-Visual hallucination & Hallucinations\\
-Sexual somatic hallucination & Somatic hallucination\\
-\bottomrule\end{longtable}
-Retained candidate links. Direction is subject relation object.
-\end{center}
-\subsection*{has\_indicator links (11)}
-\begin{center}\small\singlespacing
-\textbf{Subject has\_indicator object}
-\begin{longtable}{p{0.45\linewidth}p{0.45\linewidth}}
-\toprule
-\textbf{Subject} & \textbf{Object}\\\midrule\endhead
-Avolition & Reduced initiation of goal-directed activity\\
-Avolition & Reduced persistence in goal-directed activity\\
-Asociality & Reduced social drive\\
-Asociality & Reduced social interaction\\
-Blunted affect & Reduced facial emotional expression\\
-Blunted affect & Reduced vocal emotional expression\\
-Blunted affect & Reduced expressive gestures\\
-Alogia & Reduced speech quantity\\
-Alogia & Reduced spontaneous elaboration\\
-Disorganized thinking & Incoherent speech\\
-Disorganized thinking & Neologism\\
-\bottomrule\end{longtable}
-Retained candidate links. Direction is subject relation object.
-\end{center}
-\subsection*{member\_of links (10)}
-\begin{center}\small\singlespacing
-\textbf{Subject member\_of object}
-\begin{longtable}{p{0.45\linewidth}p{0.45\linewidth}}
-\toprule
-\textbf{Subject} & \textbf{Object}\\\midrule\endhead
-Delusion & Positive symptom grouping\\
-Hallucinations & Positive symptom grouping\\
-Disorganized thinking & Positive symptom grouping\\
-Grossly disorganized behavior & Positive symptom grouping\\
-Altered agency experience & Positive symptom grouping\\
-Avolition & Five negative domains grouping\\
-Alogia & Five negative domains grouping\\
-Anhedonia & Five negative domains grouping\\
-Blunted affect & Five negative domains grouping\\
-Asociality & Five negative domains grouping\\
-\bottomrule\end{longtable}
-Retained candidate links. Direction is subject relation object.
-\end{center}
-\subsection*{Rejected candidate links}
-Reduced social interaction is\_a Asociality. Reduced contact can coexist with a desire for relationships.\par
-Reduced initiation of goal-directed activity is\_a Avolition. Pain can prevent initiation without motivational loss.\par
-Reduced speech quantity is\_a Alogia. Reduced amount alone does not establish complete Alogia.\par
-Thought blocking is\_a Thought withdrawal. Sudden cessation does not establish external thought removal.\par
-Thought withdrawal is\_a Thought blocking. External removal does not establish all blocking features.\par
-Thought echo is\_a Altered agency experience. Thought echo does not necessarily involve external agency; previous placement corrected.\par
-Diminished emotional range is\_a Blunted affect. Felt emotion and observable expression are different dimensions.\par
-Flattened affect is\_a Blunted affect. Do not force WHO flat-versus-blunted degree distinctions into a universal nested relation.\par
-Delusion of special mission is\_a Grandiose delusion. A special mission does not necessarily imply inflated powers or status.\par
+\clearpage\section*{Appendix A. Definitions and sources}\begingroup\small\raggedright\setlength{\parskip}{5pt}
+\noindent\textbf{Evidence codes.} D1 explicit original definition, D2 original description or operational definition, D3 another authoritative source, D4 supported components, D5 local synthesis. O denotes an organizational class and C a retrieval group.\par
+\noindent\textbf{N001 Auditory hallucinations.} A person hears sounds with perceptual reality in the absence of a corresponding sound source. D1 D-014, GL10-007, AS60-001, AS11-001, AS12-026, AS61-001 / W, FR\par
+\noindent\textbf{N004 Circumstantiality.} Speech reaches its point only after excessive indirect detail and digressions. D2 AS11-030, AS12-055 / W, P\par
+\noindent\textbf{N005 Clanging.} Speech follows sound similarities between words at the expense of meaningful connections. D2 AS11-033, AS12-058 / W\par
+\noindent\textbf{N006 Command auditory hallucinations.} A person hears a voice without a corresponding external speaker, with the voice directing them to act. D3 H-059 / W, FR, J\par
+\noindent\textbf{N008 Delusion of being controlled.} A person firmly believes an outside agent directs their actions or mental processes despite contrary evidence. D1 D-012, AS11-015, AS12-040, H-022 / W\par
+\noindent\textbf{N009 Delusional perception.} An ordinary real perception acquires a personally compelling delusional meaning. D3 H-023, GL10-013 / FR\par
+\noindent\textbf{N010 Delusions.} A belief remains fixed despite clear contrary evidence and falls outside the person's shared cultural framework. D1 D-001, D-043, W-044, GL10-001, GL10-024, AS10-004, AS60-002, AS21-001, AS50-002, AS61-002, GL10-039, H-030, D-087, W-005, H-027 / P, W\par
+\noindent\textbf{N013 Delusions of guilt or sin.} A person holds an unfounded, fixed conviction of wrongdoing, sin or responsibility for harm. D2 AS11-010, AS12-035 / W\par
+\noindent\textbf{N014 Delusions of jealousy.} A person maintains an unfounded conviction that a partner is unfaithful despite contrary evidence. D2 H-057, AS11-009, AS12-034 / W\par
+\noindent\textbf{N015 Delusions of mind reading.} A person is convinced that others can directly read their unspoken thoughts. D2 AS11-016 / —\par
+\noindent\textbf{N016 Delusions of reference.} A person is firmly convinced that otherwise unrelated events or messages specifically concern them. D1 E-048, D-003, W-007, H-053, AS11-014, AS12-039 / W\par
+\noindent\textbf{N018 Derailment.} The line of discourse shifts between ideas with weak or absent logical links. D1 D-019, W-050, AS11-026, AS12-051, D-020, W-013, W-049, W-075 / P\par
+\noindent\textbf{N019 Disorganized behavior.} Behavior loses coherent goal direction or becomes markedly bizarre in relation to the situation. D1 W-052, W-028 / —\par
+\noindent\textbf{N020 Disorganized speech.} Spoken discourse loses coherence through poorly connected ideas, off-target answers or unintelligible combinations of words. D2 D-045, AS50-003 / W\par
+\noindent\textbf{N021 Disorganized thinking.} The organization of thought is disrupted so that ideas no longer follow coherent logical connections, typically inferred from discourse. D1 GL10-023, AS21-002, D-017, W-010, W-047, W-078, GL10-003, D-018, W-011, W-048, H-082 / P, W\par
+\noindent\textbf{N022 Distractible speech.} An incidental stimulus repeatedly draws a speaker away from the current line of speech. D2 AS11-032, AS12-057 / W\par
+\noindent\textbf{N023 Erotomanic delusions.} A person remains convinced without adequate grounds that another person is in love with them. D1 D-005 / W\par
+\noindent\textbf{N024 Experiences of influence, passivity or control.} Thoughts, impulses, feelings or actions are experienced as externally imposed, removed, controlled or exposed beyond personal agency. D1 GL10-014, AS11-015, AS12-040, W-017, W-053 / —\par
+\noindent\textbf{N026 Grandiose delusions.} A fixed unfounded belief attributes extraordinary importance, identity, power or ability to oneself. D1 D-004, W-006, AS11-011, AS12-036, H-028 / W\par
+\noindent\textbf{N027 Gustatory hallucinations.} A taste is experienced as real without a corresponding taste stimulus. D3 H-061 / W\par
+\noindent\textbf{N028 Hallucinations.} An involuntary experience has the perceptual force of a real sensation in the absence of a corresponding external stimulus. D1 D-096, GL10-039, D-013, D-044, W-045, GL10-002, GL10-022, AS10-005, AS50-001, D-087, W-009, H-029, D-097, H-110 / W\par
+\noindent\textbf{N029 Illogicality.} Discourse contains inferences or conclusions that do not follow from the stated premises. D2 W-076, AS11-029, AS12-054 / W\par
+\noindent\textbf{N030 Incoherence.} Connections among words or phrases break down so severely that the intended meaning cannot be understood. D1 D-022, W-051, H-033, AS11-028, AS12-053, H-078, D-023, W-016 / W, D\par
+\noindent\textbf{N031 Irrelevant speech.} Speech departs from the topic so that its content has no discernible bearing on the current exchange. D5 W-014, H-034 / —\par
+\noindent\textbf{N032 Neologisms.} A speaker creates idiosyncratic words with meanings inaccessible to ordinary listeners. D1 W-015, H-035 / —\par
+\noindent\textbf{N033 Nihilistic delusions.} A fixed false conviction concerns nonexistence or catastrophic destruction of oneself, others or the world. D1 D-006 / W\par
+\noindent\textbf{N035 Nonverbal auditory hallucinations.} A person hears sounds without an external source that lack the form of spoken language. D4 H-060 / W, FR, AS12\par
+\noindent\textbf{N036 Olfactory hallucinations.} An odor is perceived without a corresponding odor source. D2 H-061, AS11-005, AS12-030 / W\par
+\noindent\textbf{N037 Persecutory delusions.} A person is firmly convinced without adequate grounds that others intend harm or are acting against them. D1 E-048, D-002, W-008, H-052, AS11-008, AS12-033, AS21-006 / W, P\par
+\noindent\textbf{N038 Pressure of speech.} Speech is unusually abundant, rapid and difficult to interrupt. D2 AS11-031, AS12-056 / W\par
+\noindent\textbf{N040 Somatic delusions.} A fixed unfounded belief concerns bodily structure, health or functioning. D1 D-007, AS11-013, AS12-038 / W\par
+\noindent\textbf{N041 Somatic hallucinations.} A person experiences an internally located bodily sensation with perceptual reality in the absence of a corresponding stimulus. D3 H-062, GL10-012, AS11-004, AS12-029 / W\par
+\noindent\textbf{N042 Tactile hallucinations.} A person feels contact or movement on the body surface without a corresponding stimulus. D3 AS11-004, AS12-029 / W\par
+\noindent\textbf{N043 Tangentiality.} A response moves obliquely away from a question and fails to reach the requested point. D1 D-021, W-012, AS11-027, AS12-052 / P\par
+\noindent\textbf{N044 Thought broadcasting.} Private thoughts are experienced or believed to become directly available to others beyond ordinary communication or inference. D1 W-020, H-021, GL10-011, AS11-017, AS12-042 / — / TB\par
+\noindent\textbf{N045 Thought echo.} A person hears their own thoughts repeated aloud after thinking them, without an external speaker. D3 H-018 / FR, GL10, T\par
+\noindent\textbf{N046 Thought insertion.} Thoughts experienced as foreign are attributed to placement in the mind by an outside agent. D1 D-011, W-018, H-019, GL10-009, AS11-018, AS12-043 / —\par
+\noindent\textbf{N047 Thought withdrawal.} A person experiences thoughts as taken from the mind by an outside agent. D1 D-010, W-019, H-020, GL10-008, AS11-019, AS12-044 / —\par
+\noindent\textbf{N049 Verbal auditory hallucinations.} A person hears speech or voices without a corresponding external speaker. D4 H-026, W-046 / W, FR, AS12\par
+\noindent\textbf{N050 Visual hallucinations.} A person sees an image or scene with perceptual reality without a corresponding visual stimulus. D2 D-094, H-063, AS11-006, AS12-031 / W\par
+\noindent\textbf{N051 Voices commenting.} A hallucinated voice gives a running account of the person's actions or thoughts. D2 H-024, AS11-002, AS12-027 / FR\par
+\noindent\textbf{N052 Voices conversing.} Two or more hallucinated voices are heard exchanging remarks with each other. D2 AS11-003, AS12-028 / FR\par
+\noindent\textbf{N054 Alogia.} A clinically assessed negative symptom involving diminished verbal productivity, evaluated through speech quantity and spontaneous expansion across adequate conversational opportunities. D1 CON10-008, AS10-002, AS30-002, E-005, E-052, GL10-018 / W, E, AS12\par
+\noindent\textbf{N055 Anhedonia.} Pleasure experienced during rewarding activities or anticipated from them is diminished. D1 E-002, CON10-010, CON10-014, AS10-006, AS30-004, W-027, W-063, D-040, GL10-019 / W\par
+\noindent\textbf{N056 Anticipatory anhedonia.} Expected enjoyment of future rewarding activities is diminished. D1 AS30-019, E-007 / E\par
+\noindent\textbf{N057 Apathy.} A person shows diminished interest, concern or emotional involvement in matters that would ordinarily engage them. D3 E-053, H-043 / W, AS12, D\par
+\noindent\textbf{N058 Asociality.} The drive to form or maintain relationships is diminished, with reduced inclination toward social interaction. D1 D-041, CON10-009, CON10-015, AS30-003, W-026, W-062, E-003, E-022, E-023 / E\par
+\noindent\textbf{N059 Avolition.} Diminished drive leads to reduced initiation or persistence in purposeful activity. D1 CON10-011, CON10-016, AS10-003, AS30-005, AS50-010, W-025, W-061, D-038, D-049, D-086, GL10-017, E-001, E-053, H-069, H-081, H-114 / W, AS12, D\par
+\noindent\textbf{N060 Blunted affect.} The range and intensity of expressed emotion are severely reduced, with some expression still evident. D3 H-068, H-095, H-113, GL10-028, E-004, E-028, CON10-007, CON10-013, AS21-008, AS30-001, W-058, E-012, E-013 / W (grade), P (comparison)\par
+\noindent\textbf{N061 Constricted affect.} The range and intensity of expressed emotion are markedly narrowed while appreciable expression remains. D1 W-058 / —\par
+\noindent\textbf{N062 Consummatory anhedonia.} Enjoyment is diminished while a potentially rewarding experience is occurring. D1 AS30-019, E-006 / E\par
+\noindent\textbf{N063 Curbing of interests.} Interest in surrounding events and ideas is restricted in breadth or intensity. D1 E-018, E-019 / —\par
+\noindent\textbf{N064 Diminished emotional expression.} Emotion is conveyed less fully through facial movement, gesture, gaze or vocal modulation. D1 W-022, GL10-015, AS10-001, E-051, D-037, D-048, GL10-016, H-080, AS50-009 / AS12, W, E\par
+\noindent\textbf{N065 Diminished sense of purpose.} Personal goals are sparse or weakly sustained as a result of limited motivational drive. D1 E-020, E-021 / W\par
+\noindent\textbf{N066 Flat affect.} Observable emotional expression is absent or nearly absent across expressive channels. D1 W-058 / —\par
+\noindent\textbf{N067 Reduced self-initiation.} The person initiates purposeful actions less often than expected when opportunities to act are available. D5 H-096 / E\par
+\noindent\textbf{N068 Poverty of speech.} The amount of speech produced is reduced despite opportunities to speak. D2 D-039, W-023, W-024, W-059, W-060, W-077, H-044, E-017, CON10-012, AS12-009, E-016, AS40-004, AS30-017 / C\par
+\noindent\textbf{N069 Reduced motivation.} The subjective drive to undertake or pursue activities is diminished. D5 GL10-020 / W p.194, E Box 1, D PDF 225\par
+\noindent\textbf{N070 Altered intensity or quality of colors or sounds.} Existing colors or sounds seem abnormally intense or qualitatively changed. D5 H-012 / D\par
+\noindent\textbf{N072 Bizarre dress or appearance.} Clothing or a deliberate change in appearance is strikingly incongruous with the immediate setting. D2 AS11-021, AS12-046 / W\par
+\noindent\textbf{N074 Grandiosity.} A person expresses an exaggerated view of their own importance, abilities or identity. D3 AS21-005 / W, P\par
+\noindent\textbf{N075 Behavior suggesting hallucinations.} The person appears to attend or respond to a sensory event for which an observer can identify no corresponding source. D5 AS21-003 / P, item P3, behavior branch\par
+\noindent\textbf{N076 Ideas of reference.} Ordinary events are interpreted as personally significant while some doubt about that interpretation remains. D1 AS12-039, D-051, W-072 / —\par
+\noindent\textbf{N078 Magical thinking.} A person attributes causal power over events or others to thoughts, wishes or rituals without an ordinary causal link. D3 D-052 / M\par
+\noindent\textbf{N081 Felt presence.} The person senses someone nearby without clear sensory evidence of another person's presence. D3 D-054 / F\par
+\noindent\textbf{N082 Contextually inappropriate social or sexual behavior.} Social or sexual conduct is markedly incongruous with the interpersonal setting after consideration of relevant social norms. D2 AS11-022, AS12-047 / W\par
+\noindent\textbf{N083 Suspiciousness.} A person interprets other people's behavior with mistrust and anticipates possible threat. D3 GL10-026, AS21-006 / W, P\par
+\noindent\textbf{N084 Thought blocking.} An ongoing thought abruptly disappears, often interrupting speech with a sudden silence. D2 E-042, AS12-011 / W, P\par
+\noindent\textbf{N085 Unpredictable agitation.} Episodes of heightened motor restlessness or excitement occur unpredictably. D5 D-026 / W, P\par
+\noindent\textbf{N087 Unusual or odd beliefs.} A belief departs markedly from shared expectations without reaching delusional conviction. D5 D-084, D-050 / —\par
+\noindent\textbf{N088 Unusual perceptual experiences.} A person reports a specific anomalous sensory experience described as attenuated in perceptual reality. D5 D-053, D-085 / —\par
+\noindent\textbf{N089 Unusual thought content.} The content of thinking includes markedly strange, implausible or fantastic ideas. D3 GL10-025, AS21-023 / P\par
+\noindent\textbf{N090 Diminished capacity for intimacy and closeness.} The person has difficulty experiencing affection or emotional closeness in personal relationships. D2 AS12-020 / E\par
+\noindent\textbf{N091 Affective nonresponsiveness.} Expected visible emotional reactions to interpersonal or affective cues are diminished. D2 AS12-005 / E\par
+\noindent\textbf{N092 Aimlessness.} Activity appears to lack a discernible goal or sustained direction. D2 H-083, H-049 / W\par
+\noindent\textbf{N097 Decreased spontaneous movements.} Unprompted shifts of posture or body movements are unusually infrequent during interaction. D2 AS12-002 / E\par
+\noindent\textbf{N098 Emotional withdrawal.} Interest, involvement and emotional commitment to everyday events are diminished. D3 GL10-029, E-029, AS21-009 / P\par
+\noindent\textbf{N101 Impersistence at work or school.} The person has difficulty sustaining effort on work, study or comparable assigned tasks. D2 AS12-015 / E\par
+\noindent\textbf{N103 Lack of spontaneity and flow of conversation.} Conversation becomes less fluid and productive, requiring greater prompting to continue. D3 E-033, AS21-013 / P\par
+\noindent\textbf{N104 Reduced vocal modulation.} The voice shows little variation in pitch or intonation during speech. D2 AS12-007, AS40-001, AS30-015 / E, C\par
+\noindent\textbf{N105 Loss of interest.} Interest in activities or relationships that previously engaged the person declines. D5 H-048, W-037, H-100 / E, H\par
+\noindent\textbf{N108 Passive or apathetic social withdrawal.} Social involvement declines alongside reduced interest and initiative in making contact. D3 GL10-031, E-031, AS21-011 / E, P\par
+\noindent\textbf{N109 Reduced expressive gestures.} Gestures that normally accompany or emphasize spoken communication are infrequent. D2 AS12-003, AS40-003, AS30-016 / E, C\par
+\noindent\textbf{N110 Physical anergia.} The person spends substantial time physically inactive or engaged in low-effort sedentary activity. D2 AS12-016 / E\par
+\noindent\textbf{N111 Poor eye contact.} Gaze toward the conversational partner is unusually infrequent or brief. D2 E-043, AS12-004 / —\par
+\noindent\textbf{N112 Poor nonverbal communication.} Facial, vocal, gaze or postural signals convey unusually little information during interaction. D2 H-098 / E\par
+\noindent\textbf{N113 Poor rapport.} Interaction with the interviewer shows limited openness, reciprocity or interpersonal engagement. D3 GL10-030, E-030, AS21-010 / P\par
+\noindent\textbf{N117 Reduced engagement in pleasurable activities.} The person takes part less often in activities associated with pleasure. D5 D-042 / E\par
+\noindent\textbf{N120 Social withdrawal.} The person retreats from relationships or reduces ongoing social interactions. D3 H-046, H-102, E-047, D-057 / W\par
+\noindent\textbf{N121 Reduced spontaneous elaboration.} The speaker contributes little additional information without prompting beyond the immediate answer. D4 AS30-018 / E Box 1, P N6 comparison only\par
+\noindent\textbf{N123 Reduced facial emotional expression.} The face shows diminished animation as the emotional content of conversation changes. D2 AS12-001, AS40-002, AS30-014 / E, C\par
+\noindent\textbf{N124 Underactivity.} The person's overall activity is reduced relative to their usual level or available opportunities. D5 H-094 / E\par
+\noindent\textbf{O00 Psychiatric clinical finding.} A clinically described alteration of experience, thought, expression or behavior relevant to psychiatric assessment. Local organizational definition W pp.193--194, D PDF 208--210\par
+\noindent\textbf{O01 Perceptual finding.} An alteration of sensory experience or the felt presence of another person. Local organizational definition H F20 PDF 99, D PDF 209 and 226\par
+\noindent\textbf{O02 Thought content finding.} A clinically salient feature of what a person believes, suspects or attributes meaning to. Local organizational definition D PDF 208--209 and 226, P G9\par
+\noindent\textbf{O03 Agency or thought privacy finding.} An alteration in attributed control, ownership or direct accessibility of personal mental events or actions. Local organizational definition W 6A20(d), W p.695, TB definitions 1--3\par
+\noindent\textbf{O04 Speech and language finding.} A clinical alteration in spoken output, word formation, delivery or discourse. Local organizational definition AS11 V.26--33, E Box 1, C items 11 and 13\par
+\noindent\textbf{O05 Discourse organization finding.} An alteration of the links, sequencing, relevance or reasoning of spoken discourse. Local organizational definition D PDF 209, AS12 V.26--33\par
+\noindent\textbf{O06 Behavioral finding.} An observable or reported pattern of activity, movement or overt conduct. Local organizational definition W p.193, AS12 U.14--16 and V.21--22\par
+\noindent\textbf{O07 Social relatedness finding.} An alteration of interpersonal contact, social inclination, capacity for closeness or engagement in interaction. Local organizational definition E Box 1, AS12 U.20--21, P N3--4\par
+\noindent\textbf{O08 Motivation or goal pursuit finding.} A finding concerning drive, goal formation or the initiation, direction or persistence of activity in relation to goals, including absent goal direction. Local organizational definition E Boxes 1--3, GL10 diagnosis\par
+\noindent\textbf{O09 Expressive communication finding.} An alteration of outward emotional display or nonverbal signaling through face, voice, gaze, movement or gesture. Local organizational definition D PDF 210, C items 10--12, H F20.5\par
+\noindent\textbf{O10 Interest or emotional involvement finding.} A change or restriction in interest, concern or emotional investment. Local organizational definition E Box 2, W p.688, P N2\par
+\noindent\textbf{C002 Positive symptoms.} A retrieval grouping for positive psychotic phenomena and findings relevant to their assessment. Source heading with local grouping rule W pp.191,193, D PDF 225--226\par
+\noindent\textbf{C003 Negative symptoms.} A retrieval grouping for negative phenomena and findings relevant to their assessment. Source heading with local grouping rule W pp.191,194, E Box 1\par
+\noindent\textbf{O11 Thought process finding.} A disturbance in the continuity or organization of thinking itself. Local organizational definition W glossary Disorganized thinking and Thought blocking, D PDF 209\par
+\noindent\textbf{D} DSM-5-TR, APA 2022\par
+\noindent\textbf{W} ICD-11 CDDR, WHO 2024\par
+\noindent\textbf{H} ICD-10 CDDG, WHO 1992\par
+\noindent\textbf{GL10} Canadian assessment guideline, 2017\par
+\noindent\textbf{E} EPA assessment guidance, 2021\par
+\noindent\textbf{CON10} NIMH-MATRICS consensus, 2006\par
+\noindent\textbf{AS10} Andreasen, 1990\par
+\noindent\textbf{AS11} DIGS 3.0 SAPS form, 3 Nov 1999\par
+\noindent\textbf{AS12} DIGS 3.0 reference manual, 7 Dec 1999\par
+\noindent\textbf{AS20} Kay et al., PANSS 1987\par
+\noindent\textbf{AS21} Saudi MOH v1, Dec 2021, PANSS\par
+\noindent\textbf{AS30} Kirkpatrick et al., BNSS 2011\par
+\noindent\textbf{AS40} Kring et al., CAINS 2013\par
+\noindent\textbf{AS50} APA psychosis dimensions, 2018 update\par
+\noindent\textbf{AS60} Haddock et al., PSYRATS 1999\par
+\noindent\textbf{AS61} PSYRATS multisite study, 2014\par
+\noindent\textbf{P} PANSS Rating Criteria, undated reproduction\par
+\noindent\textbf{C} Blanchard et al., CAINS v1.0 manual, 2012\par
+\noindent\textbf{FR} Townsend \& De Giorgi, BJPsych Advances 2019\par
+\noindent\textbf{J} Hersh and Borum 1998\par
+\noindent\textbf{T} Khoe, Chang and Ho 2025\par
+\noindent\textbf{K} American Psychological Association 2023\par
+\noindent\textbf{M} American Psychological Association 2018\par
+\noindent\textbf{F} Barnby et al. 2023\par
+\noindent\textbf{TB} Pawar and Spence 2003\par
+\noindent\textbf{HPO} hp/releases/2026-09-01\par
+\noindent\textbf{EMP} PMID 34008477\par
+\endgroup

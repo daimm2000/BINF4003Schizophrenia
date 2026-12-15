@@ -1,85 +1,232 @@
-\section*{Appendix B. Evaluation rubrics and samples}
-\subsection*{A1 Source fidelity}
-\textbf{5:} Preserves all material defining meaning and qualifications in the supplied sources, without unsupported defining conditions.\par
-\textbf{4:} Preserves the defining meaning; only minor wording or nonessential detail needs correction.\par
-\textbf{3:} Preserves the central meaning but omits or weakens one material defining feature.\par
-\textbf{2:} Omits several material features or introduces a substantial unsupported condition.\par
-\textbf{1:} Contradicts the source or fundamentally changes the clinical construct.\par
-\subsection*{A2 Boundary clarity}
-\textbf{5:} Clearly distinguishes relevant neighboring phenomena supported by the supplied sources.\par
-\textbf{4:} Main boundaries are clear; a minor edge-case ambiguity remains.\par
-\textbf{3:} One material boundary remains ambiguous in a common coding situation.\par
-\textbf{2:} Several material boundaries are unclear and common cases are likely to be conflated.\par
-\textbf{1:} Explicitly conflates clinically distinct phenomena or states an incorrect boundary.\par
-\subsection*{A3 Operational clarity}
-\textbf{5:} The definition permits supported, unsupported and unclear annotations to be distinguished.\par
-\textbf{4:} Common cases can be coded consistently; only unusual edge cases need clarification.\par
-\textbf{3:} Common cases require additional interpretation or coding instructions.\par
-\textbf{2:} Wording is too vague for reasonably consistent annotation.\par
-\textbf{1:} Definition is circular, internally inconsistent or unusable for coding.\par
-\subsection*{B1 Subsumption validity}
-\textbf{5:} The supplied child definition entails the parent definition; no valid counterexample is identified. This is a review judgment, not a formal proof.\par
-\textbf{4:} Subsumption is supported; only a nonmaterial wording clarification is needed.\par
-\textbf{3:} Subsumption would require one material qualification or definition revision.\par
-\textbf{2:} A substantial counterexample or conceptual mismatch makes major revision necessary.\par
-\textbf{1:} A clear valid counterexample shows that the child need not satisfy the parent definition.\par
-\subsection*{B2 Relation-type correctness}
-\textbf{5:} The proposed relation type accurately represents the connection and is clearly distinguished from alternatives.\par
-\textbf{4:} The type is appropriate; a minor explanatory detail remains unclear.\par
-\textbf{3:} Two plausible relation types remain materially ambiguous.\par
-\textbf{2:} The evidence more strongly supports a different relation type.\par
-\textbf{1:} The type is clearly wrong, such as treating an indicator, membership, association or cause as is\_a.\par
-\subsection*{B3 Placement specificity}
-\textbf{5:} No intermediate concept in the supplied comparison catalog provides a better source-supported placement. An unsupported refinement earns no credit.\par
-\textbf{4:} Placement is justified; an alternative has only weak support.\par
-\textbf{3:} An intermediate placement may be preferable, but its applicability needs clarification.\par
-\textbf{2:} There is substantial support for a more appropriate intermediate placement.\par
-\textbf{1:} A clearly applicable intermediate concept in the supplied catalog is bypassed.\par
-\subsection*{C1 Evidence support}
-\textbf{5:} All submitted clinical annotations are supported by the quoted patient passages and the supplied coding rules.\par
-\textbf{4:} Annotations are supported overall; only a minor nonmaterial mismatch remains.\par
-\textbf{3:} Only a broader or materially qualified interpretation is supported for at least one annotation.\par
-\textbf{2:} A key annotation lacks adequate evidence and needs substantial downgrading or removal.\par
-\textbf{1:} An annotation contradicts the passage or adds a clear unsupported clinical meaning.\par
-\subsection*{C2 Appropriate specificity}
-\textbf{5:} Uses the most specific supported representation within the supplied available candidate catalog.\par
-\textbf{4:} Representation is defensible and only slightly broader than necessary, without losing a material distinction.\par
-\textbf{3:} An unnecessarily broad representation loses a material supported distinction.\par
-\textbf{2:} Representation is substantially too broad or partially more specific than the evidence permits.\par
-\textbf{1:} Representation clearly asserts specificity that the source does not support.\par
-\subsection*{C3 Context fidelity}
-\textbf{5:} Preserves patient attribution, assertion, time and relevant evidence attribution.\par
-\textbf{4:} Only nonessential context is omitted.\par
-\textbf{3:} One material contextual element is ambiguous without reversing its meaning.\par
-\textbf{2:} Several material context elements are missing or incorrectly assigned.\par
-\textbf{1:} Context is reversed or misrepresented, such as unknown to absent, historical to current, or another person to the index patient.\par
-\subsection*{C4 Information preservation}
-\textbf{5:} Retains all prespecified, in-scope distinctions in the focal paragraph using the supplied catalog.\par
-\textbf{4:} Only a minor distinction is lost.\par
-\textbf{3:} One material in-scope distinction is lost without introducing a false claim.\par
-\textbf{2:} Several material in-scope distinctions are lost, substantially weakening representation.\par
-\textbf{1:} Collapses or omits distinctions in a way that fundamentally changes the represented clinical meaning.\par
-\subsection*{Definition sample and comparison material}
-A-001: Delusion. Neighbors: Delusion of control, Political-identity delusion, Persecutory delusion, Delusion of reference, Delusion of special mission, Delusional jealousy, Thought-content finding, Grandiose delusion, Positive symptom grouping, Religious delusion, Somatic delusion\par
-A-002: Delusional perception. Neighbors: Thought-content finding\par
-A-003: Delusion of special mission. Neighbors: Delusion, Grandiose delusion\par
-A-004: Alogia. Neighbors: Poverty of speech content, Reduced speech quantity, Reduced spontaneous elaboration, Five negative domains grouping, Speech or language finding\par
-A-005: Blunted affect. Neighbors: Flattened affect, Reduced facial emotional expression, Reduced vocal emotional expression, Reduced expressive gestures, Diminished emotional range, Emotional expression finding, Five negative domains grouping\par
-A-006: Reduced facial emotional expression. Neighbors: Flattened affect, Blunted affect, Reduced vocal emotional expression, Reduced expressive gestures, Diminished emotional range, Emotional expression finding\par
-A-007: Asociality. Neighbors: Reduced social drive, Reduced social interaction, Five negative domains grouping, Social interaction finding\par
-A-008: Reduced speech quantity. Neighbors: Alogia, Speech or language finding\par
-A-009: Referential experience. Neighbors: Thought-content finding\par
-A-010: Externally controlled feelings. Neighbors: Altered agency experience\par
-\subsection*{Relation sample}
-B-001: Alogia is\_a Speech or language finding (retained candidate)\par
-B-002: Reduced facial emotional expression is\_a Emotional expression finding (retained candidate)\par
-B-003: Religious-identity delusion is\_a Religious delusion (retained candidate)\par
-B-004: Delusion of special mission is\_a Grandiose delusion (challenge)\par
-B-005: Alogia has\_indicator Reduced speech quantity (retained candidate)\par
-B-006: Alogia member\_of Five negative domains grouping (retained candidate)\par
-B-007: Reduced social interaction is\_a Social interaction finding (retained candidate)\par
-B-008: Asociality has\_indicator Reduced social interaction (retained candidate)\par
-B-009: Reduced social interaction is\_a Asociality (challenge)\par
-B-010: Reduced speech quantity is\_a Alogia (challenge)\par
-\subsection*{Revised C comparison}
-The paired design preserves all baseline HPO annotations and adds eligible local candidates without using old mapping grades. Six pairs contain twelve additional annotations; four pairs are identical. B1/B3 are not applicable to non-is\_a links. Empty C bundles cannot earn numeric support, specificity or context scores. No gold-standard labels are supplied.
+\clearpage\section*{Appendix B. Relationships}\begingroup\small\raggedright\setlength{\parskip}{5pt}
+\noindent\textbf{R0001 N001 is a N028.} Auditory hallucinations is a subtype of Hallucinations.\par
+\noindent\textbf{R0002 N004 is a O05.} Circumstantiality is a subtype of Discourse organization finding.\par
+\noindent\textbf{R0003 N005 is a O05.} Clanging is a subtype of Discourse organization finding.\par
+\noindent\textbf{R0004 N006 is a N049.} Command auditory hallucinations is a subtype of Verbal auditory hallucinations.\par
+\noindent\textbf{R0005 N008 is a N010.} Delusion of being controlled is a subtype of Delusions.\par
+\noindent\textbf{R0006 N008 is a O03.} Delusion of being controlled is a subtype of Agency or thought privacy finding.\par
+\noindent\textbf{R0007 N009 is a N010.} Delusional perception is a subtype of Delusions.\par
+\noindent\textbf{R0008 N010 is a O02.} Delusions is a subtype of Thought content finding.\par
+\noindent\textbf{R0009 N013 is a N010.} Delusions of guilt or sin is a subtype of Delusions.\par
+\noindent\textbf{R0010 N014 is a N010.} Delusions of jealousy is a subtype of Delusions.\par
+\noindent\textbf{R0011 N015 is a N010.} Delusions of mind reading is a subtype of Delusions.\par
+\noindent\textbf{R0012 N015 is a O03.} Delusions of mind reading is a subtype of Agency or thought privacy finding.\par
+\noindent\textbf{R0013 N016 is a N010.} Delusions of reference is a subtype of Delusions.\par
+\noindent\textbf{R0014 N018 is a O05.} Derailment is a subtype of Discourse organization finding.\par
+\noindent\textbf{R0015 N019 is a O06.} Disorganized behavior is a subtype of Behavioral finding.\par
+\noindent\textbf{R0016 N020 is a O05.} Disorganized speech is a subtype of Discourse organization finding.\par
+\noindent\textbf{R0017 N021 is a O11.} Disorganized thinking is a subtype of Thought process finding.\par
+\noindent\textbf{R0018 N022 is a O05.} Distractible speech is a subtype of Discourse organization finding.\par
+\noindent\textbf{R0019 N023 is a N010.} Erotomanic delusions is a subtype of Delusions.\par
+\noindent\textbf{R0020 N024 is a O03.} Experiences of influence, passivity or control is a subtype of Agency or thought privacy finding.\par
+\noindent\textbf{R0021 N026 is a N010.} Grandiose delusions is a subtype of Delusions.\par
+\noindent\textbf{R0022 N027 is a N028.} Gustatory hallucinations is a subtype of Hallucinations.\par
+\noindent\textbf{R0023 N028 is a O01.} Hallucinations is a subtype of Perceptual finding.\par
+\noindent\textbf{R0024 N029 is a O05.} Illogicality is a subtype of Discourse organization finding.\par
+\noindent\textbf{R0025 N030 is a N020.} Incoherence is a subtype of Disorganized speech.\par
+\noindent\textbf{R0026 N031 is a O05.} Irrelevant speech is a subtype of Discourse organization finding.\par
+\noindent\textbf{R0027 N032 is a O04.} Neologisms is a subtype of Speech and language finding.\par
+\noindent\textbf{R0028 N033 is a N010.} Nihilistic delusions is a subtype of Delusions.\par
+\noindent\textbf{R0029 N035 is a N001.} Nonverbal auditory hallucinations is a subtype of Auditory hallucinations.\par
+\noindent\textbf{R0030 N036 is a N028.} Olfactory hallucinations is a subtype of Hallucinations.\par
+\noindent\textbf{R0031 N037 is a N010.} Persecutory delusions is a subtype of Delusions.\par
+\noindent\textbf{R0032 N038 is a O04.} Pressure of speech is a subtype of Speech and language finding.\par
+\noindent\textbf{R0033 N040 is a N010.} Somatic delusions is a subtype of Delusions.\par
+\noindent\textbf{R0034 N041 is a N028.} Somatic hallucinations is a subtype of Hallucinations.\par
+\noindent\textbf{R0035 N042 is a N028.} Tactile hallucinations is a subtype of Hallucinations.\par
+\noindent\textbf{R0036 N043 is a O05.} Tangentiality is a subtype of Discourse organization finding.\par
+\noindent\textbf{R0037 N044 is a O03.} Thought broadcasting is a subtype of Agency or thought privacy finding.\par
+\noindent\textbf{R0038 N045 is a N001.} Thought echo is a subtype of Auditory hallucinations.\par
+\noindent\textbf{R0039 N046 is a N024.} Thought insertion is a subtype of Experiences of influence, passivity or control.\par
+\noindent\textbf{R0040 N047 is a N024.} Thought withdrawal is a subtype of Experiences of influence, passivity or control.\par
+\noindent\textbf{R0041 N049 is a N001.} Verbal auditory hallucinations is a subtype of Auditory hallucinations.\par
+\noindent\textbf{R0042 N050 is a N028.} Visual hallucinations is a subtype of Hallucinations.\par
+\noindent\textbf{R0043 N051 is a N049.} Voices commenting is a subtype of Verbal auditory hallucinations.\par
+\noindent\textbf{R0044 N052 is a N049.} Voices conversing is a subtype of Verbal auditory hallucinations.\par
+\noindent\textbf{R0045 N054 is a O04.} Alogia is a subtype of Speech and language finding.\par
+\noindent\textbf{R0046 N055 is a O00.} Anhedonia is a subtype of Psychiatric clinical finding.\par
+\noindent\textbf{R0047 N056 is a N055.} Anticipatory anhedonia is a subtype of Anhedonia.\par
+\noindent\textbf{R0048 N057 is a O10.} Apathy is a subtype of Interest or emotional involvement finding.\par
+\noindent\textbf{R0049 N058 is a O07.} Asociality is a subtype of Social relatedness finding.\par
+\noindent\textbf{R0050 N059 is a O08.} Avolition is a subtype of Motivation or goal pursuit finding.\par
+\noindent\textbf{R0051 N060 is a N064.} Blunted affect is a subtype of Diminished emotional expression.\par
+\noindent\textbf{R0052 N061 is a N064.} Constricted affect is a subtype of Diminished emotional expression.\par
+\noindent\textbf{R0053 N062 is a N055.} Consummatory anhedonia is a subtype of Anhedonia.\par
+\noindent\textbf{R0054 N063 is a O10.} Curbing of interests is a subtype of Interest or emotional involvement finding.\par
+\noindent\textbf{R0055 N064 is a O09.} Diminished emotional expression is a subtype of Expressive communication finding.\par
+\noindent\textbf{R0056 N065 is a O08.} Diminished sense of purpose is a subtype of Motivation or goal pursuit finding.\par
+\noindent\textbf{R0057 N066 is a N064.} Flat affect is a subtype of Diminished emotional expression.\par
+\noindent\textbf{R0058 N067 is a O06.} Reduced self-initiation is a subtype of Behavioral finding.\par
+\noindent\textbf{R0059 N067 is a O08.} Reduced self-initiation is a subtype of Motivation or goal pursuit finding.\par
+\noindent\textbf{R0061 N069 is a O08.} Reduced motivation is a subtype of Motivation or goal pursuit finding.\par
+\noindent\textbf{R0062 N070 is a O01.} Altered intensity or quality of colors or sounds is a subtype of Perceptual finding.\par
+\noindent\textbf{R0063 N072 is a O06.} Bizarre dress or appearance is a subtype of Behavioral finding.\par
+\noindent\textbf{R0064 N074 is a O02.} Grandiosity is a subtype of Thought content finding.\par
+\noindent\textbf{R0065 N075 is a O06.} Behavior suggesting hallucinations is a subtype of Behavioral finding.\par
+\noindent\textbf{R0066 N076 is a O02.} Ideas of reference is a subtype of Thought content finding.\par
+\noindent\textbf{R0067 N078 is a O02.} Magical thinking is a subtype of Thought content finding.\par
+\noindent\textbf{R0068 N081 is a O01.} Felt presence is a subtype of Perceptual finding.\par
+\noindent\textbf{R0069 N082 is a O06.} Contextually inappropriate social or sexual behavior is a subtype of Behavioral finding.\par
+\noindent\textbf{R0070 N083 is a O02.} Suspiciousness is a subtype of Thought content finding.\par
+\noindent\textbf{R0071 N084 is a O11.} Thought blocking is a subtype of Thought process finding.\par
+\noindent\textbf{R0072 N085 is a O06.} Unpredictable agitation is a subtype of Behavioral finding.\par
+\noindent\textbf{R0073 N087 is a O02.} Unusual or odd beliefs is a subtype of Thought content finding.\par
+\noindent\textbf{R0074 N088 is a O01.} Unusual perceptual experiences is a subtype of Perceptual finding.\par
+\noindent\textbf{R0075 N089 is a O02.} Unusual thought content is a subtype of Thought content finding.\par
+\noindent\textbf{R0076 N090 is a O07.} Diminished capacity for intimacy and closeness is a subtype of Social relatedness finding.\par
+\noindent\textbf{R0077 N091 is a O09.} Affective nonresponsiveness is a subtype of Expressive communication finding.\par
+\noindent\textbf{R0078 N092 is a O06.} Aimlessness is a subtype of Behavioral finding.\par
+\noindent\textbf{R0079 N092 is a O08.} Aimlessness is a subtype of Motivation or goal pursuit finding.\par
+\noindent\textbf{R0080 N097 is a O06.} Decreased spontaneous movements is a subtype of Behavioral finding.\par
+\noindent\textbf{R0081 N098 is a O10.} Emotional withdrawal is a subtype of Interest or emotional involvement finding.\par
+\noindent\textbf{R0082 N101 is a O06.} Impersistence at work or school is a subtype of Behavioral finding.\par
+\noindent\textbf{R0083 N101 is a O08.} Impersistence at work or school is a subtype of Motivation or goal pursuit finding.\par
+\noindent\textbf{R0084 N103 is a O04.} Lack of spontaneity and flow of conversation is a subtype of Speech and language finding.\par
+\noindent\textbf{R0085 N104 is a O04.} Reduced vocal modulation is a subtype of Speech and language finding.\par
+\noindent\textbf{R0086 N104 is a O09.} Reduced vocal modulation is a subtype of Expressive communication finding.\par
+\noindent\textbf{R0087 N105 is a O10.} Loss of interest is a subtype of Interest or emotional involvement finding.\par
+\noindent\textbf{R0088 N108 is a N120.} Passive or apathetic social withdrawal is a subtype of Social withdrawal.\par
+\noindent\textbf{R0089 N109 is a O09.} Reduced expressive gestures is a subtype of Expressive communication finding.\par
+\noindent\textbf{R0090 N110 is a O06.} Physical anergia is a subtype of Behavioral finding.\par
+\noindent\textbf{R0091 N111 is a O09.} Poor eye contact is a subtype of Expressive communication finding.\par
+\noindent\textbf{R0092 N112 is a O09.} Poor nonverbal communication is a subtype of Expressive communication finding.\par
+\noindent\textbf{R0093 N113 is a O07.} Poor rapport is a subtype of Social relatedness finding.\par
+\noindent\textbf{R0094 N117 is a O06.} Reduced engagement in pleasurable activities is a subtype of Behavioral finding.\par
+\noindent\textbf{R0095 N120 is a O06.} Social withdrawal is a subtype of Behavioral finding.\par
+\noindent\textbf{R0096 N120 is a O07.} Social withdrawal is a subtype of Social relatedness finding.\par
+\noindent\textbf{R0098 N123 is a O09.} Reduced facial emotional expression is a subtype of Expressive communication finding.\par
+\noindent\textbf{R0099 N124 is a O06.} Underactivity is a subtype of Behavioral finding.\par
+\noindent\textbf{R0100 O01 is a O00.} Perceptual finding is a subtype of Psychiatric clinical finding.\par
+\noindent\textbf{R0101 O02 is a O00.} Thought content finding is a subtype of Psychiatric clinical finding.\par
+\noindent\textbf{R0102 O03 is a O00.} Agency or thought privacy finding is a subtype of Psychiatric clinical finding.\par
+\noindent\textbf{R0103 O04 is a O00.} Speech and language finding is a subtype of Psychiatric clinical finding.\par
+\noindent\textbf{R0104 O05 is a O04.} Discourse organization finding is a subtype of Speech and language finding.\par
+\noindent\textbf{R0105 O06 is a O00.} Behavioral finding is a subtype of Psychiatric clinical finding.\par
+\noindent\textbf{R0106 O07 is a O00.} Social relatedness finding is a subtype of Psychiatric clinical finding.\par
+\noindent\textbf{R0107 O08 is a O00.} Motivation or goal pursuit finding is a subtype of Psychiatric clinical finding.\par
+\noindent\textbf{R0108 O09 is a O00.} Expressive communication finding is a subtype of Psychiatric clinical finding.\par
+\noindent\textbf{R0109 O10 is a O00.} Interest or emotional involvement finding is a subtype of Psychiatric clinical finding.\par
+\noindent\textbf{R0110 O11 is a O00.} Thought process finding is a subtype of Psychiatric clinical finding.\par
+\noindent\textbf{R0185 N001 member of C002.} Phenomenon\par
+\noindent\textbf{R0186 N004 member of C002.} Phenomenon\par
+\noindent\textbf{R0187 N005 member of C002.} Phenomenon\par
+\noindent\textbf{R0188 N006 member of C002.} Phenomenon\par
+\noindent\textbf{R0189 N008 member of C002.} Phenomenon\par
+\noindent\textbf{R0190 N009 member of C002.} Phenomenon\par
+\noindent\textbf{R0191 N010 member of C002.} Phenomenon\par
+\noindent\textbf{R0192 N013 member of C002.} Phenomenon\par
+\noindent\textbf{R0193 N014 member of C002.} Phenomenon\par
+\noindent\textbf{R0194 N015 member of C002.} Phenomenon\par
+\noindent\textbf{R0195 N016 member of C002.} Phenomenon\par
+\noindent\textbf{R0196 N018 member of C002.} Phenomenon\par
+\noindent\textbf{R0197 N019 member of C002.} Phenomenon\par
+\noindent\textbf{R0198 N020 member of C002.} Phenomenon\par
+\noindent\textbf{R0199 N021 member of C002.} Phenomenon\par
+\noindent\textbf{R0200 N020 has indicator N022.} Show that incidental stimuli repeatedly break the links between successive utterances.\par
+\noindent\textbf{R0201 N022 member of C002.} Conditional indicator\par
+\noindent\textbf{R0202 N023 member of C002.} Phenomenon\par
+\noindent\textbf{R0203 N024 member of C002.} Phenomenon\par
+\noindent\textbf{R0204 N026 member of C002.} Phenomenon\par
+\noindent\textbf{R0205 N027 member of C002.} Phenomenon\par
+\noindent\textbf{R0206 N028 member of C002.} Phenomenon\par
+\noindent\textbf{R0207 N029 member of C002.} Phenomenon\par
+\noindent\textbf{R0208 N030 member of C002.} Phenomenon\par
+\noindent\textbf{R0209 N031 member of C002.} Phenomenon\par
+\noindent\textbf{R0210 N032 member of C002.} Phenomenon\par
+\noindent\textbf{R0211 N033 member of C002.} Phenomenon\par
+\noindent\textbf{R0212 N035 member of C002.} Phenomenon\par
+\noindent\textbf{R0213 N036 member of C002.} Phenomenon\par
+\noindent\textbf{R0214 N037 member of C002.} Phenomenon\par
+\noindent\textbf{R0216 N038 member of C002.} Related finding\par
+\noindent\textbf{R0217 N040 member of C002.} Phenomenon\par
+\noindent\textbf{R0218 N041 member of C002.} Phenomenon\par
+\noindent\textbf{R0219 N042 member of C002.} Phenomenon\par
+\noindent\textbf{R0220 N043 member of C002.} Phenomenon\par
+\noindent\textbf{R0221 N044 member of C002.} Phenomenon\par
+\noindent\textbf{R0222 N045 member of C002.} Phenomenon\par
+\noindent\textbf{R0223 N046 member of C002.} Phenomenon\par
+\noindent\textbf{R0224 N047 member of C002.} Phenomenon\par
+\noindent\textbf{R0225 N049 member of C002.} Phenomenon\par
+\noindent\textbf{R0226 N050 member of C002.} Phenomenon\par
+\noindent\textbf{R0227 N051 member of C002.} Phenomenon\par
+\noindent\textbf{R0228 N052 member of C002.} Phenomenon\par
+\noindent\textbf{R0229 N054 member of C003.} Phenomenon\par
+\noindent\textbf{R0230 N055 member of C003.} Phenomenon\par
+\noindent\textbf{R0231 N056 member of C003.} Phenomenon\par
+\noindent\textbf{R0232 N069 has indicator N057.} Establish that indifference extends to wanting to undertake activities.\par
+\noindent\textbf{R0233 N057 member of C003.} Conditional indicator\par
+\noindent\textbf{R0234 N058 member of C003.} Phenomenon\par
+\noindent\textbf{R0235 N059 member of C003.} Phenomenon\par
+\noindent\textbf{R0236 N060 member of C003.} Phenomenon\par
+\noindent\textbf{R0237 N061 member of C003.} Phenomenon\par
+\noindent\textbf{R0238 N062 member of C003.} Phenomenon\par
+\noindent\textbf{R0239 N063 member of C003.} Phenomenon\par
+\noindent\textbf{R0240 N064 member of C003.} Phenomenon\par
+\noindent\textbf{R0241 N065 member of C003.} Phenomenon\par
+\noindent\textbf{R0242 N066 member of C003.} Phenomenon\par
+\noindent\textbf{R0243 N059 has indicator N067.} Verify opportunity and diminished drive to begin intended activities.\par
+\noindent\textbf{R0244 N067 member of C003.} Conditional indicator\par
+\noindent\textbf{R0245 N068 member of C003.} Conditional indicator\par
+\noindent\textbf{R0246 N069 member of C003.} Phenomenon\par
+\noindent\textbf{R0248 N070 member of C002.} Related finding\par
+\noindent\textbf{R0249 N019 has indicator N072.} Establish an independent disruption of purposeful conduct in the same setting.\par
+\noindent\textbf{R0250 N072 member of C002.} Conditional indicator\par
+\noindent\textbf{R0251 N026 has indicator N074.} Check whether exceptional status is claimed with fixed conviction despite clear contrary evidence.\par
+\noindent\textbf{R0252 N074 member of C002.} Conditional indicator\par
+\noindent\textbf{R0253 N028 has indicator N075.} Establish recurrent apparent responses without external cues and seek a matching perceptual account.\par
+\noindent\textbf{R0254 N075 member of C002.} Conditional indicator\par
+\noindent\textbf{R0256 N076 member of C002.} Related finding\par
+\noindent\textbf{R0258 N078 member of C002.} Related finding\par
+\noindent\textbf{R0260 N081 member of C002.} Related finding\par
+\noindent\textbf{R0261 N019 has indicator N082.} Identify independent loss of organized purpose and evaluate the norms of the actual interaction.\par
+\noindent\textbf{R0262 N082 member of C002.} Conditional indicator\par
+\noindent\textbf{R0263 N037 has indicator N083.} Identify a specific threat attribution and separately establish evidence resistance and lack of grounds.\par
+\noindent\textbf{R0264 N083 member of C002.} Conditional indicator\par
+\noindent\textbf{R0265 N021 has indicator N084.} Confirm sudden loss of thought in a disrupted train of ideas without an attribution of removal.\par
+\noindent\textbf{R0266 N084 member of C002.} Conditional indicator\par
+\noindent\textbf{R0267 N019 has indicator N085.} Establish concurrent purposeless or incoherent action beyond motor excitement.\par
+\noindent\textbf{R0268 N085 member of C002.} Conditional indicator\par
+\noindent\textbf{R0270 N087 member of C002.} Related finding\par
+\noindent\textbf{R0272 N088 member of C002.} Related finding\par
+\noindent\textbf{R0273 N010 has indicator N089.} Identify a specific belief and investigate conviction, cultural context and contrary evidence.\par
+\noindent\textbf{R0274 N089 member of C002.} Conditional indicator\par
+\noindent\textbf{R0276 N090 member of C003.} Related finding\par
+\noindent\textbf{R0277 N064 has indicator N091.} Compare visible response across appropriate emotional prompts with opportunity to react.\par
+\noindent\textbf{R0278 N091 member of C003.} Conditional indicator\par
+\noindent\textbf{R0279 N065 has indicator N092.} Establish abandoned or poorly sustained life goals linked to limited drive.\par
+\noindent\textbf{R0280 N092 member of C003.} Conditional indicator\par
+\noindent\textbf{R0281 N064 has indicator N097.} Verify reduced movement specifically during emotional communication across contexts.\par
+\noindent\textbf{R0282 N097 member of C003.} Conditional indicator\par
+\noindent\textbf{R0284 N098 member of C003.} Related finding\par
+\noindent\textbf{R0285 N059 has indicator N101.} Establish adequate opportunity and reduced drive to persist after beginning accessible tasks.\par
+\noindent\textbf{R0286 N101 member of C003.} Conditional indicator\par
+\noindent\textbf{R0287 N054 has indicator N103.} Confirm reduced word output or spontaneous expansion across conversational opportunities.\par
+\noindent\textbf{R0288 N103 member of C003.} Conditional indicator\par
+\noindent\textbf{R0289 N064 has indicator N104.} Confirm reduced tonal variation across emotionally varied speech and a suitable language baseline.\par
+\noindent\textbf{R0290 N104 member of C003.} Conditional indicator\par
+\noindent\textbf{R0291 N069 has indicator N105.} Verify diminished desire to pursue previously valued pursuits despite opportunity.\par
+\noindent\textbf{R0292 N105 member of C003.} Conditional indicator\par
+\noindent\textbf{R0293 N058 has indicator N108.} Verify low desire for relationships independent of threats or external barriers.\par
+\noindent\textbf{R0294 N108 member of C003.} Conditional indicator\par
+\noindent\textbf{R0295 N064 has indicator N109.} Establish reduced communicative emphasis during emotionally varied speech with free movement.\par
+\noindent\textbf{R0296 N109 member of C003.} Conditional indicator\par
+\noindent\textbf{R0297 N059 has indicator N110.} Verify diminished goal initiation or persistence due to low drive during accessible activities.\par
+\noindent\textbf{R0298 N110 member of C003.} Conditional indicator\par
+\noindent\textbf{R0299 N064 has indicator N111.} Confirm reduced gaze within a broader loss of emotional signaling relative to usual norms.\par
+\noindent\textbf{R0300 N111 member of C003.} Conditional indicator\par
+\noindent\textbf{R0301 N064 has indicator N112.} Establish that the loss specifically concerns emotional communication across signals.\par
+\noindent\textbf{R0302 N112 member of C003.} Conditional indicator\par
+\noindent\textbf{R0304 N113 member of C003.} Related finding\par
+\noindent\textbf{R0306 N117 member of C003.} Related finding\par
+\noindent\textbf{R0307 N058 has indicator N120.} Confirm diminished desire to form or maintain relationships despite available contact.\par
+\noindent\textbf{R0308 N120 member of C003.} Conditional indicator\par
+\noindent\textbf{R0309 N054 has indicator N121.} Ensure opportunity to expand without prompting and distinguish restricted answers from poor comprehension.\par
+\noindent\textbf{R0310 N121 member of C003.} Conditional indicator\par
+\noindent\textbf{R0311 N064 has indicator N123.} Verify reduced facial animation across varied emotional topics with adequate motor function.\par
+\noindent\textbf{R0312 N123 member of C003.} Conditional indicator\par
+\noindent\textbf{R0313 N059 has indicator N124.} Confirm loss of goal pursuit accompanied by reduced motivation relative to available opportunities.\par
+\noindent\textbf{R0314 N124 member of C003.} Conditional indicator\par
+\noindent\textbf{R0315 N068 is a O04.} Poverty of speech is a subtype of Speech and language finding.\par
+\noindent\textbf{R0316 N121 is a O04.} Reduced spontaneous elaboration is a subtype of Speech and language finding.\par
+\noindent\textbf{R0317 N054 has indicator N068.} Confirm low word output across adequate open conversation. Examine unprompted expansion, comprehension, language and context before interpreting a negative symptom.\par
+\endgroup
