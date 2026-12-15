@@ -16,11 +16,11 @@
 \maketitle
 \small
 \abstractSection
-{To develop and evaluate an HPO-based taxonomy extension of positive and negative symptoms for encoding schizophrenia clinical narratives.}
-{We extracted concepts and definitions from diagnostic standards, guidelines, and assessment instruments to describe schizophrenia's positive and negative symptoms. The concepts were mapped to HPO terms that were exact matches or semantically related. The concepts without mapping were served as local extension, and HPO terms without definitions were filled with extracted term definition. We then built the taxonomy hierarchy based on subtype relations and symptom group memberships. We assessed the usefulness and correctness of the taxonomy with clinical narrative term extraction tasks.}
-{The taxonomy contained 92 clinical concepts, which include 53 clinical phenomena, 28 conditional indicators, and 11 related findings. Of these, 56 concepts are positive symptoms related, and 36 concepts are negative symptoms related. 21 concepts have exact or close semantic correspondence to HPO terms. The final hierarchy contained 106 nodes with 230 typed relationships and a depth of six layers. LLM as judge showed xxx performance.}
-{}
-{The guideline-driven taxonomy helped enrich HPO terms with broader clinical implications. The taxonomy can better assist clinicians and researchers in extracting symptoms from clinical narratives. Future work will need to focus on more comprehensive expert evaluation as well as extending this framework to other psychiatric disorders.}
+{To develop an HPO-based taxonomy for representing positive and negative symptoms in schizophrenia case narratives.}
+{We extracted concepts from clinical standards, guidelines and assessments, screened HPO for relevant phenotypes, and merged the two inventories. We annotated shared observations from published cases using the complete HPO vocabulary and the focused extension. A paired language-model evaluation assessed the resulting annotations alongside sampled definitions and subtype relations.}
+{Screening identified 59 HPO terms. Of 92 source-derived concepts, eight reused HPO identifiers and 84 retained local identifiers. The integrated taxonomy contained 143 clinical identifiers. The case corpus yielded 175 symptom observations and 41 supplementary indicators from 20 reports.}
+{Typed relationships distinguish symptom subtypes from observations that can support a clinical inference. The comparison uses a development corpus with repeated observations across encounters.}
+{The extension preserves HPO identifiers alongside clinical distinctions drawn from psychiatric sources and provides an explicit basis for evaluating narrative representation.}
 {Schizophrenia, positive symptoms, negative symptoms, clinical taxonomy, Human Phenotype Ontology}
 \end{minipage}\par\vspace{5pt}\noindent\rule{\textwidth}{0.2em}\end{minipage}\vspace{12pt} }]
 \input{body}
@@ -35,6 +35,6 @@ This terminology study used published materials and ontology entries. It involve
 Conversational AI assisted with extraction, definition synthesis, hierarchy construction, HPO comparisons and drafting. The proposed classifications await independent clinical adjudication.
 
 \section*{Supplementary material}
-Appendix A lists concepts and sources, Appendix B lists relationships and Appendix C reports HPO comparisons.
+Appendix A lists concepts and sources, Appendix B lists relationships and Appendix C reports HPO comparisons, case sources and scoring anchors.
 \input{references}
 \end{document}

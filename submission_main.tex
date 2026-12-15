@@ -18,15 +18,15 @@ Michelle Dai
 \par Keywords: Schizophrenia, positive symptoms, negative symptoms, clinical taxonomy, Human Phenotype Ontology
 \end{titlepage}
 \section*{ABSTRACT}
-\textbf{Objective} To organize clinical findings relevant to schizophrenia and assess how well the Human Phenotype Ontology (HPO) preserves their meaning.
+\textbf{Objective} To develop an HPO-based taxonomy for representing positive and negative symptoms in schizophrenia case narratives.
 
-\textbf{Materials and Methods} We extracted terms and definitions from diagnostic standards, guidelines and assessment instruments. We constructed a hierarchy independently of HPO, separating subtype relations from conditional evidence and symptom group membership. We compared clinical concepts with HPO definitions and ancestral constraints.
+\textbf{Materials and Methods} We extracted concepts from clinical standards, guidelines and assessments, screened HPO for relevant phenotypes, and merged the two inventories. We annotated shared observations from published cases using the complete HPO vocabulary and the focused extension. A paired language-model evaluation assessed the resulting annotations alongside sampled definitions and subtype relations.
 
-\textbf{Results} The taxonomy contained 53 clinical phenomena, 28 conditional indicators and 11 related findings. Its 106 nodes were connected by 230 relationships. Nine of 92 clinical concepts had Exact HPO matches and 12 had Close matches (combined 22.8\%). Correspondence was higher for phenomena (30.2\%) than for indicators (14.3\%). Eight concepts qualified for direct identifier reuse. Only 10 of 110 subtype links had distinct Exact or Close endpoints, all involving hallucinations or delusions.
+\textbf{Results} Screening identified 59 HPO terms. Of 92 source-derived concepts, eight reused HPO identifiers and 84 retained local identifiers. The integrated taxonomy contained 143 clinical identifiers. The case corpus yielded 175 symptom observations and 41 supplementary indicators from 20 reports.
 
-\textbf{Discussion} Clinical role influenced the interpretation of coverage. A term could preserve an observation while omitting its clinical significance, or imply restrictions unsupported by the observation.
+\textbf{Discussion} Typed relationships distinguish symptom subtypes from observations that can support a clinical inference. The comparison uses a development corpus with repeated observations across encounters.
 
-\textbf{Conclusion} Separating findings from the evidence used to infer them makes the limits of HPO representation explicit. Independent clinical review and testing on patient narratives are needed.
+\textbf{Conclusion} The extension preserves HPO identifiers alongside clinical distinctions drawn from psychiatric sources and provides an explicit basis for evaluating narrative representation.
 \clearpage
 \input{body}
 \#\# Acknowledgments
@@ -59,6 +59,6 @@ Conversational AI assisted with extraction, definition synthesis, hierarchy cons
 
 \#\# Supplementary material
 
-Appendix A lists concepts and sources, Appendix B lists relationships and Appendix C reports HPO comparisons.
+Appendix A lists concepts and sources, Appendix B lists relationships and Appendix C reports HPO comparisons, case sources and scoring anchors.
 \input{references}
 \end{document}

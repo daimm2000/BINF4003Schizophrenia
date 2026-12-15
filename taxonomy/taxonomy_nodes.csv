@@ -1,28 +1,98 @@
-Node ID,Preferred Clinical Term,Accepted Synonyms,Node Type,Clinical Category,Harmonized Definition,Defining Characteristics,Clinical Boundary Notes,Direct Parent IDs,Associated Clinical Groupings,Definition Evidence Level,Source References,Source Locations,Evidence IDs,Clinical role,Depth,Paths to root,Structural role,Retrieval role,Required definition IDs
-N001,Auditory hallucinations,—,Phenomenon,Positive clinical phenomena,A person hears sounds with perceptual reality in the absence of a corresponding sound source.,"Heard sound, including voices or noises",Distinguish inner speech and misheard external sounds.,N028,C002,D1,"D-014, GL10-007, AS60-001, AS11-001, AS12-026, AS61-001 / W, FR","D-014 • DSM-5-TR, APA 2022 • PDF 209 Key features
+﻿id,name,origin,dimension,role,local_id,official_definition,local_definition,source,level,parents
+HP:0000738,Hallucinations,HPO,Positive,Phenomenon,,"Perceptions in a conscious and awake state that, in the absence of external stimuli, have qualities of real perception. These perceptions are vivid, substantial, and located in external objective space.",,HPO 2026-09-01,3,O01
+HP:0002367,Visual hallucination,HPO,Positive,Phenomenon,N050,Visual perception in the absence of a visual stimulus.,A person sees an image or scene with perceptual reality without a corresponding visual stimulus.,"HPO 2026-09-01 + D-094 • DSM-5-TR, APA 2022 • PDF 228 Childhood
+H-063 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
+AS11-006 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.6
+AS12-031 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 110, V.6
+WHO CDDR 2024, p. 698, Visual hallucinations",4,N028
+HP:0008765,Auditory hallucination,HPO,Positive,Phenomenon,N001,Perception of sounds without auditory stimulus.,A person hears sounds with perceptual reality in the absence of a corresponding sound source.,"HPO 2026-09-01 + D-014 • DSM-5-TR, APA 2022 • PDF 209 Key features
 GL10-007 • Canadian assessment guideline, 2017 • Diagnosis, five features
 AS60-001 • Haddock et al., PSYRATS 1999 • PMID 10473315, abstract
 AS11-001 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.1
 AS12-026 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 108, V.1
 AS61-001 • PSYRATS multisite study, 2014 • Introduction, 17 items
-WHO CDDR 2024, p. 698, Auditory hallucinations, DSM-5-TR 2022, PDF 209 Key features","E0076, E0077, E0078, E0079, E0080, E0081, E0082, E0083, E0084, E0085",Clinical manifestation,3,N001 → N028 → O01 → O00,Internal,Phenomenon,"N001, N028, O00, O01"
-N004,Circumstantiality,—,Phenomenon,Positive clinical phenomena,Speech reaches its point only after excessive indirect detail and digressions.,Eventual return to the intended point,Persistent failure to answer favors tangentiality.,O05,C002,D2,"AS11-030, AS12-055 / W, P","AS11-030 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.30
+WHO CDDR 2024, p. 698, Auditory hallucinations, DSM-5-TR 2022, PDF 209 Key features",4,N028
+HP:5200200,Olfactory hallucination,HPO,Positive,Phenomenon,N036,Perception of smell without olfactory stimulus.,An odor is perceived without a corresponding odor source.,"HPO 2026-09-01 + H-061 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
+AS11-005 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.5
+AS12-030 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 110, V.5
+WHO CDDR 2024, p. 698, Olfactory hallucinations",4,N028
+HP:5200201,Gustatory hallucination,HPO,Positive,Phenomenon,N027,Perception of taste without gustatory stimulus.,A taste is experienced as real without a corresponding taste stimulus.,"HPO 2026-09-01 + H-061 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
+WHO CDDR 2024, p. 698, Gustatory hallucinations",4,N028
+HP:5200214,Somatic hallucination,HPO,Positive,Phenomenon,,"A type of hallucination that involves the perception of sensory experiences related to the body or its internal organs, systems, or processes. It is a hallucinatory experience that primarily affects bodily sensations rather than external sensory perceptions.",,HPO 2026-09-01,4,HP:0000738
+HP:0033694,Tactile hallucination,HPO,Positive,Phenomenon,,Perception of touch without a tactile stimulus.,,HPO 2026-09-01,5,HP:5200214
+HP:5200203,Proprioceptive hallucination,HPO,Positive,Phenomenon,,A type of hallucination that involves the perception of distorted or abnormal sensations related to one's body position or movement.,,HPO 2026-09-01,5,HP:5200214
+HP:5200215,Visceral hallucination,HPO,Positive,Phenomenon,,A type of hallucination that involves the perception of internal bodily sensations or processes that do not actually exist.,,HPO 2026-09-01,5,HP:5200214
+HP:0006803,Vivid hallucination,HPO,Positive,Phenomenon,,"Perceptual experiences that are vivid, intense, and sensory in nature occur in the absence of corresponding stimuli from the external environment.",,HPO 2026-09-01,5,HP:0002367
+HP:0000746,Delusion,HPO,Positive,Phenomenon,,"A delusion is a fixed false belief held despite evidence to the contrary. The term delusion broadly encompasses all false judgments that possess the following external characteristics to a significant, albeit unspecified, extent: (1) they are held with an exceptional level of conviction, accompanied by an unparalleled subjective certainty; (2) there is an inability to consider alternative experiences or compelling counter-arguments; (3) the content of the belief is impossible.",,HPO 2026-09-01,3,O02
+HP:0025791,Delusion of guilt,HPO,Positive,Phenomenon,,"Delusional belief of one's personal guilt for an event, real or imagined, and that one caused an outcome that is somehow catastrophic. It is generally impossible or fantastical that this could have happened in the manner believed by the person, that they were somehow responsible for an event despite not be anywhere near where it allegedly occurred.",,HPO 2026-09-01,4,HP:0000746
+HP:5200409,Delusional memory,HPO,Positive,Phenomenon,,"Delusional memory is a memory that is false or fantastically distorted, but held with firm and irrefutable conviction despite evidence to the contrary. It is often seen in psychiatric conditions such as delusional disorders, schizophrenia, and sometimes in severe mood disorders. These memories can be completely fabricated or have a basis in an actual event that has been grossly misinterpreted or altered by the individual's mind.",,HPO 2026-09-01,4,HP:0000746
+HP:5200415,Persecutory delusion,HPO,Positive,Phenomenon,,"False beliefs (or judgements) that are held with extraordinary conviction and subjective certainty that are impervious to other experiences or counterarguments and the content is generally considered impossible for the context and circumstance. Delusional beliefs may arise meaningfully from personal or social experiences, yet are impossible, held with conviction, and irrefutable; more commonly they may be psychologically irreducible, appearing with no logical or meaningful connection to the individual experience.",,HPO 2026-09-01,4,HP:0000746
+HP:5200416,Morbid jealousy,HPO,Positive,Phenomenon,N014,A disorder of delusional content wherein the affected individual believes they are a victim of their partner's infidelity. It is often based on delusional evidence of an erotic or romantic nature. There may be an affective (mood related) component or may be associated with substance use disorders. It may also occur on its own. There may be associated behaviors to monitor or gather evidence of the perceived infidelity.,A person maintains an unfounded conviction that a partner is unfaithful despite contrary evidence.,"HPO 2026-09-01 + H-057 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
+AS11-009 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.9
+AS12-034 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 112, V.9
+WHO CDDR 2024, p. 694, Jealous delusion",4,N010
+HP:5200417,Grandiose delusion,HPO,Positive,Phenomenon,,"Delusional beliefs of a fantastical, expansive, or supernatural quality related to power, ability, wealth, or station. They are often related to origin (aristocratic lineage, royal birth, being raised as a foster child), possessions (owning vast estates, castles, etc., which are withheld through intrigue), abilities (being great inventors, discoverers, artists, possessors of special wisdom, gifted with inspiration), and status (adviser to prominent diplomats, the true director of political destinies). Grandiose delusions may be related to affective states, substance use, or may occur independently.",,HPO 2026-09-01,4,HP:0000746
+HP:5200419,Disorder of thought control,HPO,Positive,Phenomenon,,"A false belief that another person, group of people, or external force controls one's general thoughts, feelings, impulses, or behaviors.",,HPO 2026-09-01,4,N010
+HP:5200420,Delusion of love,HPO,Positive,Phenomenon,,A delusional belief that the person is secretly loved by another individual who is often of recognized fame or authoratative significance. There is typically no overt evidence and the delusional belief may be driven by falsely perceived indicators. Often there is a blend of erotic delusions and morbid infatuation.,,HPO 2026-09-01,4,HP:0000746
+HP:5200421,Nihilistic delusion,HPO,Positive,Phenomenon,,"A delusion that elements of the self, body, or world no longer exist. The person typically recognizes that the entity did in fact exist at one time, but has ceased to exist. The cause of which may be related to disease, decay, or may have been removed or taken by unknown forces.",,HPO 2026-09-01,4,HP:0000746
+HP:5200422,Cotard delusion,HPO,Positive,Phenomenon,,"A false belief that you or your body parts are dead, dying, or do not exist.",,HPO 2026-09-01,4,HP:0000746
+HP:5200424,Delusional perception,HPO,Positive,Phenomenon,N009,"A true perception, to which a patient attributes a false and usually bizarre meaning or interpretation. It is often a revelatory experience that is sudden and is a profound realization of the delusional belief. It often occurs in the context of delusional mood or atmosphere wherein vague and mysterious hunches or concerns with nebulous meaning evolve into clear, delusional observations, and expresses delusions of reference.",An ordinary real perception acquires a personally compelling delusional meaning.,"HPO 2026-09-01 + H-023 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
+GL10-013 • Canadian assessment guideline, 2017 • Diagnosis, five features
+Townsend & De Giorgi 2019, p. 338, Table 1",4,N010
+HP:5200425,Hypochondriac delusion,HPO,Positive,Phenomenon,,"Delusion quality to belief that one is suffering from an illness despite reassurances based on medical examination and testing. The person may (or not) express pain or discomfort that they attribute to the disease. They are frequently treatment seeking, but do not induce illness features (which is termed Munchhausen syndrome).",,HPO 2026-09-01,4,HP:0000746
+HP:5200426,Delusions of infestation,HPO,Positive,Phenomenon,,"A persistent belief that a person is infested with living or non-living pathogens, such as parasites, insects, or bugs, when no such infestation is present.",,HPO 2026-09-01,4,HP:0000746
+HP:5200428,Delusional misidentification,HPO,Positive,Phenomenon,,"A group of complex, monothematic delusional phenomena in which subjects hold a belief that the identity of a familiar person, object, location, or self has been altered or replaced. The majority of misidentifications are spouses or first degree relatives, i.e. someone well-known to the person.",,HPO 2026-09-01,4,HP:0000746
+HP:5200429,Religious delusion,HPO,Positive,Phenomenon,,"Delusions with a religious content that are considered delusional in nature based on how the belief is held and the evidence offered to support it, which is generally considered impossible or fantastical in the cultural setting of the person. It differs from unusual beliefs that are held with tenacity or conviction and are typically associated with other phenomena consistent with mental illness.",,HPO 2026-09-01,4,HP:0000746
+HP:0025776,Thought insertion,HPO,Positive,Phenomenon,,The experience that thoughts are forced into the conscious awareness by external and foreign entities. The affected individual typically does not recognize the thoughts as coming from themselves and may develop secondary delusional ideas to explain the source of the process.,,HPO 2026-09-01,3,O03
+HP:0025777,Thought broadcasting,HPO,Positive,Phenomenon,,"The experience that thoughts are being broadcasted from their head/conscious experience, some report that their thoughts are escaping, while others may believe that their thoughts are being picked up by a nearby receiver only to be further propagated. The person subsequently believes that everyone knows what they are thinking and feels that they have no privacy.",,HPO 2026-09-01,3,O03
+HP:0025778,Thought echo,HPO,Positive,Phenomenon,,The personal experience that thoughts are echoing around them and that they are hearing their own thoughts as they are experiencing them internally.,,HPO 2026-09-01,4,N028
+HP:0025769,Disordered formal thought process,HPO,Positive,Phenomenon,,"An abnormality in the dynamic mode, rate, or form of thought processes as recognized from the flow of ideas expressed in speech. Successive thoughts and speech are easily diverted by external stimuli or internal superficial associations. Unable to maintain a constant train of thought and loose themselves in side issues, losing the thread and are unable to recover it. Superficial connections appear to drive the subject matter.",,HPO 2026-09-01,3,O11
+HP:5200227,Thought blocking,HPO,Positive,Phenomenon,,"The experience of sudden cessation of the thought/thinking process, the person often describes the mind going blank and there is frequently a period of silence that is accompanied by a perplexed state, not understanding what transpired. Some may describe the experience as an abrupt emptying of the mind or the belief that an external force removed their thoughts from their head.",,HPO 2026-09-01,3,O11
+HP:0025775,Tangential speech,HPO,Positive,Phenomenon,,"Patterns of expressed speech that have many words to describe a feature, but are themselves vague and approximations. The speech does not get to the point, but rather seems to go around and around and is inconcise and difficult to grasp the primary issue or purpose of the communicated words.",,HPO 2026-09-01,4,O05
+HP:5200007,Neologism,HPO,Positive,Phenomenon,,Consistent use of an invented word that is unique to an individual.,,HPO 2026-09-01,3,O04
+HP:0025784,Word salad,HPO,Positive,Phenomenon,,Speech that consists of a series of recognizable words that are randomly strung together with no meaningful connection.,,HPO 2026-09-01,3,O04
+HP:5200265,Pressured speech,HPO,Positive,Related finding,,"Speech pattern that is excessive and intense that often imparts a sense of urgency, the individual appears to be driven to communicate with many words that are spoken very quickly and may run into each other. The person is frequently difficult to interrupt and appears to not respond to social cues for the conversational partner(s) to take their turn in speaking.",,HPO 2026-09-01,3,O04
+HP:5200006,Disjointed sentences,HPO,Positive,Related finding,,"Persistent abnormalities in the sentence structure in speech, phrases may not be logically connected to each other, gives the impression of rambling. This may be a characteristic feature of the individual or may be a change from the norm of the affected individual.",,HPO 2026-09-01,3,O04
+HP:0011999,Paranoia,HPO,Positive,Related finding,,"The feeling and belief that one is being targeted or is a focus of negative or untoward actions, overt or covert, from others. The affected individual expresses a concern that people are in general against the individual and are engaging in subtle behaviors to make things difficult for them. The origins of such thinking may arise from real events and become amplified over time. Paranoia may also arise in the absence of any action or interaction between the person and their environment.",,HPO 2026-09-01,3,O02
+HP:5200270,Grandiosity,HPO,Positive,Related finding,,"Persistently exaggerated feelings and thoughts of an inflated sense of self-importance, superiority, uniqueness, or invulnerability. The affected individual may project arrogance with a dismissive behavioral pattern towards others the individual deems inferior.",,HPO 2026-09-01,3,O02
+HP:5200427,Delusional atmosphere,HPO,Positive,Related finding,,"A persistent sense or a hunch that something is different in an imperceptible manner. Typically the perception is one of a sinister, portentous , uncanny, mysterious, or peculiar sense of foreboding in an indefinable way. There is an innate sense of inexplicable self-relevance to the person. There is often a feeling of anticipation, sometimes even excitement, that soon the mystery may be revealed and all the separate parts of their experience will fit together to reveal something immensely significant. The duration of this experience may vary, lasting from hours to days. It may be intermittent over an extended period of time (months to years).",,HPO 2026-09-01,3,O02
+HP:5200210,Autoscopy,HPO,Positive,Related finding,,"A phenomenon in which an individual perceives themselves from an external perspective, as if they are observing their own body or self from a location outside of their physical body.",,HPO 2026-09-01,3,O01
+HP:0000745,Abnormal diminished volition,HPO,Negative,Phenomenon,,"A reduction in willful and motivated goal-directed behavior that is considered the determinant of behavior and adaptation that allows individuals to get started, be energized to perform a sustained and directed action.",,HPO 2026-09-01,3,O08
+HP:0000741,Apathy,HPO,Negative,Phenomenon,,"Apathy is a quantitative reduction of interest, motivation and the initiation and persistence of goal-directed behavior, where often the accompanying emotions, thoughts, and social interactions are also diminished. The individual is typically non-reactive to provocations, positive or negative, and appears to not care. Distinguished from lethargy which involves lack of physical or mental energy.",,HPO 2026-09-01,3,O08
+HP:0012154,Anhedonia,HPO,Negative,Phenomenon,,"Decreased ability or inability to experience, feel, or anticipate pleasure from activities, experiences, or stimuli that are typically found pleasurable by the individual. This may involve diminished enjoyment of previously rewarding experiences (e.g., hobbies, social interactions, or sexual activity) or reduced pleasure in response to stimuli processed through the senses (e.g., music, food, or tactile contact). Anhedonia is a disruption in the capacity to derive emotional reward and is not due to primary sensory deficits or medical conditions (e.g., anosmia from viral illness). The phenomenon involves altered affective processing rather than impaired sensory perception.",,HPO 2026-09-01,3,O10
+HP:5200328,Diminishment of emotional expression,HPO,Negative,Phenomenon,,A reduction in the tendency of a person to express emotions that is typically noticed as a change in behavior by family members or peers.,,HPO 2026-09-01,3,O09
+HP:0000817,Reduced eye contact,HPO,Negative,Conditional indicator,N111,A reduced frequency or duration of eye contact.,Gaze toward the conversational partner is unusually infrequent or brief.,"HPO 2026-09-01 + E-043 • EPA assessment guidance, 2021 • SANS, factor discussion
+AS12-004 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 98, U.4",3,O09
+HP:5200055,Reduced co-speech gestures,HPO,Negative,Conditional indicator,N109,Reduced use of speech-integrated gestures such as the use of beat gestures.,Gestures that normally accompany or emphasize spoken communication are infrequent.,"HPO 2026-09-01 + AS12-003 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 98, U.3
+AS40-003 • Kring et al., CAINS 2013 • Table 2, item 15
+AS30-016 • Kirkpatrick et al., BNSS 2011 • Table 1, row 11",3,O09
+HP:5200213,Diminishment of emotional responsiveness,HPO,Negative,Conditional indicator,,A reduction in the tendency of a person to display emotional responsiveness or empathy towards others during interpersonal interactions as compared to that person's previous norm.,,HPO 2026-09-01,3,O09
+HP:0004673,Decreased facial expression,HPO,Negative,Conditional indicator,,A reduced degree of voluntary and involuntary facial movements involved in responded to others or expressing emotions.,,HPO 2026-09-01,3,O09
+HP:5200002,Limited repertoire of facial expression,HPO,Negative,Conditional indicator,,An abnormally limited range of facial expressions demonstrated by a lack of nuance of facial expression to match specific social situations or an inability to demonstrate a normal range of emotions with one's face.,,HPO 2026-09-01,3,O09
+HP:5200015,Muted facial expression,HPO,Negative,Conditional indicator,,A tendency to produce facial expressions with decreased intensity or expressivity which appear muted or flat.,,HPO 2026-09-01,3,O09
+HP:5200102,Reduced social smiling,HPO,Negative,Conditional indicator,,"Reduced production of smiles during engagement with an interactive parent, caregiver, or peer.",,HPO 2026-09-01,3,O09
+HP:0031435,Monotonic speech,HPO,Negative,Conditional indicator,,"A speech pattern characterized by a persistently abnormal lack of tone in the voice. Monotonic speech is typically ongoing, lasting throughout the day, but may have a diurnal variation in the pattern, i.e. slower at specific times of the day.",,HPO 2026-09-01,3,O04
+HP:5200310,Diminishment of social interactions,HPO,Negative,Conditional indicator,,A reduction in the tendency of a person to seek or maintain social connections or interactions with others compared to previous norms for an individual.,,HPO 2026-09-01,3,O07
+HP:5200320,Diminishment of relationship seeking,HPO,Negative,Conditional indicator,,A reduction in the tendency of a person to seek new interpersonal relationships or maintain existing relationships.,,HPO 2026-09-01,4,HP:5200310
+HP:5200316,Diminishment of interpersonal communication,HPO,Negative,Conditional indicator,,A reduction in the tendency of a person to share information or emotions compared to that person's previous norms.,,HPO 2026-09-01,4,HP:5200310
+HP:5200027,Infrequent social initiations,HPO,Negative,Conditional indicator,,Social initiation refers to the ability to begin interactions with other people. This term refers to a reduction in the frequency with which an individual attempts to begin interactions. The term should only be used for individuals who are assessed to have sufficient intellectual and language skills to interact with others.,,HPO 2026-09-01,3,O07
+HP:5200110,Infrequent social engagement with peers,HPO,Negative,Conditional indicator,,"Lower than typical number of attempts to engage peers in conversation, play, or other interactions.",,HPO 2026-09-01,3,O07
+HP:5200111,Avoidance of emotional intimacy,HPO,Negative,Related finding,,"An atypically high tendency to avoid interpersonal exchanges characterizing by sharing of personal feelings, expressions of understanding, affirmation, and demonstrations of caring.",,HPO 2026-09-01,3,O07
+HP:5200136,Reduced social reciprocity,HPO,Negative,Related finding,,Reduced responses to other people's emotions and/or a lack of modulation of behaviour according to social context.,,HPO 2026-09-01,3,O07
+HP:4000092,Poor conversational reciprocity,HPO,Negative,Related finding,,"Reduced use of reciprocal (back and forth) conversation, as compared to what would be expected for language level.",,HPO 2026-09-01,4,HP:5200136
+N004,Circumstantiality,Local,Positive,Phenomenon,N004,,Speech reaches its point only after excessive indirect detail and digressions.,"AS11-030 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.30
 AS12-055 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 123, V.30
-WHO CDDR 2024, p. 691, Circumstantiality","E0145, E0146, E0147, E0148, E0149",Clinical manifestation,3,N004 → O05 → O04 → O00,Leaf,Phenomenon,"N004, O00, O04, O05"
-N005,Clanging,—,Phenomenon,Positive clinical phenomena,Speech follows sound similarities between words at the expense of meaningful connections.,Rhyming or phonetic links drive word choice,Exclude deliberate wordplay.,O05,C002,D2,"AS11-033, AS12-058 / W","AS11-033 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.33
-AS12-058 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 125, V.33","E0150, E0151, E0152",Clinical manifestation,3,N005 → O05 → O04 → O00,Leaf,Phenomenon,"N005, O00, O04, O05"
-N006,Command auditory hallucinations,—,Phenomenon,Positive clinical phenomena,"A person hears a voice without a corresponding external speaker, with the voice directing them to act.",Heard voice directing action,Threats alone are insufficient. Compliance is immaterial.,N049,C002,D3,"H-059 / W, FR, J","H-059 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
-J Abstract p.353","E0159, E0160, E0161, V006",Clinical manifestation,5,N006 → N049 → N001 → N028 → O01 → O00,Leaf,Phenomenon,"N001, N006, N028, N049, O00, O01"
-N008,Delusion of being controlled,—,Phenomenon,Positive clinical phenomena,A person firmly believes an outside agent directs their actions or mental processes despite contrary evidence.,Fixed attribution of control to an outside agent,A feeling of lost agency alone supports N024.,"N010, O03",C002,D1,"D-012, AS11-015, AS12-040, H-022 / W","D-012 • DSM-5-TR, APA 2022 • PDF 208 Key features
+WHO CDDR 2024, p. 691, Circumstantiality",4,O05
+N005,Clanging,Local,Positive,Phenomenon,N005,,Speech follows sound similarities between words at the expense of meaningful connections.,"AS11-033 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.33
+AS12-058 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 125, V.33",4,O05
+N006,Command auditory hallucinations,Local,Positive,Phenomenon,N006,,A person hears speech without a corresponding speaker or sound source and experiences it as an instruction to act.,"H-059 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
+J Abstract p.353",6,N049
+N008,Delusion of being controlled,Local,Positive,Phenomenon,N008,,"A person holds a delusional conviction that an external agent controls their thoughts, feelings, impulses or actions.","D-012 • DSM-5-TR, APA 2022 • PDF 208 Key features
 AS11-015 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.15
 AS12-040 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 115, V.15
 H-022 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
-WHO CDDR 2024, p. 693, Delusion of being controlled","E0200, E0202, E0203, E0204, E0205, E0206, E0207",Clinical manifestation,3,"N008 → N010 → O02 → O00
-N008 → O03 → O00",Leaf,Phenomenon,"N008, N010, O00, O02, O03"
-N009,Delusional perception,—,Phenomenon,Positive clinical phenomena,An ordinary real perception acquires a personally compelling delusional meaning.,Real percept followed by delusional significance,Distinguish an invented percept or a tentative interpretation.,N010,C002,D3,"H-023, GL10-013 / FR","H-023 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
-GL10-013 • Canadian assessment guideline, 2017 • Diagnosis, five features
-Townsend & De Giorgi 2019, p. 338, Table 1","E0179, E0180, E0181, E0182",Clinical manifestation,3,N009 → N010 → O02 → O00,Leaf,Phenomenon,"N009, N010, O00, O02"
-N010,Delusions,—,Phenomenon,Positive clinical phenomena,A belief remains fixed despite clear contrary evidence and falls outside the person's shared cultural framework.,Evidence-resistant conviction,"Evaluate cultural context, factual grounds and degree of conviction before coding.",O02,C002,D1,"D-001, D-043, W-044, GL10-001, GL10-024, AS10-004, AS60-002, AS21-001, AS50-002, AS61-002, GL10-039, H-030, D-087, W-005, H-027 / P, W","D-001 • DSM-5-TR, APA 2022 • PDF 208 Key features
+WHO CDDR 2024, p. 693, Delusion of being controlled",4,"N010, O03"
+N010,Delusions,Local,Positive,Phenomenon,N010,,A belief remains fixed despite clear contrary evidence and falls outside the person's shared cultural framework.,"D-001 • DSM-5-TR, APA 2022 • PDF 208 Key features
 D-043 • DSM-5-TR, APA 2022 • PDF 223 Criterion A
 W-044 • ICD-11 CDDR, WHO 2024 • PDF 211 6A25.0
 GL10-001 • Canadian assessment guideline, 2017 • Diagnosis, five features
@@ -37,24 +107,19 @@ H-030 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
 D-087 • DSM-5-TR, APA 2022 • PDF 225 Diagnostic features
 W-005 • ICD-11 CDDR, WHO 2024 • PDF 180 6A20 a–b
 H-027 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
-WHO CDDR 2024, p. 693, Delusion, DSM-5-TR 2022, PDF 208 Key features, PANSS Rating Criteria, undated reproduction, PDF 4, P1","E0183, E0184, E0185, E0186, E0187, E0188, E0189, E0190, E0191, E0192, E0193, E0194, E0195, E0196, E0197, E0293, E0294, E0402, E0403, E0453, E0454, E0455, E0456, E0457",Clinical domain,2,N010 → O02 → O00,Internal,Phenomenon,"N010, O00, O02"
-N013,Delusions of guilt or sin,—,Phenomenon,Positive clinical phenomena,"A person holds an unfounded, fixed conviction of wrongdoing, sin or responsibility for harm.",Delusional culpability,Distinguish remorse and intrusive doubts.,N010,C002,D2,"AS11-010, AS12-035 / W","AS11-010 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.10
+WHO CDDR 2024, p. 693, Delusion, DSM-5-TR 2022, PDF 208 Key features, PANSS Rating Criteria, undated reproduction, PDF 4, P1",3,O02
+N013,Delusions of guilt or sin,Local,Positive,Phenomenon,N013,,"A person holds an unfounded, fixed conviction of wrongdoing, sin or responsibility for harm.","AS11-010 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.10
 AS12-035 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 113, V.10
-WHO CDDR 2024, p. 693, Delusion of guilt","E0210, E0211, E0212",Clinical manifestation,3,N013 → N010 → O02 → O00,Leaf,Phenomenon,"N010, N013, O00, O02"
-N014,Delusions of jealousy,—,Phenomenon,Positive clinical phenomena,A person maintains an unfounded conviction that a partner is unfaithful despite contrary evidence.,Fixed infidelity claim,Suspicion with doubt is insufficient.,N010,C002,D2,"H-057, AS11-009, AS12-034 / W","H-057 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
-AS11-009 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.9
-AS12-034 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 112, V.9
-WHO CDDR 2024, p. 694, Jealous delusion","E0213, E0214, E0215, E0216",Clinical manifestation,3,N014 → N010 → O02 → O00,Leaf,Phenomenon,"N010, N014, O00, O02"
-N015,Delusions of mind reading,—,Phenomenon,Positive clinical phenomena,A person is convinced that others can directly read their unspoken thoughts.,Direct access attributed to others,The person need not experience thoughts as transmitted.,"N010, O03",C002,D2,AS11-016 / —,"AS11-016 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.16",E0217,Clinical manifestation,3,"N015 → N010 → O02 → O00
-N015 → O03 → O00",Leaf,Phenomenon,"N010, N015, O00, O02, O03"
-N016,Delusions of reference,—,Phenomenon,Positive clinical phenomena,A person is firmly convinced that otherwise unrelated events or messages specifically concern them.,Fixed personal reference,Preserved doubt favors N076.,N010,C002,D1,"E-048, D-003, W-007, H-053, AS11-014, AS12-039 / W","E-048 • EPA assessment guidance, 2021 • Differential, etiological heterogeneity
+WHO CDDR 2024, p. 693, Delusion of guilt",4,N010
+N015,Delusion that others read one’s thoughts,Local,Positive,Phenomenon,N015,,A person holds a delusional conviction that others directly read their unspoken thoughts.,"AS11-016 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.16",4,"N010, O03"
+N016,Delusions of reference,Local,Positive,Phenomenon,N016,,A person is firmly convinced that otherwise unrelated events or messages specifically concern them.,"E-048 • EPA assessment guidance, 2021 • Differential, etiological heterogeneity
 D-003 • DSM-5-TR, APA 2022 • PDF 208 Key features
 W-007 • ICD-11 CDDR, WHO 2024 • PDF 180 6A20 a–b
 H-053 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
 AS11-014 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.14
 AS12-039 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 115, V.14
-WHO CDDR 2024, p. 693, Delusion of","E0218, E0219, E0220, E0221, E0222, E0223, E0224, E0335",Clinical manifestation,3,N016 → N010 → O02 → O00,Leaf,Phenomenon,"N010, N016, O00, O02"
-N018,Derailment,Loose associations (DSM usage),Phenomenon,Positive clinical phenomena,The line of discourse shifts between ideas with weak or absent logical links.,Poor linkage across successive ideas,Distinguish sound-driven shifts and merely excessive detail.,O05,C002,D1,"D-019, W-050, AS11-026, AS12-051, D-020, W-013, W-049, W-075 / P","D-019 • DSM-5-TR, APA 2022 • PDF 209 Key features
+WHO CDDR 2024, p. 693, Delusion of",4,N010
+N018,Derailment,Local,Positive,Phenomenon,N018,,The line of discourse shifts between ideas with weak or absent logical links.,"D-019 • DSM-5-TR, APA 2022 • PDF 209 Key features
 W-050 • ICD-11 CDDR, WHO 2024 • PDF 211 6A25.0
 AS11-026 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.26
 AS12-051 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 120, V.26
@@ -62,14 +127,14 @@ D-020 • DSM-5-TR, APA 2022 • PDF 209 Key features
 W-013 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
 W-049 • ICD-11 CDDR, WHO 2024 • PDF 211 6A25.0
 W-075 • ICD-11 CDDR, WHO 2024 • PDF 185 6A20 development
-DSM-5-TR 2022, PDF 209 Key features","E0227, E0228, E0229, E0230, E0231, E0232, E0233, E0234, E0376, E0377, E0378, E0379, E0380, E0381, E0382, E0383",Clinical manifestation,3,N018 → O05 → O04 → O00,Leaf,Phenomenon,"N018, O00, O04, O05"
-N019,Disorganized behavior,—,Phenomenon,Positive clinical phenomena,Behavior loses coherent goal direction or becomes markedly bizarre in relation to the situation.,Disrupted organization of actions,"Assess purpose, culture and immediate circumstances. Motor excitement alone is insufficient.",O06,C002,D1,"W-052, W-028 / —","W-052 • ICD-11 CDDR, WHO 2024 • PDF 211 6A25.0
+DSM-5-TR 2022, PDF 209 Key features",4,O05
+N019,Disorganized behavior,Local,Positive,Phenomenon,N019,,Behavior loses coherent goal direction or becomes markedly bizarre in relation to the situation.,"W-052 • ICD-11 CDDR, WHO 2024 • PDF 211 6A25.0
 W-028 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 f–g
-WHO CDDR 2024, p. 685, Disorganized behaviour","E0245, E0246, E0311, E0312",Clinical domain,2,N019 → O06 → O00,Leaf,Phenomenon,"N019, O00, O06"
-N020,Disorganized speech,—,Phenomenon,Positive clinical phenomena,"Spoken discourse loses coherence through poorly connected ideas, off-target answers or unintelligible combinations of words.",Observed disruption of discourse organization,Do not infer a specific underlying cognitive process from language barriers or isolated slips.,O05,C002,D2,"D-045, AS50-003 / W","D-045 • DSM-5-TR, APA 2022 • PDF 223, Schizophrenia, criterion A3
+WHO CDDR 2024, p. 685, Disorganized behaviour",3,O06
+N020,Disorganized speech,Local,Positive,Phenomenon,N020,,"Spoken discourse loses coherence through poorly connected ideas, off-target answers or unintelligible combinations of words.","D-045 • DSM-5-TR, APA 2022 • PDF 223, Schizophrenia, criterion A3
 AS50-003 • APA psychosis dimensions, 2018 update • PDF 4, instructions / III (form PDF 2)
-D PDF 209 Disorganized Thinking (Speech) and PDF 223 A3","E0247, E0248, E0249, E0250, E0251, E0252, V020",Clinical manifestation,3,N020 → O05 → O04 → O00,Internal,Phenomenon,"N020, O00, O04, O05"
-N021,Disorganized thinking,Formal thought disorder (DSM and WHO positive domain),Phenomenon,Positive clinical phenomena,"The organization of thought is disrupted so that ideas no longer follow coherent logical connections, typically inferred from discourse.",Clinical evidence of disrupted thought form,Unusual beliefs concern content. Record speech alone when only its surface form is known.,O11,C002,D1,"GL10-023, AS21-002, D-017, W-010, W-047, W-078, GL10-003, D-018, W-011, W-048, H-082 / P, W","GL10-023 • Canadian assessment guideline, 2017 • Recommendation 6
+D PDF 209 Disorganized Thinking (Speech) and PDF 223 A3",4,O05
+N021,Disorganized thinking,Local,Positive,Phenomenon,N021,,"The organization of thought is disrupted so that ideas no longer follow coherent logical connections, typically inferred from discourse.","GL10-023 • Canadian assessment guideline, 2017 • Recommendation 6
 AS21-002 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore P2
 D-017 • DSM-5-TR, APA 2022 • PDF 209 Key features
 W-010 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
@@ -80,26 +145,24 @@ D-018 • DSM-5-TR, APA 2022 • PDF 209 Key features
 W-011 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
 W-048 • ICD-11 CDDR, WHO 2024 • PDF 211 6A25.0
 H-082 • ICD-10 CDDG, WHO 1992 • PDF 104 F20.1
-PANSS Rating Criteria, undated reproduction, PDF 4, P2, WHO CDDR 2024, p. 692, Disorganized thinking, WHO CDDR 2024, p. 691, Symptoms or signs of thought disorder","E0165, E0166, E0167, E0168, E0253, E0254, E0255, E0256, E0257, E0258, E0259, E0295, E0296, E0297, E0298, E0299, E0568, E0569, E0570",Clinical domain,2,N021 → O11 → O00,Leaf,Phenomenon,"N021, O00, O11"
-N022,Distractible speech,—,Indicator,Positive clinical indicators,An incidental stimulus repeatedly draws a speaker away from the current line of speech.,An incidental stimulus repeatedly draws a speaker away from the current line of speech,Check mania and ordinary distraction before interpreting as positive disorganization.,O05,C002,D2,"AS11-032, AS12-057 / W","AS11-032 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.32
-AS12-057 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 124, V.32","E0260, E0261, E0262",Conditional indicator,3,N022 → O05 → O04 → O00,Leaf,Conditional indicator,"N022, O00, O04, O05"
-N023,Erotomanic delusions,—,Phenomenon,Positive clinical phenomena,A person remains convinced without adequate grounds that another person is in love with them.,Fixed belief of being loved,Attraction or romantic hope alone is insufficient.,N010,C002,D1,D-005 / W,"D-005 • DSM-5-TR, APA 2022 • PDF 208 Key features
-WHO CDDR 2024, p. 694, Erotomanic delusion","E0268, E0269",Clinical manifestation,3,N023 → N010 → O02 → O00,Leaf,Phenomenon,"N010, N023, O00, O02"
-N024,"Experiences of influence, passivity or control",—,Phenomenon,Positive clinical phenomena,"Thoughts, impulses, feelings or actions are experienced as externally imposed, removed, controlled or exposed beyond personal agency.","Altered ownership, control or privacy of mental activity",Distinguish social pressure and the separately articulated explanatory belief.,O03,C002,D1,"GL10-014, AS11-015, AS12-040, W-017, W-053 / —","GL10-014 • Canadian assessment guideline, 2017 • Diagnosis, five features
+PANSS Rating Criteria, undated reproduction, PDF 4, P2, WHO CDDR 2024, p. 692, Disorganized thinking, WHO CDDR 2024, p. 691, Symptoms or signs of thought disorder",3,O11
+N022,Distractible speech,Local,Positive,Conditional indicator,N022,,An incidental stimulus repeatedly draws a speaker away from the current line of speech.,"AS11-032 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.32
+AS12-057 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 124, V.32",4,O05
+N023,Erotomanic delusions,Local,Positive,Phenomenon,N023,,A person remains convinced without adequate grounds that another person is in love with them.,"D-005 • DSM-5-TR, APA 2022 • PDF 208 Key features
+WHO CDDR 2024, p. 694, Erotomanic delusion",4,N010
+N024,"Experiences of influence, passivity or control",Local,Positive,Phenomenon,N024,,"Thoughts, impulses, feelings or actions are experienced as externally imposed, removed, controlled or exposed beyond personal agency.","GL10-014 • Canadian assessment guideline, 2017 • Diagnosis, five features
 AS11-015 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.15
 AS12-040 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 115, V.15
 W-017 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
 W-053 • ICD-11 CDDR, WHO 2024 • PDF 211 6A25.0
-WHO CDDR 2024, p. 695, Experiences of influence, passivity and control","E0201, E0202, E0203, E0205, E0270, E0271, E0272, E0273",Clinical domain,2,N024 → O03 → O00,Internal,Phenomenon,"N024, O00, O03"
-N026,Grandiose delusions,—,Phenomenon,Positive clinical phenomena,"A fixed unfounded belief attributes extraordinary importance, identity, power or ability to oneself.",Delusional exceptional status or capacity,Distinguish inflated self-appraisal without fixed conviction.,N010,C002,D1,"D-004, W-006, AS11-011, AS12-036, H-028 / W","D-004 • DSM-5-TR, APA 2022 • PDF 208 Key features
+WHO CDDR 2024, p. 695, Experiences of influence, passivity and control",3,O03
+N026,Grandiose delusions,Local,Positive,Phenomenon,N026,,"A fixed unfounded belief attributes extraordinary importance, identity, power or ability to oneself.","D-004 • DSM-5-TR, APA 2022 • PDF 208 Key features
 W-006 • ICD-11 CDDR, WHO 2024 • PDF 180 6A20 a–b
 AS11-011 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.11
 AS12-036 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 113, V.11
 H-028 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
-WHO CDDR 2024, p. 694, Grandiose delusion","E0303, E0304, E0305, E0306, E0307, E0544, E0545",Clinical manifestation,3,N026 → N010 → O02 → O00,Leaf,Phenomenon,"N010, N026, O00, O02"
-N027,Gustatory hallucinations,—,Phenomenon,Positive clinical phenomena,A taste is experienced as real without a corresponding taste stimulus.,Stimulus-free taste,Distinguish altered taste of food.,N028,C002,D3,H-061 / W,"H-061 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
-WHO CDDR 2024, p. 698, Gustatory hallucinations","E0324, E0325",Clinical manifestation,3,N027 → N028 → O01 → O00,Leaf,Phenomenon,"N027, N028, O00, O01"
-N028,Hallucinations,—,Phenomenon,Positive clinical phenomena,An involuntary experience has the perceptual force of a real sensation in the absence of a corresponding external stimulus.,Perceptual quality without matching stimulus,"Distinguish imagery, illusions, sleep transitions and culturally expected experiences.",O01,C002,D1,"D-096, GL10-039, D-013, D-044, W-045, GL10-002, GL10-022, AS10-005, AS50-001, D-087, W-009, H-029, D-097, H-110 / W","D-096 • DSM-5-TR, APA 2022 • PDF 229 Culture
+WHO CDDR 2024, p. 694, Grandiose delusion",4,N010
+N028,Hallucinations,Local,Positive,Phenomenon,N028,,An involuntary experience has the perceptual force of a real sensation in the absence of a corresponding external stimulus.,"D-096 • DSM-5-TR, APA 2022 • PDF 229 Culture
 GL10-039 • Canadian assessment guideline, 2017 • Recommendation 7
 D-013 • DSM-5-TR, APA 2022 • PDF 209 Key features
 D-044 • DSM-5-TR, APA 2022 • PDF 223 Criterion A
@@ -113,11 +176,11 @@ W-009 • ICD-11 CDDR, WHO 2024 • PDF 180 6A20 a–b
 H-029 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
 D-097 • DSM-5-TR, APA 2022 • PDF 229 Culture
 H-110 • ICD-10 CDDG, WHO 1992 • PDF 104 F20.2
-WHO CDDR 2024, p. 697, Hallucinations, DSM-5-TR 2022, PDF 209 Key features","E0003, E0004, E0196, E0197, E0313, E0314, E0315, E0316, E0317, E0318, E0319, E0320, E0321, E0402, E0403, E0458, E0459, E0460, E0461, E0462, E0501, E0502, E0622, E0623",Clinical domain,2,N028 → O01 → O00,Internal,Phenomenon,"N028, O00, O01"
-N029,Illogicality,Illogical thinking,Phenomenon,Positive clinical phenomena,Discourse contains inferences or conclusions that do not follow from the stated premises.,Invalid reasoning within a thought sequence,An unusual premise alone does not demonstrate a reasoning defect.,O05,C002,D2,"W-076, AS11-029, AS12-054 / W","W-076 • ICD-11 CDDR, WHO 2024 • PDF 185 6A20 development
+WHO CDDR 2024, p. 697, Hallucinations, DSM-5-TR 2022, PDF 209 Key features",3,O01
+N029,Illogicality,Local,Positive,Phenomenon,N029,,Discourse contains inferences or conclusions that do not follow from the stated premises.,"W-076 • ICD-11 CDDR, WHO 2024 • PDF 185 6A20 development
 AS11-029 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.29
-AS12-054 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 122, V.29","E0344, E0345, E0346, E0347, E0348, E0349",Clinical manifestation,3,N029 → O05 → O04 → O00,Leaf,Phenomenon,"N029, O00, O04, O05"
-N030,Incoherence,Word salad (DSM severe form),Phenomenon,Positive clinical phenomena,Connections among words or phrases break down so severely that the intended meaning cannot be understood.,Unintelligible verbal organization,"Check language proficiency, aphasia and articulation.",N020,C002,D1,"D-022, W-051, H-033, AS11-028, AS12-053, H-078, D-023, W-016 / W, D","D-022 • DSM-5-TR, APA 2022 • PDF 209 Key features
+AS12-054 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 122, V.29",4,O05
+N030,Incoherence,Local,Positive,Phenomenon,N030,,Connections among words or phrases break down so severely that the intended meaning cannot be understood.,"D-022 • DSM-5-TR, APA 2022 • PDF 209 Key features
 W-051 • ICD-11 CDDR, WHO 2024 • PDF 211 6A25.0
 H-033 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
 AS11-028 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.28
@@ -125,92 +188,83 @@ AS12-053 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 122, V.28
 H-078 • ICD-10 CDDG, WHO 1992 • PDF 103 F20.1
 D-023 • DSM-5-TR, APA 2022 • PDF 209 Key features
 W-016 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
-WHO CDDR 2024, p. 692, Incoherence, DSM-5-TR 2022, PDF 209 Key features","E0355, E0356, E0357, E0358, E0359, E0360, E0361, E0362, E0537, E0538, E0539, E0540, E0644, E0645, E0646, E0647, E0648",Clinical manifestation,4,N030 → N020 → O05 → O04 → O00,Leaf,Phenomenon,"N020, N030, O00, O04, O05"
-N031,Irrelevant speech,—,Phenomenon,Positive clinical phenomena,Speech departs from the topic so that its content has no discernible bearing on the current exchange.,Loss of topical relevance in disorganized discourse,A single evasive answer is insufficient. Tangentiality specifically concerns indirect or missed answers.,O05,C002,D5,"W-014, H-034 / —","W-014 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
+WHO CDDR 2024, p. 692, Incoherence, DSM-5-TR 2022, PDF 209 Key features",5,N020
+N031,Irrelevant speech,Local,Positive,Phenomenon,N031,,Speech departs from the topic so that its content has no discernible bearing on the current exchange.,"W-014 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
 H-034 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
-W PDF 181 6A20(c), glossary p.692 and H F20(f)","E0363, E0364, E0365, E0366, V031",Clinical manifestation,3,N031 → O05 → O04 → O00,Leaf,Phenomenon,"N031, O00, O04, O05"
-N032,Neologisms,—,Phenomenon,Positive clinical phenomena,A speaker creates idiosyncratic words with meanings inaccessible to ordinary listeners.,Novel privately meaningful word forms,"Exclude unfamiliar dialect, technical vocabulary and deliberate invention.",O04,C002,D1,"W-015, H-035 / —","W-015 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
+W PDF 181 6A20(c), glossary p.692 and H F20(f)",4,O05
+N032,Neologisms,Local,Positive,Phenomenon,N032,,A speaker creates idiosyncratic words with meanings inaccessible to ordinary listeners.,"W-015 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
 H-035 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
-WHO CDDR 2024, p. 692, Neologisms","E0407, E0408, E0409, E0410",Clinical manifestation,2,N032 → O04 → O00,Leaf,Phenomenon,"N032, O00, O04"
-N033,Nihilistic delusions,—,Phenomenon,Positive clinical phenomena,"A fixed false conviction concerns nonexistence or catastrophic destruction of oneself, others or the world.",Delusional negation or impending catastrophe,Distinguish hopelessness or realistic fears.,N010,C002,D1,D-006 / W,"D-006 • DSM-5-TR, APA 2022 • PDF 208 Key features
-WHO CDDR 2024, p. 694, Nihilistic delusion","E0411, E0412",Clinical manifestation,3,N033 → N010 → O02 → O00,Leaf,Phenomenon,"N010, N033, O00, O02"
-N035,Nonverbal auditory hallucinations,—,Phenomenon,Positive clinical phenomena,A person hears sounds without an external source that lack the form of spoken language.,Unstimulated nonlinguistic sounds,An indistinct speaking voice may still be verbal.,N001,C002,D4,"H-060 / W, FR, AS12","H-060 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
-H PDF 102 F20.0 and AS12 V.1","E0086, E0087, E0088, E0089, V035",Clinical manifestation,4,N035 → N001 → N028 → O01 → O00,Leaf,Phenomenon,"N001, N028, N035, O00, O01"
-N036,Olfactory hallucinations,—,Phenomenon,Positive clinical phenomena,An odor is perceived without a corresponding odor source.,Stimulus-free smell,Exclude distortion of an actual odor.,N028,C002,D2,"H-061, AS11-005, AS12-030 / W","H-061 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
-AS11-005 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.5
-AS12-030 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 110, V.5
-WHO CDDR 2024, p. 698, Olfactory hallucinations","E0324, E0326, E0418, E0419, E0420",Clinical manifestation,3,N036 → N028 → O01 → O00,Leaf,Phenomenon,"N028, N036, O00, O01"
-N037,Persecutory delusions,—,Phenomenon,Positive clinical phenomena,A person is firmly convinced without adequate grounds that others intend harm or are acting against them.,Fixed belief of targeted harm,Assess actual danger and distinguish mistrust.,N010,C002,D1,"E-048, D-002, W-008, H-052, AS11-008, AS12-033, AS21-006 / W, P","E-048 • EPA assessment guidance, 2021 • Differential, etiological heterogeneity
+WHO CDDR 2024, p. 692, Neologisms",3,O04
+N033,Nihilistic delusions,Local,Positive,Phenomenon,N033,,"A fixed false conviction concerns nonexistence or catastrophic destruction of oneself, others or the world.","D-006 • DSM-5-TR, APA 2022 • PDF 208 Key features
+WHO CDDR 2024, p. 694, Nihilistic delusion",4,N010
+N035,Nonverbal auditory hallucinations,Local,Positive,Phenomenon,N035,,A person hears sounds without an external source that lack the form of spoken language.,"H-060 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
+H PDF 102 F20.0 and AS12 V.1",5,HP:0008765
+N037,Persecutory delusions,Local,Positive,Phenomenon,N037,,A person holds a delusional conviction that others intend harm or are acting against them.,"E-048 • EPA assessment guidance, 2021 • Differential, etiological heterogeneity
 D-002 • DSM-5-TR, APA 2022 • PDF 208 Key features
 W-008 • ICD-11 CDDR, WHO 2024 • PDF 180 6A20 a–b
 H-052 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
 AS11-008 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.8
 AS12-033 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 111, V.8
 AS21-006 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore P6
-WHO CDDR 2024, p. 694, Persecutory delusion, PANSS Rating Criteria, undated reproduction, PDF 5, P6","E0218, E0219, E0447, E0448, E0449, E0450, E0451, E0452, E0548, E0549",Clinical manifestation,3,N037 → N010 → O02 → O00,Leaf,Phenomenon,"N010, N037, O00, O02"
-N038,Pressure of speech,—,Related finding,Positive symptom-related findings,"Speech is unusually abundant, rapid and difficult to interrupt.","Speech is unusually abundant, rapid and difficult to interrupt",Assess mood elevation and anxiety. Speed alone is insufficient.,O04,C002,D2,"AS11-031, AS12-056 / W","AS11-031 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.31
+WHO CDDR 2024, p. 694, Persecutory delusion, PANSS Rating Criteria, undated reproduction, PDF 5, P6",4,N010
+N038,Pressure of speech,Local,Positive,Related finding,N038,,"Speech is unusually abundant, rapid and difficult to interrupt.","AS11-031 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.31
 AS12-056 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 124, V.31
-WHO CDDR 2024, p. 686, Pressured speech","E0477, E0478, E0479, E0480",Related finding,2,N038 → O04 → O00,Leaf,Related finding,"N038, O00, O04"
-N040,Somatic delusions,—,Phenomenon,Positive clinical phenomena,"A fixed unfounded belief concerns bodily structure, health or functioning.",Delusional bodily claim,A bodily percept or health worry alone is insufficient.,N010,C002,D1,"D-007, AS11-013, AS12-038 / W","D-007 • DSM-5-TR, APA 2022 • PDF 208 Key features
+WHO CDDR 2024, p. 686, Pressured speech",3,O04
+N040,Somatic delusions,Local,Positive,Phenomenon,N040,,"A fixed unfounded belief concerns bodily structure, health or functioning.","D-007 • DSM-5-TR, APA 2022 • PDF 208 Key features
 AS11-013 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.13
 AS12-038 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 114, V.13
-WHO CDDR 2024, p. 694, Somatic delusion","E0526, E0527, E0528, E0529",Clinical manifestation,3,N040 → N010 → O02 → O00,Leaf,Phenomenon,"N010, N040, O00, O02"
-N041,Somatic hallucinations,—,Phenomenon,Positive clinical phenomena,A person experiences an internally located bodily sensation with perceptual reality in the absence of a corresponding stimulus.,Unstimulated internal bodily percept,"Separate surface touch, medical symptoms and beliefs about the body.",N028,C002,D3,"H-062, GL10-012, AS11-004, AS12-029 / W","H-062 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
+WHO CDDR 2024, p. 694, Somatic delusion",4,N010
+N041,Internal somatic hallucinations,Local,Positive,Phenomenon,N041,,A person experiences an internally located bodily sensation with perceptual reality in the absence of a corresponding stimulus.,"H-062 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
 GL10-012 • Canadian assessment guideline, 2017 • Diagnosis, five features
 AS11-004 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.4
 AS12-029 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 109, V.4
-WHO CDDR 2024, p. 698, Somatic hallucinations","E0322, E0323, E0530, E0531, E0532, E0533, E0534, E0535",Clinical manifestation,3,N041 → N028 → O01 → O00,Leaf,Phenomenon,"N028, N041, O00, O01"
-N042,Tactile hallucinations,—,Phenomenon,Positive clinical phenomena,A person feels contact or movement on the body surface without a corresponding stimulus.,Unstimulated touch on the skin,"Distinguish internal sensation, neuropathy and actual contact.",N028,C002,D3,"AS11-004, AS12-029 / W","AS11-004 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.4
+WHO CDDR 2024, p. 698, Somatic hallucinations",4,N028
+N042,Tactile hallucinations,Local,Positive,Phenomenon,N042,,A person feels contact or movement on the body surface without a corresponding stimulus.,"AS11-004 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.4
 AS12-029 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 109, V.4
-WHO CDDR 2024, p. 698, Tactile hallucinations","E0533, E0534, E0536",Clinical manifestation,3,N042 → N028 → O01 → O00,Leaf,Phenomenon,"N028, N042, O00, O01"
-N043,Tangentiality,—,Phenomenon,Positive clinical phenomena,A response moves obliquely away from a question and fails to reach the requested point.,Question followed by a divergent non-answer,Circumstantial answers eventually reach the point.,O05,C002,D1,"D-021, W-012, AS11-027, AS12-052 / P","D-021 • DSM-5-TR, APA 2022 • PDF 209 Key features
+WHO CDDR 2024, p. 698, Tactile hallucinations",4,N028
+N043,Tangentiality,Local,Positive,Phenomenon,N043,,A response moves obliquely away from a question and fails to reach the requested point.,"D-021 • DSM-5-TR, APA 2022 • PDF 209 Key features
 W-012 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
 AS11-027 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 147, V.27
 AS12-052 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 121, V.27
-WHO CDDR 2024, p. 691, Tangentiality, DSM-5-TR 2022, PDF 209 Key features","E0550, E0551, E0552, E0553, E0554, E0555, E0556, E0557",Clinical manifestation,3,N043 → O05 → O04 → O00,Leaf,Phenomenon,"N043, O00, O04, O05"
-N044,Thought broadcasting,—,Phenomenon,Positive clinical phenomena,Private thoughts are experienced or believed to become directly available to others beyond ordinary communication or inference.,Direct outward access to private thought,Distinguish others guessing from behavior and hearing one's own thoughts.,O03,C002,D1,"W-020, H-021, GL10-011, AS11-017, AS12-042 / — / TB","W-020 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
+WHO CDDR 2024, p. 691, Tangentiality, DSM-5-TR 2022, PDF 209 Key features",4,O05
+N044,Thought broadcasting,Local,Positive,Phenomenon,N044,,A person experiences or believes that their own thoughts become directly accessible to others without ordinary communication or inference.,"W-020 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
 H-021 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
 GL10-011 • Canadian assessment guideline, 2017 • Diagnosis, five features
 AS11-017 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.17
 AS12-042 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 116, V.17
-WHO CDDR 2024, p. 695, Thought broadcasting TB pp.287–291","E0561, E0562, E0563, E0564, E0565, E0566, E0567",Clinical manifestation,2,N044 → O03 → O00,Leaf,Phenomenon,"N044, O00, O03"
-N045,Thought echo,—,Phenomenon,Positive clinical phenomena,"A person hears their own thoughts repeated aloud after thinking them, without an external speaker.",Audible repetition of one's own thoughts,Use the delayed echo convention. Silent rumination and transmission to others differ.,N001,C002,D3,"H-018 / FR, GL10, T","H-018 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
-T Case 1, p.9, auditory hallucinations, 4. What?","E0571, E0572, E0573, V045",Clinical manifestation,4,N045 → N001 → N028 → O01 → O00,Leaf,Phenomenon,"N001, N028, N045, O00, O01"
-N046,Thought insertion,—,Phenomenon,Positive clinical phenomena,Thoughts experienced as foreign are attributed to placement in the mind by an outside agent.,Externally introduced thoughts,Intrusive thoughts recognized as one's own are insufficient.,N024,C002,D1,"D-011, W-018, H-019, GL10-009, AS11-018, AS12-043 / —","D-011 • DSM-5-TR, APA 2022 • PDF 208 Key features
+WHO CDDR 2024, p. 695, Thought broadcasting TB pp.287–291",3,O03
+N045,Thought echo,Local,Positive,Phenomenon,N045,,"A person hears their own thoughts aloud without a corresponding external sound, either as the thoughts occur or as an audible repetition afterward.","H-018 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
+T Case 1, p.9, auditory hallucinations, 4. What?",5,HP:0008765
+N046,Thought insertion,Local,Positive,Phenomenon,N046,,A person experiences thoughts as foreign and attributes their placement in the mind to an outside agent.,"D-011 • DSM-5-TR, APA 2022 • PDF 208 Key features
 W-018 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
 H-019 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
 GL10-009 • Canadian assessment guideline, 2017 • Diagnosis, five features
 AS11-018 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.18
 AS12-043 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 116, V.18
-WHO CDDR 2024, p. 695, Thought insertion","E0574, E0575, E0576, E0577, E0578, E0579, E0580, E0581",Clinical manifestation,3,N046 → N024 → O03 → O00,Leaf,Phenomenon,"N024, N046, O00, O03"
-N047,Thought withdrawal,—,Phenomenon,Positive clinical phenomena,A person experiences thoughts as taken from the mind by an outside agent.,Loss of thought attributed to external removal,A sudden blank without external attribution suggests blocking.,N024,C002,D1,"D-010, W-019, H-020, GL10-008, AS11-019, AS12-044 / —","D-010 • DSM-5-TR, APA 2022 • PDF 208 Key features
+WHO CDDR 2024, p. 695, Thought insertion",4,N024
+N047,Thought withdrawal,Local,Positive,Phenomenon,N047,,A person experiences thoughts as taken from the mind by an outside agent.,"D-010 • DSM-5-TR, APA 2022 • PDF 208 Key features
 W-019 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 c–d
 H-020 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
 GL10-008 • Canadian assessment guideline, 2017 • Diagnosis, five features
 AS11-019 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.19
 AS12-044 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 117, V.19
-WHO CDDR 2024, p. 695, Thought withdrawal","E0585, E0586, E0587, E0588, E0589, E0590, E0591, E0592",Clinical manifestation,3,N047 → N024 → O03 → O00,Leaf,Phenomenon,"N024, N047, O00, O03"
-N049,Verbal auditory hallucinations,—,Phenomenon,Positive clinical phenomena,A person hears speech or voices without a corresponding external speaker.,Voice or spoken-language form,Nonlinguistic sounds alone belong to N035.,N001,C002,D4,"H-026, W-046 / W, FR, AS12","H-026 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
+WHO CDDR 2024, p. 695, Thought withdrawal",4,N024
+N049,Verbal auditory hallucinations,Local,Positive,Phenomenon,N049,,A person hears speech or voices without a corresponding external speaker.,"H-026 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
 W-046 • ICD-11 CDDR, WHO 2024 • PDF 211 6A25.0
-W p.193 6A25.0 and AS12 V.1","E0329, E0330, E0331, E0613, E0614, E0615, E0616, V049",Clinical manifestation,4,N049 → N001 → N028 → O01 → O00,Internal,Phenomenon,"N001, N028, N049, O00, O01"
-N050,Visual hallucinations,—,Phenomenon,Positive clinical phenomena,A person sees an image or scene with perceptual reality without a corresponding visual stimulus.,Stimulus-free visual percept,"Distinguish illusions, imagery and sleep phenomena.",N028,C002,D2,"D-094, H-063, AS11-006, AS12-031 / W","D-094 • DSM-5-TR, APA 2022 • PDF 228 Childhood
-H-063 • ICD-10 CDDG, WHO 1992 • PDF 102 F20.0
-AS11-006 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.6
-AS12-031 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 110, V.6
-WHO CDDR 2024, p. 698, Visual hallucinations","E0617, E0618, E0619, E0620, E0621",Clinical manifestation,3,N050 → N028 → O01 → O00,Leaf,Phenomenon,"N028, N050, O00, O01"
-N051,Voices commenting,—,Phenomenon,Positive clinical phenomena,A hallucinated voice gives a running account of the person's actions or thoughts.,Ongoing commentary about the person,A single unrelated remark does not establish commentary.,N049,C002,D2,"H-024, AS11-002, AS12-027 / FR","H-024 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
+W p.193 6A25.0 and AS12 V.1",5,HP:0008765
+N051,Voices commenting,Local,Positive,Phenomenon,N051,,A hallucinated voice gives a running account of the person's actions or thoughts.,"H-024 • ICD-10 CDDG, WHO 1992 • PDF 100 F20
 AS11-002 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.2
-AS12-027 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 108, V.2","E0629, E0630, E0631, E0632, E0633",Clinical manifestation,5,N051 → N049 → N001 → N028 → O01 → O00,Leaf,Phenomenon,"N001, N028, N049, N051, O00, O01"
-N052,Voices conversing,—,Phenomenon,Positive clinical phenomena,Two or more hallucinated voices are heard exchanging remarks with each other.,Reciprocal conversation between voices,Multiple independent voices are insufficient.,N049,C002,D2,"AS11-003, AS12-028 / FR","AS11-003 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.3
-AS12-028 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 109, V.3","E0634, E0635, E0636, E0637",Clinical manifestation,5,N052 → N049 → N001 → N028 → O01 → O00,Leaf,Phenomenon,"N001, N028, N049, N052, O00, O01"
-N054,Alogia,—,Phenomenon,Negative clinical phenomena,"A clinically assessed negative symptom involving diminished verbal productivity, evaluated through speech quantity and spontaneous expansion across adequate conversational opportunities.",A clinically interpreted reduction in verbal productivity. Assess both quantity and unprompted expansion.,"Do not derive the construct from one sparse or minimally elaborated response, content alone or a score. Consider language, opportunity, comprehension and guardedness.",O04,C003,D1,"CON10-008, AS10-002, AS30-002, E-005, E-052, GL10-018 / W, E, AS12","CON10-008 • NIMH-MATRICS consensus, 2006 • Point 10
+AS12-027 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 108, V.2",6,N049
+N052,Voices conversing,Local,Positive,Phenomenon,N052,,Two or more hallucinated voices are heard exchanging remarks with each other.,"AS11-003 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 145, V.3
+AS12-028 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 109, V.3",6,N049
+N054,Alogia,Local,Negative,Phenomenon,N054,,Alogia is a clinically assessed reduction in verbal productivity. Assessment considers the quantity of speech and spontaneous elaboration across adequate opportunities to speak.,"CON10-008 • NIMH-MATRICS consensus, 2006 • Point 10
 AS10-002 • Andreasen, 1990 • PMID 2336066, abstract
 AS30-002 • Kirkpatrick et al., BNSS 2011 • Abstract
 E-005 • EPA assessment guidance, 2021 • Box 1
 E-052 • EPA assessment guidance, 2021 • JATS tab11
 GL10-018 • Canadian assessment guideline, 2017 • Diagnosis, five features
-EPA 2021, Box 1, DIGS manual 1999, p. 102, U.13 | D PDF 210 E0433, W pp.194 and 686 E0032/E0443, E Box 1 E0027, AS30 Table 1 items 12–13, C p.29 item 13, AS12 U.9 and U.13 E0442/E0034","E0023, E0024, E0025, E0026, E0027, E0028, E0029, E0030, E0031, E0032, E0033, E0034, E0035, E0036",Clinical domain,2,N054 → O04 → O00,Leaf,Phenomenon,"N054, O00, O04"
-N055,Anhedonia,—,Phenomenon,Negative clinical phenomena,Pleasure experienced during rewarding activities or anticipated from them is diminished.,Reduced experienced or expected enjoyment,Frequency of activity alone cannot establish pleasure loss.,O00,C003,D1,"E-002, CON10-010, CON10-014, AS10-006, AS30-004, W-027, W-063, D-040, GL10-019 / W","E-002 • EPA assessment guidance, 2021 • Box 1
+EPA 2021, Box 1, DIGS manual 1999, p. 102, U.13 | D PDF 210 E0433, W pp.194 and 686 E0032/E0443, E Box 1 E0027, AS30 Table 1 items 12–13, C p.29 item 13, AS12 U.9 and U.13 E0442/E0034",3,O04
+N055,Anhedonia,Local,Negative,Phenomenon,N055,,Pleasure during ordinarily rewarding experiences or pleasure anticipated from them is diminished.,"E-002 • EPA assessment guidance, 2021 • Box 1
 CON10-010 • NIMH-MATRICS consensus, 2006 • Point 10
 CON10-014 • NIMH-MATRICS consensus, 2006 • Point 10, psychometric studies
 AS10-006 • Andreasen, 1990 • PMID 2336066, abstract
@@ -219,15 +273,15 @@ W-027 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 e
 W-063 • ICD-11 CDDR, WHO 2024 • PDF 212 6A25.1
 D-040 • DSM-5-TR, APA 2022 • PDF 210 Key features
 GL10-019 • Canadian assessment guideline, 2017 • Diagnosis, five features
-WHO CDDR 2024, p. 688, Anhedonia, DSM-5-TR 2022, PDF 210 Key features","E0037, E0038, E0039, E0040, E0041, E0042, E0043, E0044, E0045, E0046, E0047, E0048, E0049, E0050",Clinical domain,1,N055 → O00,Internal,Phenomenon,"N055, O00"
-N056,Anticipatory anhedonia,—,Phenomenon,Negative clinical phenomena,Expected enjoyment of future rewarding activities is diminished.,Reduced pleasure in prospect,Low expectation of access to activities differs from expecting little pleasure.,N055,C003,D1,"AS30-019, E-007 / E","AS30-019 • Kirkpatrick et al., BNSS 2011 • Scale development, principles 5–7
+WHO CDDR 2024, p. 688, Anhedonia, DSM-5-TR 2022, PDF 210 Key features",2,O00
+N056,Anticipatory anhedonia,Local,Negative,Phenomenon,N056,,Expected enjoyment of future rewarding activities is diminished.,"AS30-019 • Kirkpatrick et al., BNSS 2011 • Scale development, principles 5–7
 E-007 • EPA assessment guidance, 2021 • Box 1
-EPA 2021, Box 1","E0051, E0052, E0053, E0054",Clinical manifestation,2,N056 → N055 → O00,Leaf,Phenomenon,"N055, N056, O00"
-N057,Apathy,—,Indicator,Negative clinical indicators,"A person shows diminished interest, concern or emotional involvement in matters that would ordinarily engage them.","A person shows diminished interest, concern or emotional involvement in matters that would ordinarily engage them",WHO uses a broader emotional sense. Examine depression and sedation before assigning motivational relevance.,O10,C003,D3,"E-053, H-043 / W, AS12, D","E-053 • EPA assessment guidance, 2021 • JATS tab11
+EPA 2021, Box 1",3,N055
+N057,Apathy,Local,Negative,Conditional indicator,N057,,"A person shows diminished interest, concern or emotional involvement in matters that would ordinarily engage them.","E-053 • EPA assessment guidance, 2021 • JATS tab11
 H-043 • ICD-10 CDDG, WHO 1992 • PDF 101 F20
 WHO CDDR 2024, p. 688, Apathy
-H PDF 101 F20(h) marked apathy","E0106, E0107, E0108, E0109, E0110, E0111, E0397, E0398",Conditional indicator,2,N057 → O10 → O00,Leaf,Conditional indicator,"N057, O00, O10"
-N058,Asociality,—,Phenomenon,Negative clinical phenomena,"The drive to form or maintain relationships is diminished, with reduced inclination toward social interaction.",Reduced social desire or initiative with adequate opportunity,Follow EPA drive emphasis. Isolation through fear or limited access alone is insufficient.,O07,C003,D1,"D-041, CON10-009, CON10-015, AS30-003, W-026, W-062, E-003, E-022, E-023 / E","D-041 • DSM-5-TR, APA 2022 • PDF 210 Key features
+H PDF 101 F20(h) marked apathy",3,O10
+N058,Asociality,Local,Negative,Phenomenon,N058,,"The drive to form or maintain relationships is diminished, with reduced inclination toward social interaction.","D-041 • DSM-5-TR, APA 2022 • PDF 210 Key features
 CON10-009 • NIMH-MATRICS consensus, 2006 • Point 10
 CON10-015 • NIMH-MATRICS consensus, 2006 • Point 10, psychometric studies
 AS30-003 • Kirkpatrick et al., BNSS 2011 • Abstract
@@ -236,8 +290,8 @@ W-062 • ICD-11 CDDR, WHO 2024 • PDF 212 6A25.1
 E-003 • EPA assessment guidance, 2021 • Box 1
 E-022 • EPA assessment guidance, 2021 • Box 2
 E-023 • EPA assessment guidance, 2021 • Box 3, JATS tab3, SDS row 6
-DSM-5-TR 2022, PDF 210 Key features, EPA 2021, Box 1","E0055, E0056, E0057, E0058, E0059, E0060, E0061, E0062, E0063, E0064, E0065, E0066, E0067, E0243, E0244",Clinical domain,2,N058 → O07 → O00,Leaf,Phenomenon,"N058, O00, O07"
-N059,Avolition,—,Phenomenon,Negative clinical phenomena,Diminished drive leads to reduced initiation or persistence in purposeful activity.,Low motivation linked to impaired pursuit of goals,"Distinguish lack of opportunity, motor incapacity and activity reduction with preserved drive.",O08,C003,D1,"CON10-011, CON10-016, AS10-003, AS30-005, AS50-010, W-025, W-061, D-038, D-049, D-086, GL10-017, E-001, E-053, H-069, H-081, H-114 / W, AS12, D","CON10-011 • NIMH-MATRICS consensus, 2006 • Point 10
+DSM-5-TR 2022, PDF 210 Key features, EPA 2021, Box 1",3,O07
+N059,Avolition,Local,Negative,Phenomenon,N059,,Diminished motivation reduces initiation or persistence in goal-directed activity.,"CON10-011 • NIMH-MATRICS consensus, 2006 • Point 10
 CON10-016 • NIMH-MATRICS consensus, 2006 • Point 10, psychometric studies
 AS10-003 • Andreasen, 1990 • PMID 2336066, abstract
 AS30-005 • Kirkpatrick et al., BNSS 2011 • Abstract
@@ -253,8 +307,8 @@ E-053 • EPA assessment guidance, 2021 • JATS tab11
 H-069 • ICD-10 CDDG, WHO 1992 • PDF 103 F20.0
 H-081 • ICD-10 CDDG, WHO 1992 • PDF 104 F20.1
 H-114 • ICD-10 CDDG, WHO 1992 • PDF 108 F20.6
-WHO CDDR 2024, p. 682, Avolition, DSM-5-TR 2022, PDF 210 Key features","E0090, E0091, E0092, E0093, E0094, E0095, E0096, E0097, E0098, E0099, E0100, E0101, E0102, E0103, E0104, E0105, E0106, E0107, E0108, E0109, E0110, E0111, E0350, E0351, E0352, E0390, E0391, E0392, E0393",Clinical domain,2,N059 → O08 → O00,Leaf,Phenomenon,"N059, O00, O08"
-N060,Blunted affect,—,Phenomenon,Negative clinical phenomena,"The range and intensity of expressed emotion are severely reduced, with some expression still evident.",Severe residual restriction of expression,Use WHO grading only when described. EPA uses the label more broadly.,N064,C003,D3,"H-068, H-095, H-113, GL10-028, E-004, E-028, CON10-007, CON10-013, AS21-008, AS30-001, W-058, E-012, E-013 / W (grade), P (comparison)","H-068 • ICD-10 CDDG, WHO 1992 • PDF 103 F20.0
+WHO CDDR 2024, p. 682, Avolition, DSM-5-TR 2022, PDF 210 Key features",3,O08
+N060,Blunted affect,Local,Negative,Phenomenon,N060,,"The range and intensity of emotional expression are severely reduced, with residual expression exceeding the near absence characteristic of flat affect.","H-068 • ICD-10 CDDG, WHO 1992 • PDF 103 F20.0
 H-095 • ICD-10 CDDG, WHO 1992 • PDF 107 F20.5
 H-113 • ICD-10 CDDG, WHO 1992 • PDF 108 F20.6
 GL10-028 • Canadian assessment guideline, 2017 • Recommendation 6
@@ -267,15 +321,15 @@ AS30-001 • Kirkpatrick et al., BNSS 2011 • Abstract
 W-058 • ICD-11 CDDR, WHO 2024 • PDF 212 6A25.1
 E-012 • EPA assessment guidance, 2021 • Box 2
 E-013 • EPA assessment guidance, 2021 • Box 3, JATS tab3, SDS row 1
-WHO CDDR 2024, p. 689, Blunted affect, PANSS Rating Criteria, undated reproduction, PDF 6, N1","E0128, E0129, E0130, E0131, E0132, E0133, E0134, E0135, E0136, E0137, E0138, E0139, E0169, E0171, E0503, E0504, E0505",Clinical manifestation,3,N060 → N064 → O09 → O00,Leaf,Phenomenon,"N060, N064, O00, O09"
-N061,Constricted affect,—,Phenomenon,Negative clinical phenomena,The range and intensity of expressed emotion are markedly narrowed while appreciable expression remains.,Marked restriction less pronounced than WHO blunting,Use N064 if degree is unclear.,N064,C003,D1,W-058 / —,"W-058 • ICD-11 CDDR, WHO 2024 • PDF 212 6A25.1
-WHO CDDR 2024, p. 689, Constricted affect","E0169, E0170",Clinical manifestation,3,N061 → N064 → O09 → O00,Leaf,Phenomenon,"N061, N064, O00, O09"
-N062,Consummatory anhedonia,—,Phenomenon,Negative clinical phenomena,Enjoyment is diminished while a potentially rewarding experience is occurring.,Reduced pleasure in the moment,Do not infer from anticipation or infrequent participation.,N055,C003,D1,"AS30-019, E-006 / E","AS30-019 • Kirkpatrick et al., BNSS 2011 • Scale development, principles 5–7
+WHO CDDR 2024, p. 689, Blunted affect, PANSS Rating Criteria, undated reproduction, PDF 6, N1",4,N064
+N061,Constricted affect,Local,Negative,Phenomenon,N061,,The range and intensity of emotional expression are markedly restricted but less severely reduced than in blunted affect under the same grading convention.,"W-058 • ICD-11 CDDR, WHO 2024 • PDF 212 6A25.1
+WHO CDDR 2024, p. 689, Constricted affect",4,N064
+N062,Consummatory anhedonia,Local,Negative,Phenomenon,N062,,Enjoyment is diminished while a potentially rewarding experience is occurring.,"AS30-019 • Kirkpatrick et al., BNSS 2011 • Scale development, principles 5–7
 E-006 • EPA assessment guidance, 2021 • Box 1
-EPA 2021, Box 1","E0051, E0052, E0173, E0174",Clinical manifestation,2,N062 → N055 → O00,Leaf,Phenomenon,"N055, N062, O00"
-N063,Curbing of interests,—,Phenomenon,Negative clinical phenomena,Interest in surrounding events and ideas is restricted in breadth or intensity.,Limited engagement of interest across the wider world,Distinguish loss of a single preference and absence of opportunity.,O10,C003,D1,"E-018, E-019 / —","E-018 • EPA assessment guidance, 2021 • Box 2
-E-019 • EPA assessment guidance, 2021 • Box 3, JATS tab3, SDS row 4","E0175, E0176",Clinical manifestation,2,N063 → O10 → O00,Leaf,Phenomenon,"N063, O00, O10"
-N064,Diminished emotional expression,"Affective flattening, flattening of affect (Canadian convention only)",Phenomenon,Negative clinical phenomena,"Emotion is conveyed less fully through facial movement, gesture, gaze or vocal modulation.",Reduced outward emotional signaling,Internal feeling may remain intact. Severity is unspecified.,O09,C003,D1,"W-022, GL10-015, AS10-001, E-051, D-037, D-048, GL10-016, H-080, AS50-009 / AS12, W, E","W-022 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 e
+EPA 2021, Box 1",3,N055
+N063,Curbing of interests,Local,Negative,Phenomenon,N063,,Interest in surrounding events and ideas is restricted in breadth or intensity.,"E-018 • EPA assessment guidance, 2021 • Box 2
+E-019 • EPA assessment guidance, 2021 • Box 3, JATS tab3, SDS row 4",3,O10
+N064,Diminished emotional expression,Local,Negative,Phenomenon,N064,,"Emotion is conveyed less fully through facial movement, gesture, gaze or vocal modulation.","W-022 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 e
 GL10-015 • Canadian assessment guideline, 2017 • Diagnosis, five features
 AS10-001 • Andreasen, 1990 • PMID 2336066, abstract
 E-051 • EPA assessment guidance, 2021 • JATS tab11
@@ -284,15 +338,14 @@ D-048 • DSM-5-TR, APA 2022 • PDF 223 Criterion A
 GL10-016 • Canadian assessment guideline, 2017 • Diagnosis, five features
 H-080 • ICD-10 CDDG, WHO 1992 • PDF 104 F20.1
 AS50-009 • APA psychosis dimensions, 2018 update • PDF 4, instructions / V (form PDF 2)
-DIGS 3.0 manual 1999, p. 97, U, Affective Flattening or Blunting, DSM-5-TR 2022, PDF 210 Key features","E0005, E0006, E0007, E0008, E0009, E0010, E0011, E0012, E0013, E0014, E0015, E0235, E0236, E0237, E0238, E0239, E0290, E0291, E0292, E0506, E0507, E0508",Clinical domain,2,N064 → O09 → O00,Internal,Phenomenon,"N064, O00, O09"
-N065,Diminished sense of purpose,—,Phenomenon,Negative clinical phenomena,Personal goals are sparse or weakly sustained as a result of limited motivational drive.,Impaired development or maintenance of life goals,An isolated period of inactivity provides insufficient evidence.,O08,C003,D1,"E-020, E-021 / W","E-020 • EPA assessment guidance, 2021 • Box 2
-E-021 • EPA assessment guidance, 2021 • Box 3, JATS tab3, SDS row 5","E0240, E0241, E0242",Clinical manifestation,2,N065 → O08 → O00,Leaf,Phenomenon,"N065, O00, O08"
-N066,Flat affect,—,Phenomenon,Negative clinical phenomena,Observable emotional expression is absent or nearly absent across expressive channels.,Near-total absence of expression,A single static facial display is insufficient.,N064,C003,D1,W-058 / —,"W-058 • ICD-11 CDDR, WHO 2024 • PDF 212 6A25.1
-WHO CDDR 2024, p. 689, Flat affect","E0169, E0172",Clinical manifestation,3,N066 → N064 → O09 → O00,Leaf,Phenomenon,"N064, N066, O00, O09"
-N067,Reduced self-initiation,—,Indicator,Negative clinical indicators,The person initiates purposeful actions less often than expected when opportunities to act are available.,Reduced spontaneous starts with opportunity,Exclude externally imposed inactivity and passivity experiences involving alien agency.,"O06, O08",C003,D5,H-096 / E,"H-096 • ICD-10 CDDG, WHO 1992 • PDF 107 F20.5
-H PDF 107 F20.5 and D PDF 210","E0428, E0429, E0430, V067",Conditional indicator,2,"N067 → O06 → O00
-N067 → O08 → O00",Leaf,Conditional indicator,"N067, O00, O06, O08"
-N068,Poverty of speech,"Paucity of speech, reduced speech quantity",Indicator,Negative clinical indicators,The amount of speech produced is reduced despite opportunities to speak.,Consistently sparse verbal output,Assess word quantity separately from informational content and spontaneous expansion.,O04,C003,D2,"D-039, W-023, W-024, W-059, W-060, W-077, H-044, E-017, CON10-012, AS12-009, E-016, AS40-004, AS30-017 / C","D-039 • DSM-5-TR, APA 2022 • PDF 210 Key features
+DIGS 3.0 manual 1999, p. 97, U, Affective Flattening or Blunting, DSM-5-TR 2022, PDF 210 Key features",3,O09
+N065,Diminished sense of purpose,Local,Negative,Phenomenon,N065,,Personal goals are sparse or weakly sustained as a result of limited motivational drive.,"E-020 • EPA assessment guidance, 2021 • Box 2
+E-021 • EPA assessment guidance, 2021 • Box 3, JATS tab3, SDS row 5",3,O08
+N066,Flat affect,Local,Negative,Phenomenon,N066,,Observable emotional expression is absent or nearly absent across expressive channels.,"W-058 • ICD-11 CDDR, WHO 2024 • PDF 212 6A25.1
+WHO CDDR 2024, p. 689, Flat affect",4,N064
+N067,Reduced self-initiation,Local,Negative,Conditional indicator,N067,,The person initiates purposeful actions less often than expected when opportunities to act are available.,"H-096 • ICD-10 CDDG, WHO 1992 • PDF 107 F20.5
+H PDF 107 F20.5 and D PDF 210",3,"O06, O08"
+N068,Poverty of speech,Local,Negative,Conditional indicator,N068,,The person produces an unusually small amount of speech despite adequate opportunities to speak.,"D-039 • DSM-5-TR, APA 2022 • PDF 210 Key features
 W-023 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 e
 W-024 • ICD-11 CDDR, WHO 2024 • PDF 181 6A20 e
 W-059 • ICD-11 CDDR, WHO 2024 • PDF 212 6A25.1
@@ -305,112 +358,102 @@ AS12-009 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 101, U.9
 E-016 • EPA assessment guidance, 2021 • Box 2
 AS40-004 • Kring et al., CAINS 2013 • Table 2, item 16
 AS30-017 • Kirkpatrick et al., BNSS 2011 • Table 1, row 12
-WHO CDDR 2024, p. 686, Poverty of speech, DSM-5-TR 2022, PDF 210 Key features","E0433, E0434, E0435, E0436, E0437, E0438, E0439, E0440, E0441, E0442, E0443, E0444, E0476, E0280, E0281, E0481, E0482, E0483, E0484",Conditional indicator,2,N068 → O04 → O00,Leaf,Conditional indicator,"N068, O00, O04"
-N069,Reduced motivation,—,Phenomenon,Negative clinical phenomena,The subjective drive to undertake or pursue activities is diminished.,Reported decline in the urge to act,Do not infer from low activity alone. Avolition also requires impaired goal pursuit here.,O08,C003,D5,"GL10-020 / W p.194, E Box 1, D PDF 225","GL10-020 • Canadian assessment guideline, 2017 • Diagnosis, five features
-GL10 Diagnosis and W p.194, E Box 1","E0489, E0490, E0491, E0492, V069",Clinical manifestation,2,N069 → O08 → O00,Leaf,Phenomenon,"N069, O00, O08"
-N070,Altered intensity or quality of colors or sounds,—,Related finding,Positive symptom-related findings,Existing colors or sounds seem abnormally intense or qualitatively changed.,Existing colors or sounds seem abnormally intense or qualitatively changed,"Check sensory disease, drugs and migraine. An actual stimulus distinguishes this from hallucination.",O01,C002,D5,H-012 / D,"H-012 • ICD-10 CDDG, WHO 1992 • PDF 99 F20
-H PDF 99 F20","E0156, E0157, V070",Related finding,2,N070 → O01 → O00,Leaf,Related finding,"N070, O00, O01"
-N072,Bizarre dress or appearance,—,Indicator,Positive clinical indicators,Clothing or a deliberate change in appearance is strikingly incongruous with the immediate setting.,Marked situational mismatch in appearance,"Establish an independent disruption of purposeful conduct in the same setting. Consider style, poverty, practical adaptation.",O06,C002,D2,"AS11-021, AS12-046 / W","AS11-021 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.21
+WHO CDDR 2024, p. 686, Poverty of speech, DSM-5-TR 2022, PDF 210 Key features",3,O04
+N069,Reduced motivation,Local,Negative,Phenomenon,N069,,The subjective drive to undertake or pursue activities is diminished.,"GL10-020 • Canadian assessment guideline, 2017 • Diagnosis, five features
+GL10 Diagnosis and W p.194, E Box 1",3,O08
+N070,Altered intensity or quality of colors or sounds,Local,Positive,Related finding,N070,,Existing colors or sounds seem abnormally intense or qualitatively changed.,"H-012 • ICD-10 CDDG, WHO 1992 • PDF 99 F20
+H PDF 99 F20",3,O01
+N072,Bizarre dress or appearance,Local,Positive,Conditional indicator,N072,,Clothing or a deliberate change in appearance is strikingly incongruous with the immediate setting.,"AS11-021 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.21
 AS12-046 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 118, V.21
-AS12 V.21 p.118 and AS11 V.21","E0153, E0154, E0155",Conditional indicator,2,N072 → O06 → O00,Leaf,Conditional indicator,"N072, O00, O06"
-N074,Grandiosity,—,Indicator,Positive clinical indicators,"A person expresses an exaggerated view of their own importance, abilities or identity.","A person expresses an exaggerated view of their own importance, abilities or identity",Assess mood elevation and personality. Delusional conviction requires separate evidence.,O02,C002,D3,"AS21-005 / W, P","AS21-005 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore P5
-WHO CDDR 2024, p. 696, Grandiosity, PANSS Rating Criteria, undated reproduction, PDF 5, P5","E0308, E0309, E0310",Conditional indicator,2,N074 → O02 → O00,Leaf,Conditional indicator,"N074, O00, O02"
-N075,Behavior suggesting hallucinations,—,Indicator,Positive clinical indicators,The person appears to attend or respond to a sensory event for which an observer can identify no corresponding source.,The person appears to attend or respond to a sensory event for which an observer can identify no corresponding source,PANSS also allows report. Self-talk alone cannot confirm a hallucination.,O06,C002,D5,"AS21-003 / P, item P3, behavior branch","AS21-003 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore P3
-PANSS Rating Criteria, undated reproduction, PDF 4, P3","E0327, E0328",Conditional indicator,2,N075 → O06 → O00,Leaf,Conditional indicator,"N075, O00, O06"
-N076,Ideas of reference,—,Related finding,Positive symptom-related findings,Ordinary events are interpreted as personally significant while some doubt about that interpretation remains.,Ordinary events are interpreted as personally significant while some doubt about that interpretation remains,Distinguish justified concern and fixed delusional reference.,O02,C002,D1,"AS12-039, D-051, W-072 / —","AS12-039 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 115, V.14
+AS12 V.21 p.118 and AS11 V.21",3,O06
+N074,Grandiosity,Local,Positive,Conditional indicator,N074,,"A person expresses an exaggerated view of their own importance, abilities or identity.","AS21-005 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore P5
+WHO CDDR 2024, p. 696, Grandiosity, PANSS Rating Criteria, undated reproduction, PDF 5, P5",3,O02
+N075,Behavior suggesting hallucinations,Local,Positive,Conditional indicator,N075,,The person appears to attend or respond to a sensory event for which an observer can identify no corresponding source.,"AS21-003 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore P3
+PANSS Rating Criteria, undated reproduction, PDF 4, P3",3,O06
+N076,Ideas of reference,Local,Positive,Related finding,N076,,Ordinary events are interpreted as personally significant while some doubt about that interpretation remains.,"AS12-039 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 115, V.14
 D-051 • DSM-5-TR, APA 2022 • PDF 226 Diagnostic features
 W-072 • ICD-11 CDDR, WHO 2024 • PDF 180 General considerations
-WHO CDDR 2024, p. 696, Referential thinking","E0335, E0336, E0337, E0338, E0339",Related finding,2,N076 → O02 → O00,Leaf,Related finding,"N076, O00, O02"
-N078,Magical thinking,—,Related finding,Positive symptom-related findings,"A person attributes causal power over events or others to thoughts, wishes or rituals without an ordinary causal link.","A person attributes causal power over events or others to thoughts, wishes or rituals without an ordinary causal link","Exclude culturally expected rituals, ordinary childhood fantasy and isolated compulsive behavior.",O02,C002,D3,D-052 / M,"D-052 • DSM-5-TR, APA 2022 • PDF 226 Diagnostic features
-M magical thinking, opening definition and D PDF 226","E0394, E0395, E0396, V078",Related finding,2,N078 → O02 → O00,Leaf,Related finding,"N078, O00, O02"
-N081,Felt presence,Felt presence of an unseen person,Related finding,Positive symptom-related findings,The person senses someone nearby without clear sensory evidence of another person's presence.,The person senses someone nearby without clear sensory evidence of another person's presence,"Check bereavement, sleep phenomena and neurological explanations before attributing relevance.",O01,C002,D3,D-054 / F,"D-054 • DSM-5-TR, APA 2022 • PDF 226 Diagnostic features
-F Abstract, opening sentence and D PDF 226","E0509, E0510, V081",Related finding,2,N081 → O01 → O00,Leaf,Related finding,"N081, O00, O01"
-N082,Contextually inappropriate social or sexual behavior,—,Indicator,Positive clinical indicators,Social or sexual conduct is markedly incongruous with the interpersonal setting after consideration of relevant social norms.,Marked interpersonal incongruity,"Identify independent loss of organized purpose and evaluate the norms of the actual interaction. Consider disinhibition, intoxication, cultural mismatch.",O06,C002,D2,"AS11-022, AS12-047 / W","AS11-022 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.22
+WHO CDDR 2024, p. 696, Referential thinking",3,O02
+N078,Magical thinking,Local,Positive,Related finding,N078,,"A person attributes causal power over events or others to thoughts, wishes or rituals without an ordinary causal link.","D-052 • DSM-5-TR, APA 2022 • PDF 226 Diagnostic features
+M magical thinking, opening definition and D PDF 226",3,O02
+N081,Felt presence,Local,Positive,Related finding,N081,,The person senses someone nearby without clear sensory evidence of another person's presence.,"D-054 • DSM-5-TR, APA 2022 • PDF 226 Diagnostic features
+F Abstract, opening sentence and D PDF 226",3,O01
+N082,Contextually inappropriate social or sexual behavior,Local,Positive,Conditional indicator,N082,,Social or sexual conduct is markedly incongruous with the interpersonal setting after consideration of relevant social norms.,"AS11-022 • DIGS 3.0 SAPS form, 3 Nov 1999 • p. 146, V.22
 AS12-047 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 119, V.22
-AS12 V.22 p.119 and AS11 V.22","E0513, E0514, E0515",Conditional indicator,2,N082 → O06 → O00,Leaf,Conditional indicator,"N082, O00, O06"
-N083,Suspiciousness,—,Indicator,Positive clinical indicators,A person interprets other people's behavior with mistrust and anticipates possible threat.,A person interprets other people's behavior with mistrust and anticipates possible threat,Consider actual danger and trauma. Fixed persecution is a separate finding.,O02,C002,D3,"GL10-026, AS21-006 / W, P","GL10-026 • Canadian assessment guideline, 2017 • Recommendation 6
+AS12 V.22 p.119 and AS11 V.22",3,O06
+N083,Suspiciousness,Local,Positive,Conditional indicator,N083,,A person interprets other people's behavior with mistrust and anticipates possible threat.,"GL10-026 • Canadian assessment guideline, 2017 • Recommendation 6
 AS21-006 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore P6
-WHO CDDR 2024, p. 697, Suspiciousness, PANSS Rating Criteria, undated reproduction, PDF 5, P6","E0546, E0547, E0548, E0549",Conditional indicator,2,N083 → O02 → O00,Leaf,Conditional indicator,"N083, O00, O02"
-N084,Thought blocking,—,Indicator,Positive clinical indicators,"An ongoing thought abruptly disappears, often interrupting speech with a sudden silence.","An ongoing thought abruptly disappears, often interrupting speech with a sudden silence",A pause alone is insufficient. External removal suggests withdrawal. DIGS seeks subjective confirmation.,O11,C002,D2,"E-042, AS12-011 / W, P","E-042 • EPA assessment guidance, 2021 • SANS, factor discussion
+WHO CDDR 2024, p. 697, Suspiciousness, PANSS Rating Criteria, undated reproduction, PDF 5, P6",3,O02
+N084,Thought blocking,Local,Positive,Conditional indicator,N084,,"An ongoing thought abruptly disappears, often interrupting speech with a sudden silence.","E-042 • EPA assessment guidance, 2021 • SANS, factor discussion
 AS12-011 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 102, U.11
-WHO CDDR 2024, p. 692, Thought blocking","E0123, E0124, E0125, E0126, E0127",Conditional indicator,2,N084 → O11 → O00,Leaf,Conditional indicator,"N084, O00, O11"
-N085,Unpredictable agitation,—,Indicator,Positive clinical indicators,Episodes of heightened motor restlessness or excitement occur unpredictably.,Unpredictable motor agitation,"Establish concurrent purposeless or incoherent action beyond motor excitement. Consider akathisia, isolated catatonic excitement, mania.",O06,C002,D5,"D-026 / W, P","D-026 • DSM-5-TR, APA 2022 • PDF 209 Key features
-D PDF 209 and W p.193","E0598, E0599, E0600, V085",Conditional indicator,2,N085 → O06 → O00,Leaf,Conditional indicator,"N085, O00, O06"
-N087,Unusual or odd beliefs,—,Related finding,Positive symptom-related findings,A belief departs markedly from shared expectations without reaching delusional conviction.,A belief departs markedly from shared expectations without reaching delusional conviction,Exclude shared beliefs and mere unconventional opinions.,O02,C002,D5,"D-084, D-050 / —","D-084 • DSM-5-TR, APA 2022 • PDF 224 Criterion C
+WHO CDDR 2024, p. 692, Thought blocking",3,O11
+N085,Unpredictable agitation,Local,Positive,Conditional indicator,N085,,Episodes of heightened motor restlessness or excitement occur unpredictably.,"D-026 • DSM-5-TR, APA 2022 • PDF 209 Key features
+D PDF 209 and W p.193",3,O06
+N087,Unusual or odd beliefs,Local,Positive,Related finding,N087,,A belief departs markedly from shared expectations without reaching delusional conviction.,"D-084 • DSM-5-TR, APA 2022 • PDF 224 Criterion C
 D-050 • DSM-5-TR, APA 2022 • PDF 226 Diagnostic features
-D PDF 224 C and PDF 226","E0415, E0416, E0417, E0603, E0604, E0605, V087",Related finding,2,N087 → O02 → O00,Leaf,Related finding,"N087, O00, O02"
-N088,Unusual perceptual experiences,—,Related finding,Positive symptom-related findings,A person reports a specific anomalous sensory experience described as attenuated in perceptual reality.,Specifically attenuated sensory experience,Do not infer psychosis from sensory variation alone. Check sleep and medical factors.,O01,C002,D5,"D-053, D-085 / —","D-053 • DSM-5-TR, APA 2022 • PDF 226 Diagnostic features
+D PDF 224 C and PDF 226",3,O02
+N088,Unusual perceptual experiences,Local,Positive,Related finding,N088,,A person reports a specific anomalous sensory experience described as attenuated in perceptual reality.,"D-053 • DSM-5-TR, APA 2022 • PDF 226 Diagnostic features
 D-085 • DSM-5-TR, APA 2022 • PDF 224 Criterion C
-D PDF 224 C and PDF 226","E0606, E0607, E0608, E0609, V088",Related finding,2,N088 → O01 → O00,Leaf,Related finding,"N088, O00, O01"
-N089,Unusual thought content,—,Indicator,Positive clinical indicators,"The content of thinking includes markedly strange, implausible or fantastic ideas.","The content of thinking includes markedly strange, implausible or fantastic ideas",PANSS G9 spans differing degrees of conviction. Distinguish thought organization.,O02,C002,D3,"GL10-025, AS21-023 / P","GL10-025 • Canadian assessment guideline, 2017 • Recommendation 6
+D PDF 224 C and PDF 226",3,O01
+N089,Unusual thought content,Local,Positive,Conditional indicator,N089,,"The content of thinking includes markedly strange, implausible or fantastic ideas.","GL10-025 • Canadian assessment guideline, 2017 • Recommendation 6
 AS21-023 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore G9
-PANSS Rating Criteria, undated reproduction, PDF 11, G9","E0610, E0611, E0612",Conditional indicator,2,N089 → O02 → O00,Leaf,Conditional indicator,"N089, O00, O02"
-N090,Diminished capacity for intimacy and closeness,—,Related finding,Negative symptom-related findings,The person has difficulty experiencing affection or emotional closeness in personal relationships.,The person has difficulty experiencing affection or emotional closeness in personal relationships,Few friends or low desire alone cannot establish impaired capacity. Assess relationship history.,O07,C003,D2,AS12-020 / E,"AS12-020 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 105, U.20
-AS12 U.20 p.105, E core items","E0001, E0002",Related finding,2,N090 → O07 → O00,Leaf,Related finding,"N090, O00, O07"
-N091,Affective nonresponsiveness,—,Indicator,Negative clinical indicators,Expected visible emotional reactions to interpersonal or affective cues are diminished.,Expected visible emotional reactions to interpersonal or affective cues are diminished,Distinguish generally low animation without an eliciting cue.,O09,C003,D2,AS12-005 / E,"AS12-005 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 99, U.5","E0016, E0017",Conditional indicator,2,N091 → O09 → O00,Leaf,Conditional indicator,"N091, O00, O09"
-N092,Aimlessness,—,Indicator,Negative clinical indicators,Activity appears to lack a discernible goal or sustained direction.,Apparent lack of goal direction,"Establish abandoned or poorly sustained life goals linked to limited drive. Consider acute disorganization, exploration, unclear observer perspective.","O06, O08",C003,D2,"H-083, H-049 / W","H-083 • ICD-10 CDDG, WHO 1992 • PDF 104 F20.1
-H-049 • ICD-10 CDDG, WHO 1992 • PDF 101 F20","E0018, E0019, E0020, E0021, E0022",Conditional indicator,2,"N092 → O06 → O00
-N092 → O08 → O00",Leaf,Conditional indicator,"N092, O00, O06, O08"
-N097,Decreased spontaneous movements,—,Indicator,Negative clinical indicators,Unprompted shifts of posture or body movements are unusually infrequent during interaction.,Unprompted shifts of posture or body movements are unusually infrequent during interaction,"Check rigidity, medication and motor syndromes. Expressive gestures have communicative purpose.",O06,C003,D2,AS12-002 / E,"AS12-002 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 98, U.2","E0177, E0178",Conditional indicator,2,N097 → O06 → O00,Leaf,Conditional indicator,"N097, O00, O06"
-N098,Emotional withdrawal,—,Related finding,Negative symptom-related findings,"Interest, involvement and emotional commitment to everyday events are diminished.","Interest, involvement and emotional commitment to everyday events are diminished",Distinguish social avoidance and depressed mood. PANSS N2 spans nonsocial events.,O10,C003,D3,"GL10-029, E-029, AS21-009 / P","GL10-029 • Canadian assessment guideline, 2017 • Recommendation 6
+PANSS Rating Criteria, undated reproduction, PDF 11, G9",3,O02
+N090,Diminished capacity for intimacy and closeness,Local,Negative,Related finding,N090,,The person has difficulty experiencing affection or emotional closeness in personal relationships.,"AS12-020 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 105, U.20
+AS12 U.20 p.105, E core items",3,O07
+N091,Reduced affective responsiveness,Local,Negative,Conditional indicator,N091,,Expected visible emotional reactions to interpersonal or affective cues are diminished.,"AS12-005 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 99, U.5",3,O09
+N092,Aimlessness,Local,Negative,Conditional indicator,N092,,Activity appears to lack a discernible goal or sustained direction.,"H-083 • ICD-10 CDDG, WHO 1992 • PDF 104 F20.1
+H-049 • ICD-10 CDDG, WHO 1992 • PDF 101 F20",3,"O06, O08"
+N097,Decreased spontaneous movements,Local,Negative,Conditional indicator,N097,,Unprompted shifts of posture or body movements are unusually infrequent during interaction.,"AS12-002 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 98, U.2",3,O06
+N098,Emotional withdrawal,Local,Negative,Related finding,N098,,"Interest, involvement and emotional commitment to everyday events are diminished.","GL10-029 • Canadian assessment guideline, 2017 • Recommendation 6
 E-029 • EPA assessment guidance, 2021 • PANSS, N1–N7
 AS21-009 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore N2
-PANSS Rating Criteria, undated reproduction, PDF 6, N2","E0263, E0264, E0265, E0266, E0267",Related finding,2,N098 → O10 → O00,Leaf,Related finding,"N098, O00, O10"
-N101,Impersistence at work or school,—,Indicator,Negative clinical indicators,"The person has difficulty sustaining effort on work, study or comparable assigned tasks.","The person has difficulty sustaining effort on work, study or comparable assigned tasks","Check task demands, concentration and access before inferring a motivational problem.","O06, O08",C003,D2,AS12-015 / E,"AS12-015 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 103, U.15","E0353, E0354",Conditional indicator,2,"N101 → O06 → O00
-N101 → O08 → O00",Leaf,Conditional indicator,"N101, O00, O06, O08"
-N103,Lack of spontaneity and flow of conversation,—,Indicator,Negative clinical indicators,"Conversation becomes less fluid and productive, requiring greater prompting to continue.","Conversation becomes less fluid and productive, requiring greater prompting to continue",PANSS N6 permits defensiveness or cognition as explanations. Check these separately.,O04,C003,D3,"E-033, AS21-013 / P","E-033 • EPA assessment guidance, 2021 • PANSS, N1–N7
+PANSS Rating Criteria, undated reproduction, PDF 6, N2",3,O10
+N101,Impersistence at work or school,Local,Negative,Conditional indicator,N101,,"The person has difficulty sustaining effort on work, study or comparable assigned tasks.","AS12-015 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 103, U.15",3,"O06, O08"
+N103,Lack of spontaneity and flow of conversation,Local,Negative,Conditional indicator,N103,,"Conversation becomes less fluid and productive, requiring greater prompting to continue.","E-033 • EPA assessment guidance, 2021 • PANSS, N1–N7
 AS21-013 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore N6
-PANSS Rating Criteria, undated reproduction, PDF 8, N6","E0370, E0371, E0372, E0373",Conditional indicator,2,N103 → O04 → O00,Leaf,Conditional indicator,"N103, O00, O04"
-N104,Reduced vocal modulation,Lack of vocal inflections,Indicator,Negative clinical indicators,The voice shows little variation in pitch or intonation during speech.,The voice shows little variation in pitch or intonation during speech,Speech speed and word count do not establish flattened prosody.,"O04, O09",C003,D2,"AS12-007, AS40-001, AS30-015 / E, C","AS12-007 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 100, U.7
+PANSS Rating Criteria, undated reproduction, PDF 8, N6",3,O04
+N104,Reduced vocal modulation,Local,Negative,Conditional indicator,N104,,Pitch or intonation varies less than expected for the speaking context.,"AS12-007 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 100, U.7
 AS40-001 • Kring et al., CAINS 2013 • Table 2, item 14
-AS30-015 • Kirkpatrick et al., BNSS 2011 • Table 1, row 10","E0374, E0375, E0282, E0283, E0624, E0625, E0626",Conditional indicator,2,"N104 → O04 → O00
-N104 → O09 → O00",Leaf,Conditional indicator,"N104, O00, O04, O09"
-N105,Loss of interest,—,Indicator,Negative clinical indicators,Interest in activities or relationships that previously engaged the person declines.,Interest in activities or relationships that previously engaged the person declines,Assess depression and opportunity. Interest is distinct from experienced pleasure.,O10,C003,D5,"H-048, W-037, H-100 / E, H","H-048 • ICD-10 CDDG, WHO 1992 • PDF 101 F20
+AS30-015 • Kirkpatrick et al., BNSS 2011 • Table 1, row 10",3,O04
+N105,Loss of interest,Local,Negative,Conditional indicator,N105,,Interest in activities or relationships that previously engaged the person declines.,"H-048 • ICD-10 CDDG, WHO 1992 • PDF 101 F20
 W-037 • ICD-11 CDDR, WHO 2024 • PDF 184 6A20 additional features
 H-100 • ICD-10 CDDG, WHO 1992 • PDF 108 F20.6
-W PDF 184 6A20 and H PDF 101,108","E0384, E0385, E0386, E0387, E0388, E0389, E0399, E0400, E0401, V105",Conditional indicator,2,N105 → O10 → O00,Leaf,Conditional indicator,"N105, O00, O10"
-N108,Passive or apathetic social withdrawal,—,Indicator,Negative clinical indicators,Social involvement declines alongside reduced interest and initiative in making contact.,Social involvement declines alongside reduced interest and initiative in making contact,PANSS N4 includes several possible causes. Active avoidance through fear differs.,N120,C003,D3,"GL10-031, E-031, AS21-011 / E, P","GL10-031 • Canadian assessment guideline, 2017 • Recommendation 6
+W PDF 184 6A20 and H PDF 101,108",3,O10
+N108,Passive or apathetic social withdrawal,Local,Negative,Conditional indicator,N108,,Social involvement declines alongside reduced interest and initiative in making contact.,"GL10-031 • Canadian assessment guideline, 2017 • Recommendation 6
 E-031 • EPA assessment guidance, 2021 • PANSS, N1–N7
 AS21-011 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore N4
-PANSS Rating Criteria, undated reproduction, PDF 7, N4","E0421, E0422, E0423, E0424, E0425, E0426, E0427",Conditional indicator,3,"N108 → N120 → O06 → O00
-N108 → N120 → O07 → O00",Leaf,Conditional indicator,"N108, N120, O00, O06, O07"
-N109,Reduced expressive gestures,Paucity of expressive gestures,Indicator,Negative clinical indicators,Gestures that normally accompany or emphasize spoken communication are infrequent.,Gestures that normally accompany or emphasize spoken communication are infrequent,Distinguish general inactivity and culturally typical gesturing.,O09,C003,D2,"AS12-003, AS40-003, AS30-016 / E, C","AS12-003 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 98, U.3
-AS40-003 • Kring et al., CAINS 2013 • Table 2, item 15
-AS30-016 • Kirkpatrick et al., BNSS 2011 • Table 1, row 11","E0431, E0432, E0278, E0279, E0284, E0285, E0286",Conditional indicator,2,N109 → O09 → O00,Leaf,Conditional indicator,"N109, O00, O09"
-N110,Physical anergia,—,Indicator,Negative clinical indicators,The person spends substantial time physically inactive or engaged in low-effort sedentary activity.,The person spends substantial time physically inactive or engaged in low-effort sedentary activity,"SANS rates behavior. Check fatigue, physical illness, sedation and restrictions.",O06,C003,D2,AS12-016 / E,"AS12-016 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 104, U.16","E0463, E0464",Conditional indicator,2,N110 → O06 → O00,Leaf,Conditional indicator,"N110, O00, O06"
-N111,Poor eye contact,—,Indicator,Negative clinical indicators,Gaze toward the conversational partner is unusually infrequent or brief.,Gaze toward the conversational partner is unusually infrequent or brief,"Consider cultural expectations, social anxiety and developmental differences.",O09,C003,D2,"E-043, AS12-004 / —","E-043 • EPA assessment guidance, 2021 • SANS, factor discussion
-AS12-004 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 98, U.4","E0465, E0466, E0467, E0468",Conditional indicator,2,N111 → O09 → O00,Leaf,Conditional indicator,"N111, O00, O09"
-N112,Poor nonverbal communication,—,Indicator,Negative clinical indicators,"Facial, vocal, gaze or postural signals convey unusually little information during interaction.","Facial, vocal, gaze or postural signals convey unusually little information during interaction","Consider language, disability and interactional context. Do not assume diminished feeling.",O09,C003,D2,H-098 / E,"H-098 • ICD-10 CDDG, WHO 1992 • PDF 107 F20.5","E0469, E0470",Conditional indicator,2,N112 → O09 → O00,Leaf,Conditional indicator,"N112, O00, O09"
-N113,Poor rapport,—,Related finding,Negative symptom-related findings,"Interaction with the interviewer shows limited openness, reciprocity or interpersonal engagement.","Interaction with the interviewer shows limited openness, reciprocity or interpersonal engagement","Check mistrust, cultural mismatch and interviewer effects. PANSS N3 is interaction-specific.",O07,C003,D3,"GL10-030, E-030, AS21-010 / P","GL10-030 • Canadian assessment guideline, 2017 • Recommendation 6
+PANSS Rating Criteria, undated reproduction, PDF 7, N4",4,N120
+N110,Low physical activity (physical anergia),Local,Negative,Conditional indicator,N110,,The person spends substantial time physically inactive or engaged in low-effort sedentary activity.,"AS12-016 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 104, U.16",3,O06
+N112,Poor nonverbal communication,Local,Negative,Conditional indicator,N112,,"Facial, vocal, gaze or postural signals convey unusually little information during interaction.","H-098 • ICD-10 CDDG, WHO 1992 • PDF 107 F20.5",3,O09
+N113,Poor rapport,Local,Negative,Related finding,N113,,"Interaction with the interviewer shows limited openness, reciprocity or interpersonal engagement.","GL10-030 • Canadian assessment guideline, 2017 • Recommendation 6
 E-030 • EPA assessment guidance, 2021 • PANSS, N1–N7
 AS21-010 • Saudi MOH v1, Dec 2021, PANSS • PDF 136, Quikscore N3
-PANSS Rating Criteria, undated reproduction, PDF 7, N3","E0471, E0472, E0473, E0474, E0475",Related finding,2,N113 → O07 → O00,Leaf,Related finding,"N113, O00, O07"
-N117,Reduced engagement in pleasurable activities,—,Related finding,Negative symptom-related findings,The person takes part less often in activities associated with pleasure.,The person takes part less often in activities associated with pleasure,Enjoyment may remain intact. Access and anticipated pleasure require separate evidence.,O06,C003,D5,D-042 / E,"D-042 • DSM-5-TR, APA 2022 • PDF 210 Key features
-D PDF 210 Negative Symptoms and C item 3","E0493, E0494, V117",Related finding,2,N117 → O06 → O00,Leaf,Related finding,"N117, O00, O06"
-N120,Social withdrawal,—,Indicator,Negative clinical indicators,The person retreats from relationships or reduces ongoing social interactions.,The person retreats from relationships or reduces ongoing social interactions,"Check paranoia, anxiety, exclusion and opportunity. Drive may remain intact.","O06, O07",C003,D3,"H-046, H-102, E-047, D-057 / W","H-046 • ICD-10 CDDG, WHO 1992 • PDF 101 F20
+PANSS Rating Criteria, undated reproduction, PDF 7, N3",3,O07
+N117,Reduced engagement in pleasurable activities,Local,Negative,Related finding,N117,,The person takes part less often in activities associated with pleasure.,"D-042 • DSM-5-TR, APA 2022 • PDF 210 Key features
+D PDF 210 Negative Symptoms and C item 3",3,O06
+N120,Social withdrawal,Local,Negative,Conditional indicator,N120,,The person retreats from relationships or reduces ongoing social interaction relative to their prior participation.,"H-046 • ICD-10 CDDG, WHO 1992 • PDF 101 F20
 H-102 • ICD-10 CDDG, WHO 1992 • PDF 108 F20.6
 E-047 • EPA assessment guidance, 2021 • Differential, etiological heterogeneity
 D-057 • DSM-5-TR, APA 2022 • PDF 226 Diagnostic features
-WHO CDDR 2024, p. 687, Social withdrawal","E0516, E0517, E0518, E0519, E0520, E0521, E0642, E0643",Conditional indicator,2,"N120 → O06 → O00
-N120 → O07 → O00",Internal,Conditional indicator,"N120, O00, O06, O07"
-N121,Reduced spontaneous elaboration,—,Indicator,Negative clinical indicators,The speaker contributes little additional information without prompting beyond the immediate answer.,The speaker contributes little additional information without prompting beyond the immediate answer,Separate from total word count and overall conversational flow. BNSS item thresholds remain unverified.,O04,C003,D4,"AS30-018 / E Box 1, P N6 comparison only","AS30-018 • Kirkpatrick et al., BNSS 2011 • Table 1, row 13
+WHO CDDR 2024, p. 687, Social withdrawal",3,"O06, O07"
+N121,Reduced spontaneous elaboration,Local,Negative,Conditional indicator,N121,,The speaker contributes little additional information without prompting beyond the immediate answer.,"AS30-018 • Kirkpatrick et al., BNSS 2011 • Table 1, row 13
 E Box 1 Alogia and AS30 Table 1 item 13
-AS30 Table 1 item 13, E Box 1, P N6 comparison","E0541, E0542, E0543, V121",Conditional indicator,2,N121 → O04 → O00,Leaf,Conditional indicator,"N121, O00, O04"
-N123,Reduced facial emotional expression,Unchanging facial expression (DIGS graded item),Indicator,Negative clinical indicators,The face shows diminished animation as the emotional content of conversation changes.,The face shows diminished animation as the emotional content of conversation changes,Distinguish a brief neutral expression and motor masking.,O09,C003,D2,"AS12-001, AS40-002, AS30-014 / E, C","AS12-001 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 97, U.1
+AS30 Table 1 item 13, E Box 1, P N6 comparison",3,O04
+N123,Reduced facial emotional expression,Local,Negative,Conditional indicator,N123,,The face shows diminished animation as the emotional content of conversation changes.,"AS12-001 • DIGS 3.0 reference manual, 7 Dec 1999 • p. 97, U.1
 AS40-002 • Kring et al., CAINS 2013 • Table 2, item 12
-AS30-014 • Kirkpatrick et al., BNSS 2011 • Table 1, row 9","E0593, E0594, E0276, E0277, E0287, E0288, E0289",Conditional indicator,2,N123 → O09 → O00,Leaf,Conditional indicator,"N123, O00, O09"
-N124,Underactivity,—,Indicator,Negative clinical indicators,The person's overall activity is reduced relative to their usual level or available opportunities.,The person's overall activity is reduced relative to their usual level or available opportunities,"Distinguish slowing, purposeful rest, physical anergia and loss of motivation. Idleness alone is insufficient.",O06,C003,D5,H-094 / E,H-094 • ICD-10 CDDG PDF 107 F20.5. H-050 and H-101 are comparisons only.,"E0340, E0341, E0342, E0343, E0595, E0596, E0597, V124",Conditional indicator,2,N124 → O06 → O00,Leaf,Conditional indicator,"N124, O00, O06"
-O00,Psychiatric clinical finding,—,Root,Organizational,"A clinically described alteration of experience, thought, expression or behavior relevant to psychiatric assessment.","A clinically described alteration of experience, thought, expression or behavior relevant to psychiatric assessment.","Includes subjective and observable findings without asserting a diagnosis. Excludes diagnostic entities, scores and contextual fields.",—,—,Local organizational definition,"W pp.193–194, D PDF 208–210","W pp.193–194, D PDF 208–210",See member definitions,Class organization,0,O00,Internal,Organization,O00
-O01,Perceptual finding,—,Intermediate,Organizational,An alteration of sensory experience or the felt presence of another person.,An alteration of sensory experience or the felt presence of another person.,Requires an experience. A behavioral cue alone is insufficient.,O00,—,Local organizational definition,"H F20 PDF 99, D PDF 209 and 226","H F20 PDF 99, D PDF 209 and 226",See member definitions,Class organization,1,O01 → O00,Internal,Organization,"O00, O01"
-O02,Thought content finding,—,Intermediate,Organizational,"A clinically salient feature of what a person believes, suspects or attributes meaning to.","A clinically salient feature of what a person believes, suspects or attributes meaning to.",Concerns the meaning of ideas independently of how discourse is organized.,O00,—,Local organizational definition,"D PDF 208–209 and 226, P G9","D PDF 208–209 and 226, P G9",See member definitions,Class organization,1,O02 → O00,Internal,Organization,"O00, O02"
-O03,Agency or thought privacy finding,—,Intermediate,Organizational,"An alteration in attributed control, ownership or direct accessibility of personal mental events or actions.","An alteration in attributed control, ownership or direct accessibility of personal mental events or actions.",A belief or experience may qualify. Ordinary communication does not.,O00,—,Local organizational definition,"W 6A20(d), W p.695, TB definitions 1–3","W 6A20(d), W p.695, TB definitions 1–3",See member definitions,Class organization,1,O03 → O00,Internal,Organization,"O00, O03"
-O04,Speech and language finding,—,Intermediate,Organizational,"A clinical alteration in spoken output, word formation, delivery or discourse.","A clinical alteration in spoken output, word formation, delivery or discourse.",Includes vocal delivery. Does not imply an underlying disturbance of thinking.,O00,—,Local organizational definition,"AS11 V.26–33, E Box 1, C items 11 and 13","AS11 V.26–33, E Box 1, C items 11 and 13",See member definitions,Class organization,1,O04 → O00,Internal,Organization,"O00, O04"
-O05,Discourse organization finding,—,Intermediate,Organizational,"An alteration of the links, sequencing, relevance or reasoning of spoken discourse.","An alteration of the links, sequencing, relevance or reasoning of spoken discourse.","Excludes changes in quantity, speed or word formation alone.",O04,—,Local organizational definition,"D PDF 209, AS12 V.26–33","D PDF 209, AS12 V.26–33",See member definitions,Class organization,2,O05 → O04 → O00,Internal,Organization,"O00, O04, O05"
-O06,Behavioral finding,—,Intermediate,Organizational,"An observable or reported pattern of activity, movement or overt conduct.","An observable or reported pattern of activity, movement or overt conduct.",An inferred motive alone does not suffice.,O00,—,Local organizational definition,"W p.193, AS12 U.14–16 and V.21–22","W p.193, AS12 U.14–16 and V.21–22",See member definitions,Class organization,1,O06 → O00,Internal,Organization,"O00, O06"
-O07,Social relatedness finding,—,Intermediate,Organizational,"An alteration of interpersonal contact, social inclination, capacity for closeness or engagement in interaction.","An alteration of interpersonal contact, social inclination, capacity for closeness or engagement in interaction.",Solitary task performance alone is insufficient.,O00,—,Local organizational definition,"E Box 1, AS12 U.20–21, P N3–4","E Box 1, AS12 U.20–21, P N3–4",See member definitions,Class organization,1,O07 → O00,Internal,Organization,"O00, O07"
-O08,Motivation or goal pursuit finding,—,Intermediate,Organizational,"A finding concerning drive, goal formation or the initiation, direction or persistence of activity in relation to goals, including absent goal direction.","Drive, goal formation or an aspect of pursuit including absent direction.",Amount of activity alone is insufficient.,O00,—,Local organizational definition,"E Boxes 1–3, GL10 diagnosis","E Boxes 1–3, GL10 diagnosis | E Boxes 1–3, H-083, GL10 diagnosis",See member definitions,Class organization,1,O08 → O00,Internal,Organization,"O00, O08"
-O09,Expressive communication finding,—,Intermediate,Organizational,"An alteration of outward emotional display or nonverbal signaling through face, voice, gaze, movement or gesture.","An alteration of outward emotional display or nonverbal signaling through face, voice, gaze, movement or gesture.",General movement without a communicative or emotional component is insufficient.,O00,—,Local organizational definition,"D PDF 210, C items 10–12, H F20.5","D PDF 210, C items 10–12, H F20.5",See member definitions,Class organization,1,O09 → O00,Internal,Organization,"O00, O09"
-O10,Interest or emotional involvement finding,—,Intermediate,Organizational,"A change or restriction in interest, concern or emotional investment.","A change or restriction in interest, concern or emotional investment.","Desire to act, frequency and experienced pleasure require separate evidence.",O00,—,Local organizational definition,"E Box 2, W p.688, P N2","E Box 2, W p.688, P N2",See member definitions,Class organization,1,O10 → O00,Internal,Organization,"O00, O10"
-C002,Positive symptoms,—,Grouping,Organizational,A retrieval grouping for positive psychotic phenomena and findings relevant to their assessment.,A retrieval grouping for positive psychotic phenomena and findings relevant to their assessment.,Indicator membership is contextual. The WHO specifier code is provenance only.,—,—,Source heading with local grouping rule,"W pp.191,193, D PDF 225–226","W pp.191,193, D PDF 225–226",W-002,Retrieval only,,Outside is_a,Grouping,Organization,—
-C003,Negative symptoms,—,Grouping,Organizational,A retrieval grouping for negative phenomena and findings relevant to their assessment.,A retrieval grouping for negative phenomena and findings relevant to their assessment.,Membership does not establish primary deficit or resolve secondary causes.,—,—,Source heading with local grouping rule,"W pp.191,194, E Box 1","W pp.191,194, E Box 1",W-003,Retrieval only,,Outside is_a,Grouping,Organization,—
-O11,Thought process finding,—,Intermediate,Organizational,A disturbance in the continuity or organization of thinking itself.,A disturbance in the continuity or organization of thinking itself.,Speech form alone does not establish this level of interpretation.,O00,—,Local organizational definition,"W glossary Disorganized thinking and Thought blocking, D PDF 209","W glossary Disorganized thinking and Thought blocking, D PDF 209",See member definitions,Class organization,1,O11 → O00,Internal,Organization,"O00, O11"
+AS30-014 • Kirkpatrick et al., BNSS 2011 • Table 1, row 9",3,O09
+N124,Underactivity,Local,Negative,Conditional indicator,N124,,The person's overall activity is reduced relative to their usual level or available opportunities.,H-094 • ICD-10 CDDG PDF 107 F20.5. H-050 and H-101 are comparisons only.,3,O06
+O00,Psychiatric clinical finding,Structure,,Class organization,O00,,"A clinically described alteration of experience, thought, expression or behavior relevant to psychiatric assessment.","W pp.193–194, D PDF 208–210",1,
+O01,Perceptual finding,Structure,,Class organization,O01,,An alteration of sensory experience or the felt presence of another person.,"H F20 PDF 99, D PDF 209 and 226",2,O00
+O02,Thought content finding,Structure,,Class organization,O02,,"A clinically salient feature of what a person believes, suspects or attributes meaning to.","D PDF 208–209 and 226, P G9",2,O00
+O03,Agency or thought privacy finding,Structure,,Class organization,O03,,"An alteration in attributed control, ownership or direct accessibility of personal mental events or actions.","W 6A20(d), W p.695, TB definitions 1–3",2,O00
+O04,Speech and language finding,Structure,,Class organization,O04,,"A clinical alteration in spoken output, word formation, delivery or discourse.","AS11 V.26–33, E Box 1, C items 11 and 13",2,O00
+O05,Discourse organization finding,Structure,,Class organization,O05,,"An alteration of the links, sequencing, relevance or reasoning of spoken discourse.","D PDF 209, AS12 V.26–33",3,O04
+O06,Behavioral finding,Structure,,Class organization,O06,,"An observable or reported pattern of activity, movement or overt conduct.","W p.193, AS12 U.14–16 and V.21–22",2,O00
+O07,Social relatedness finding,Structure,,Class organization,O07,,"An alteration of interpersonal contact, social inclination, capacity for closeness or engagement in interaction.","E Box 1, AS12 U.20–21, P N3–4",2,O00
+O08,Motivation or goal pursuit finding,Structure,,Class organization,O08,,"A finding concerning drive, goal formation or the initiation, direction or persistence of activity in relation to goals, including absent goal direction.","E Boxes 1–3, GL10 diagnosis | E Boxes 1–3, H-083, GL10 diagnosis",2,O00
+O09,Expressive communication finding,Structure,,Class organization,O09,,"An alteration of outward emotional display or nonverbal signaling through face, voice, gaze, movement or gesture.","D PDF 210, C items 10–12, H F20.5",2,O00
+O10,Interest or emotional involvement finding,Structure,,Class organization,O10,,"A change or restriction in interest, concern or emotional investment.","E Box 2, W p.688, P N2",2,O00
+C002,Positive symptoms,Structure,,Retrieval only,C002,,A retrieval grouping for positive psychotic phenomena and findings relevant to their assessment.,"W pp.191,193, D PDF 225–226",,
+C003,Negative symptoms,Structure,,Retrieval only,C003,,A retrieval grouping for negative phenomena and findings relevant to their assessment.,"W pp.191,194, E Box 1",,
+O11,Thought process finding,Structure,,Class organization,O11,,A disturbance in the continuity or organization of thinking itself.,"W glossary Disorganized thinking and Thought blocking, D PDF 209",2,O00
