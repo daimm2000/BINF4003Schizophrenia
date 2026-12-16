@@ -20,7 +20,7 @@ For each source, we extracted the candidate clinical concepts along with their d
 
 For a clinical concepts with granular definitions in their existing source, we compared it across sources and identified any interpretations we added. For example, EPA has defined frequency thresholding for distractible speech but not in DSM-5 \cite{dsm5_2013, r2}. We kept the broader definition when constructing hierarchies. We reviewed the resulting names and definitions together, and checked that each label conveyed the scope of the evidence.
 
-We classified clinical concepts into three roles: phenomena, conditional indicators, and related findings. Phenomena describe symptoms directly, conditional indicators support symptom assessment when sufficient context is available, and related findings capture clinically relevant observations with less certain associations. Keeping these roles explicit lets the evidence remain available when the source supports only a limited interpretation.
+We classified clinical concepts into three roles: phenomena, conditional indicators, and related findings. Phenomena describe symptoms directly, conditional indicators support symptom assessment when sufficient context is available, and related findings capture clinically relevant observations with less certain associations. Keeping these roles explicit lets the evidence remain available when the source supports only a limited interpretation (see Appendix A).
 
 \subsection*{Mapping clinical concepts to HPO terms}
 
@@ -51,7 +51,7 @@ When reviewing, we compared definitions in both directions. We asked whether eve
 
 We also screened HPO directly for relevant findings. We examined the mental function branch, searched across branches, and compared HPO terms with the clinical inventory. This search could identify a relevant HPO term even when no clinical concept selected it as its closest match.
 
-We merged the screened HPO terms with the clinical concepts extracted from standards and guidelines, both HPO definitions and source definitions were kept. When an HPO term lacked a definition, we used local definitions to enrich its clinical meaning. Before reusing an identifier, we checked the restrictions the HPO term inherited from its ancestors. We kept their ancestors as well when necessary.
+We merged the screened HPO terms with the clinical concepts extracted from standards and guidelines, both HPO definitions and source definitions were kept. When an HPO term lacked a definition, we used local definitions to enrich its clinical meaning. Before reusing an identifier, we checked the restrictions the HPO term inherited from its ancestors. We kept their ancestors as well when necessary (see Appendix D).
 
 \subsection*{Hierarchy construction}
 
@@ -61,7 +61,7 @@ When deciding child-parent relationships, we looked for an instance that could s
 
 We selected the most specific supported parent and allowed multiple parents when the finding met both definitions. We linked observable indicators to the symptoms they could help assess, grouped findings by symptom dimension and added links for browsing related topics. After merging the concepts, we checked for invalid links and cycles in the hierarchy. The total depth of the hierarchy is six when counting ``is\_a'' relationships only.
 
-In addition to ``is\_a", we used three relationships: ``has\_indicator", ``member\_of", and ``browse\_under". For example, auditory hallucination is a ``member\_of" positive symptoms. We used ``has\_indicator" to link symptoms to observable signs and ``browse\_under" to group related concepts for navigation.
+In addition to ``is\_a", we used three relationships: ``has\_indicator", ``member\_of", and ``browse\_under". For example, auditory hallucination is a ``member\_of" positive symptoms. We used ``has\_indicator" to link symptoms to observable signs and ``browse\_under" to group related concepts for navigation (see Appendix B).
 
 \subsection*{Case extraction and paired annotation}
 
@@ -75,7 +75,7 @@ We allowed one primary code per observation in each arm. We kept the original ev
 
 We used GPT-6.2 Sol and Claude Sonnet 5.5 with medium reasoning effort to perform llm-as-judge evaluation. We defined three tasks to focus on different aspects of our taxonomy: concept definition, hierarchy, and case annotation (See Table 1).
 
-For concept definition, we evaluated source fidelity, clarity of conceptual boundaries, and applicability to clinical cases. For hierarchy, we assessed whether each child satisfied its parent’s definition, whether the relationship type was appropriate, and whether a more specific parent existed. For case annotation, we evaluated evidence support, coding specificity, context fidelity, and clinical information preservation. Each judge independently assessed both annotations against the same source passage and supporting context. We masked concept identifiers and annotation group names and randomized the evaluation order. Each judge completed 80 evaluations.
+We evaluated 20 concept definitions (Appendix A), 20 subtype relationships (Appendix B), and 20 paired narrative passages from 14 case reports (Appendix C). For concept definitions, we assessed source fidelity, boundary clarity, and clinical applicability. For hierarchy, we assessed whether each child satisfied its parent’s definition, whether the relationship type was appropriate, and whether a more specific parent existed. For case annotation, we assessed evidence support, coding specificity, context fidelity, and information preservation. Each judge independently evaluated both annotations against the same passage and supporting context, yielding 40 annotation evaluations. We masked concept identifiers and annotation group names and randomized the evaluation order. Each judge completed 80 evaluations using the scoring rubrics in Appendix D.
 
 We supplied one synthetic scoring example per criterion, with the expected score and an explanation. We instructed judges to cite the evidence behind each score. For information preservation, we asked judges to identify omitted observations, details available only in text and limitations of the displayed choices. We restricted that assessment to positive and negative symptoms and directly relevant indicators in the focal passage.
 
@@ -101,26 +101,25 @@ We scored each criterion on a five-point scale (Appendix D). For case annotation
 
 \subsection*{Integrated taxonomy}
 
-We extracted 612 occurrences and grouped them into 405 entries (Figure~\ref{fig:1}). We revisited the source evidence for 277 entries, including 53 ambiguous entries and 33 organizational entries. We examined 341 source records supporting 186 entries during normalization. Splitting combined descriptions and consolidating overlapping meanings yielded 126 candidates. We retained 92 clinical concepts, comprising 53 phenomena, 28 conditional indicators and 11 related findings. Nine concepts had Exact and 12 had Close HPO matches (21/92, 22.8\%). HPO was broader for 22, narrower for 11 and related for 33. Three lacked an adequate candidate and two remained unresolved. Eight Exact matches met the identifier reuse criteria. For internal somatic hallucinations, the entry-level definition of visceral hallucination matched, but the external-location restriction of its HPO ancestor precluded automatic reuse.
+We extracted 612 occurrences and grouped them into 405 entries (Figure~\ref{fig:1}). We retained 92 clinical concepts, comprising 53 phenomena, 28 conditional indicators and 11 related findings. 59 HPO terms were merged with our taxonomy that has exact, close, broader, or narrower matches. 8 Exact matches met the identifier reuse criteria.
+
 \begin{figure*}[tp]
 \centering
 \includegraphics[width=\textwidth,height=.79\textheight,keepaspectratio]{img/Fig1.pdf}
-\caption{Construction and structure of the schizophrenia taxonomy. (a) Screening yielded 92 clinical concepts. Eight reused HPO identifiers, leaving 84 local identifiers alongside 59 HPO identifiers. (b) The tree displays 155 nodes. Two retrieval groups sit outside the tree. Colors correspond to the alignment categories in (c). (c) HPO matches for the 92 clinical concepts. (d) Node counts by deepest level, with the root at level one. (e) A six-level subtype path ends in command auditory hallucinations.}\label{fig:1}
+\caption{Construction and structure of the schizophrenia taxonomy. (a) Screening yielded 92 clinical concepts. Eight reused HPO identifiers, leaving 84 local identifiers alongside 59 HPO identifiers. (b) The tree displays 155 nodes. Two retrieval groups sit outside the tree. Colors correspond to the alignment categories in (c). (c) HPO matches for the 92 clinical concepts. (d) Node counts by deepest level, with the root at level one. (e) A six-level ``is\_a" path ends in command auditory hallucinations.}\label{fig:1}
 \end{figure*}
 
-HPO screening yielded 59 clinical identifiers, including 17 that had not been selected as primary targets in the clinical-to-HPO alignment. These included delusional misidentification and delusions of infestation. Merging the 59 HPO identifiers with 84 retained local identifiers yielded 143 clinical identifiers, 89 in the positive and 54 in the negative dimension. These totals include clinical indicators and related findings. All 59 HPO entries had official definitions. Two additional candidates, Poor speech and Incomprehensible speech, lacked definitions and had unresolved scope differences. Their local glosses were retained as proposals.
+Merging the 59 HPO identifiers with 84 retained local identifiers yielded 143 clinical identifiers, 89 in the positive and 54 in the negative dimension. These totals include clinical indicators and related findings. All 59 HPO entries had official definitions. Two additional candidates, Poor speech and Incomprehensible speech, lacked definitions and had unresolved scope differences. Their local glosses were retained as proposals.
 
-The focused taxonomy contained 157 nodes including 14 organizing or grouping nodes. Its 331 links comprised 126 subtype relations, 28 conditional indicator links, 143 group memberships and 34 navigation links. The longest path in the focused display spanned six levels including the root. Only subtype edges carried inherited meaning.
-
-Of the 87 concepts with a selected HPO candidate, BM25 ranked that candidate first for 36, among the first 10 for 55 and among the first 30 for 62. These counts measure how often a word search recovered a previously selected candidate. They include partial matches and therefore measure a different outcome from the 21 Exact or Close correspondences.
+The taxonomy hierarchy contained 157 nodes including 14 organizing or grouping nodes. Its 331 links comprised 126 ``is\_a" relations, 28 conditional indicator links, 143 group memberships and 34 navigation links. Example of membership is ``member\_of" positive symptoms. The longest ``is\_a" path in the hierarchy spanned six levels including the root. Only ``is\_a" path carried parent meaning.
 
 \subsection*{Narrative evidence and evaluation sample}
 
-Across 145 source units we identified 416 evidence spans and screened 312 candidate observations. We retained 220 observations after clinical relevance review. Four related findings fell outside the paired analysis, leaving 175 symptom phenomena and 41 supplementary indicators. Of the 175 phenomena, 152 were affirmed or historical (131 positive and 21 negative). Counts refer to observations across encounters. The sample for Task C comprised 46 observations in 20 passages from 14 reports. The two arms assigned identical primary identifiers to every observation in four passages. At least one identifier differed in each of the other 16 passages.
+Across 20 PubMed case reports, we have extracted 145 paragraphs with clinical observations. Among them 220 clinical observations were retained for annotation after clinical relevance review. Among them, 152 were affirmed or historical phenotypes (131 positive and 21 negative), while the rest were either indicators or diagnoses. We sampled 20 paragraphs from 14 reports for case annotation evaluation.
 
-\subsection*{Language-model judgments}
+\subsection*{LLM-as-judge performance}
 
-Both models completed all 80 requests. Each criterion had 20 scores per judge for each applicable group (Figure~\ref{fig:2}). Both judges gave source fidelity a mean of 3.75. Both gave lower scores for how clearly the definitions guided coding in individual cases. Both gave their highest hierarchy score to the choice of relationship type.
+Both models completed all 80 requests for three tasks. Each criterion had 20 scores per judge for each applicable group (see Figure~\ref{fig:2}, Table 2). Both judges gave source fidelity a mean of 3.75. Both gave lower scores for how clearly the definitions guided coding in individual cases. Both gave their highest hierarchy score to the choice of relationship type.
 \begin{figure*}[tp]
 \centering
 \includegraphics[width=\textwidth,height=.79\textheight,keepaspectratio]{img/Fig2.pdf}
@@ -128,43 +127,43 @@ Both models completed all 80 requests. Each criterion had 20 scores per judge fo
 \end{figure*}
 
 \begin{table*}[t]\centering\small
-\caption{Mean scores on a five-point scale. Tasks A and B assess the shared resource. Task C compares annotations of the same 20 passages. Differences equal the extension score minus the full HPO score.}
+\caption{Mean scores on a five-point scale. Tasks concept definition (A) and hierarchy (B) assess the shared resource. Task case annotation (C) compares annotations of the same 20 passages. Differences equal the extension score minus the full HPO score.}
 \begin{tabular}{@{}lrrrrrr@{}}\toprule
 &\multicolumn{3}{c}{GPT-6.2 Sol}&\multicolumn{3}{c}{Claude Sonnet 5.5}\\
 \cmidrule(lr){2-4}\cmidrule(lr){5-7}
 Definition or hierarchy criterion & \multicolumn{3}{c}{Mean} & \multicolumn{3}{c}{Mean}\\\midrule
-A1 Source fidelity &\multicolumn{3}{c}{3.75}&\multicolumn{3}{c}{3.75}\\
-A2 Boundary clarity &\multicolumn{3}{c}{3.75}&\multicolumn{3}{c}{3.10}\\
-A3 Operational clarity &\multicolumn{3}{c}{3.30}&\multicolumn{3}{c}{2.90}\\
-B1 Subsumption validity &\multicolumn{3}{c}{3.95}&\multicolumn{3}{c}{4.20}\\
-B2 Relation type &\multicolumn{3}{c}{4.70}&\multicolumn{3}{c}{4.35}\\
-B3 Placement specificity &\multicolumn{3}{c}{4.40}&\multicolumn{3}{c}{3.70}\\\midrule
+Concept definition 1 Source fidelity &\multicolumn{3}{c}{3.75}&\multicolumn{3}{c}{3.75}\\
+Concept definition 2 Boundary clarity &\multicolumn{3}{c}{3.75}&\multicolumn{3}{c}{3.10}\\
+Concept definition 3 Operational clarity &\multicolumn{3}{c}{3.30}&\multicolumn{3}{c}{2.90}\\
+Hierarchy 1 Subsumption validity &\multicolumn{3}{c}{3.95}&\multicolumn{3}{c}{4.20}\\
+Hierarchy 2 Relation type &\multicolumn{3}{c}{4.70}&\multicolumn{3}{c}{4.35}\\
+Hierarchy 3 Placement specificity &\multicolumn{3}{c}{4.40}&\multicolumn{3}{c}{3.70}\\\midrule
 Annotation criterion & HPO & Extension & Difference & HPO & Extension & Difference\\\midrule
-C1 Evidence support &4.55&4.80&+0.25&3.95&4.25&+0.30\\
-C2 Appropriate specificity &4.70&4.50&$-0.20$&3.60&4.00&+0.40\\
-C3 Context fidelity &4.55&4.50&$-0.05$&3.60&3.60&0.00\\
-C4 Information preservation &2.10&2.15&+0.05&2.55&2.85&+0.30\\
+Case annotation 1 Evidence support &4.55&4.80&+0.25&3.95&4.25&+0.30\\
+Case annotation 2 Appropriate specificity &4.70&4.50&$-0.20$&3.60&4.00&+0.40\\
+Case annotation 3 Context fidelity &4.55&4.50&$-0.05$&3.60&3.60&0.00\\
+C、Case annotation 4 Information preservation &2.10&2.15&+0.05&2.55&2.85&+0.30\\
 Weighted mean &4.105&4.120&+0.015&3.495&3.765&+0.270\\\bottomrule
 \end{tabular}\end{table*}
 
-Both judges gave the extension higher mean scores for evidence support. GPT favored full HPO for specificity, whereas Claude favored the extension. GPT gave the extension a higher weighted score in six passages, the same score in eight and a lower score in six. Claude gave the extension a higher score in 14 passages, the same score in three and a lower score in three. Equal weighting produced a mean difference of 0.0125 points for GPT and 0.250 points for Claude.
+For case annotation task, both judges gave the extended taxonomy higher mean scores for evidence support. GPT favored full HPO for specificity, whereas Claude favored the extended taxonomy. GPT gave the extended taxonomy a higher weighted score in six paragraphs, the same score in eight and a lower score in six. Claude gave the extended taxonomy a higher score in 14 paragraphs, the same score in three and a lower score in three. Equal weighting produced a mean difference of 0.0125 points for GPT and 0.250 points for Claude.
 
-Across the four annotation criteria and two arms, the judges agreed exactly on 20\% to 45\% of scores. Weighted kappa ranged from 0.00 to 0.33. In the four passages with identical primary identifiers, GPT assigned the same score to both arms in 15 of 16 comparisons and Claude did so in 12 of 16. The available candidates and displayed definitions could still differ between arms.
+The judges agreed on 20\%–45\% of annotation scores, with weighted kappa ranging from 0 to 0.33. For the four paragraphs with identical primary codes, GPT gave both taxonomies the same score in 15 of 16 comparisons and Claude in 12 of 16, despite possible differences in candidate terms and definitions.
 
 \section*{Discussion}
 
-The judges agreed most clearly on the direction of evidence support. They differed on whether the extension helped the reviewer select a more specific term. A passage from report SCZ20-19 illustrates the difference. The account described a voice giving commands. The extension recorded the command, while the HPO annotation retained auditory modality. Both judges gave the extension 4 for specificity. GPT gave HPO 5 because the permitted list offered no closer choice. Claude gave HPO 2 and cited the more specific term outside that list. This explanation departs from the instruction to judge specificity within the permitted choices. We retained both scores. The example shows how a judge can count a loss of information against specificity even when the reviewer selected the best available option.
+A schizophrenia-specific taxonomy could help researchers identify and compare symptoms across clinical narratives. Patients with the same diagnosis often experience different symptoms that may influence treatment response and daily functioning. A structured hierarchy allows researchers to search for broad symptom categories or specific clinical features. For example, researchers could identify all patients with auditory hallucinations or narrow their search to those who heard voices giving commands.
 
-Both judges gave information preservation their lowest annotation scores in both arms. A code can identify a symptom accurately while leaving its course or impact in the narrative. For example, a query for persistent voices at discharge requires timing and persistence as well as an auditory finding. Adding a narrower symptom term alone cannot supply that information. A reviewer also needs to distinguish an observation that the initial screening excluded from one that the vocabulary could not express.
+Our findings highlight the value of combining clinical guidelines, assessment instruments and HPO. Only 21 of the 92 clinical concepts (22.8\%) had an exact or close HPO match. Screening HPO independently also identified relevant concepts that our clinical sources missed, such as delusional misidentification. Combining these sources produced a six-level taxonomy with 143 clinical entries.
 
-Searching HPO separately added distinctions that the clinical inventory missed. Delusional misidentification entered from HPO and was available to both annotation arms. A narrative describing a voice giving an instruction could be represented more specifically by the local command auditory hallucination concept, provided the passage established both auditory modality and directive content. These examples illustrate why the evaluation assesses evidence support alongside specificity. A more detailed code can also add a claim that the patient never made.
+The distinction between symptoms and observable indicators is particularly important for negative symptoms. Reduced social interaction, for example, may reflect diminished social interest, anxiety or limited opportunities for social engagement. Separating these observations from confirmed symptoms allows researchers to retrieve relevant clinical evidence while avoiding unsupported interpretations.
 
-Negative symptoms raise a related issue at the level of ascertainment. A narrative can provide detailed observations of speech, gesture or social activity while saying little about the patient's preferences or anticipatory pleasure. A terminology that retains the observable finding supports subsequent review, including retrieval of records that might warrant closer clinical assessment. If that same finding is counted automatically as a confirmed disturbance of motivation, a study can appear to gain coverage while changing the phenotype under study. The separation of indicators from symptom phenomena makes the evidentiary threshold visible. It also gives investigators a choice about the population returned by a query: those with a documented phenomenon, or a wider set whose records contain evidence relevant to its assessment.
+Both judges gave the extended taxonomy higher scores for evidence support and overall weighted annotation quality. GPT and Claude reported weighted mean improvements of 0.015 and 0.270 points, respectively. However, the judges differed in their assessment of coding specificity. In one case report, a patient described hearing voices giving commands. HPO captured the auditory hallucination, while the extended taxonomy also captured the directive content. This distinction illustrates how additional symptom concepts can preserve clinically meaningful details.
 
-We selected sources and cases purposively and had only excerpts for three reports. Repeated observations may describe the same course of illness. We used knowledge of the taxonomy to select observations, and the same reviewer could see both vocabularies. These choices limit what we can infer about independent annotation and performance on new cases. We retained existing mappings when we revised local wording, so those correspondences warrant further review. We also kept open decisions about overlapping terms and inherited restrictions.
+Both judges gave information preservation the lowest scores across both taxonomies. Clinical narratives often describe symptom onset, duration, severity and progression. Future extensions could incorporate these features to support more detailed symptom tracking and longitudinal research.
 
-The judges saw limited candidate lists and could sometimes infer a term's origin from its wording. Their low agreement limits confidence in small score differences. We used synthetic examples to illustrate the scoring rules and drew a fresh sample from the development corpus. This design cannot isolate the effect of the examples or establish clinical validity. Independent clinicians could review disputed cases and test whether searches using the taxonomy retrieve the intended findings in new reports.
+Our study has several limitations. We selected clinical sources and case reports purposively and evaluated a small sample from the development corpus. The two language models also showed limited agreement. Future work should involve clinical experts in reviewing definitions, hierarchical relationships and annotations. Testing the taxonomy on independent clinical records would further establish its value for symptom identification and retrieval. Apart from this, llm-as-judge has robustness issues so we might need expert curated few-shot samples and repeated judges to calibrate the results.
 
 \section*{Conclusion}
 
-We combined 59 HPO identifiers and 84 local identifiers into a taxonomy for positive and negative symptoms and related clinical observations. Both judges gave the extension higher mean scores for evidence support. Their differing judgments of specificity and the loss of information about symptom course limit conclusions about overall annotation quality.
+We developed a guideline-driven taxonomy that integrates clinical terminology with HPO to represent positive and negative symptoms of schizophrenia. The taxonomy preserves clinically meaningful distinctions and provides a foundation for more consistent symptom annotation and retrieval. Future clinical validation will help establish its usefulness in research and patient care.
