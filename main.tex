@@ -1,5 +1,5 @@
 % Based on https://github.com/JinqianPan/JAMIA-paper-template
-% Compile with XeLaTeX, then BibTeX and XeLaTeX twice (Overleaf handles this).
+% Compile with XeLaTeX twice. References are in references.tex.
 \documentclass[twocolumn,10pt]{article}
 \usepackage{JAMIA}
 \usepackage{longtable,amsmath}
@@ -32,6 +32,9 @@ The supplement lists concept sources, definitions, relationships and mappings to
 AI was used via API calls for clinical concept extraction, definition synthesis, and taxonomy evaluation. Additionally, AI was used to assist in revising and editing the manuscript for clarity and readability.
 
 \section*{Supplementary material}
-Appendix A lists concepts and sources, Appendix B lists relationships and Appendix C reports HPO comparisons, case sources, worked annotation examples, full scoring rubrics and judge calibration examples.
+Appendix A lists taxonomy entries and definitions. Appendix B lists relationships. Appendix C links to the case reports. Appendix D provides examples and scoring rubrics. Appendix E reports concept alignment with HPO.
 \input{references}
+\clearpage
+\onecolumn
+\input{appendices}
 \end{document}

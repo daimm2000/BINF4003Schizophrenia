@@ -1,6 +1,6 @@
 \section*{Introduction}
 
-Schizophrenia is a severe and debilitating psychiatric disorder that affects over 24 million individuals worldwide \cite{WHO2022schizophrenia}. Clinically, it is characterized by a combination of positive symptoms such as delusions and hallucinations, negative symptoms including social withdrawal and apathy, and cognitive symptoms that impair memory, attention, and executive function \cite{Bhandari_2022, huxley_schizophrenia_2021, dsm5_2013}. The complexity in symptoms leads to significant functional impairment and frequent relapse, posing challenges for accurate diagnosis and effective management. 
+Schizophrenia is a severe and debilitating psychiatric disorder that affects over 24 million individuals worldwide \cite{WHOschizophrenia}. Clinically, it is characterized by a combination of positive symptoms such as delusions and hallucinations, negative symptoms including social withdrawal and apathy, and cognitive symptoms that impair memory, attention, and executive function \cite{NIMHschizophrenia, huxley_schizophrenia_2021, dsm5_2013}. The complexity in symptoms leads to significant functional impairment and frequent relapse, posing challenges for accurate diagnosis and effective management.
 
 A major challenge in the diagnosis and management of schizophrenia lies in its pronounced clinical heterogeneity, as symptom profiles, illness trajectories, and treatment responses vary substantially across individuals. Two patients who meet the same diagnostic criteria may experience different levels of impacts on their daily lives. One patient may struggle with intrusive auditory hallucinations, whereas another experiences severe avolition that prevents them from initiating routine activities. Therefore, effective clinical management may require looking beyond diagnosis to identify which specific symptoms have emerged, how they impair functioning, and whether they persist after other symptoms have improved \cite{r1,r2,r3}.
 
@@ -95,13 +95,18 @@ Case annotation 3 & Context fidelity & Are patient attribution, assertion, timin
 Case annotation 4 & Information preservation & Which clinically material distinctions survive coding of the focal passage? \\ \bottomrule
 \end{tabular}\end{table*}
 
-We scored each criterion on a five-point scale (Appendix C). For case annotation, we calculated paired score differences (extended taxonomy minus HPO) and weighted evidence support and specificity at 30\% each, and context fidelity and information preservation at 20\% each. We fixed these weights before evaluation and compared them with equal weighting. We excluded missing or inapplicable scores and assessed inter-judge agreement using exact agreement and linearly weighted Cohen’s kappa.
+We scored each criterion on a five-point scale (Appendix D). For case annotation, we calculated paired score differences (extended taxonomy minus HPO) and weighted evidence support and specificity at 30\% each, and context fidelity and information preservation at 20\% each. We fixed these weights before evaluation and compared them with equal weighting. We excluded missing or inapplicable scores and assessed inter-judge agreement using exact agreement and linearly weighted Cohen’s kappa.
 
 \section*{Results}
 
 \subsection*{Integrated taxonomy}
 
-We extracted 612 occurrences and grouped them into 405 entries. We revisited the source evidence for 277 entries, including 53 ambiguous entries and 33 organizational entries. We examined 341 source records supporting 186 entries during normalization. Splitting combined descriptions and consolidating overlapping meanings yielded 126 candidates. We retained 92 clinical concepts, comprising 53 phenomena, 28 conditional indicators and 11 related findings. Nine concepts had Exact and 12 had Close HPO matches (21/92, 22.8\%). HPO was broader for 22, narrower for 11 and related for 33. Three lacked an adequate candidate and two remained unresolved. Eight Exact matches met the identifier reuse criteria. For internal somatic hallucinations, the entry-level definition of visceral hallucination matched, but the external-location restriction of its HPO ancestor precluded automatic reuse.
+We extracted 612 occurrences and grouped them into 405 entries (Figure~\ref{fig:1}). We revisited the source evidence for 277 entries, including 53 ambiguous entries and 33 organizational entries. We examined 341 source records supporting 186 entries during normalization. Splitting combined descriptions and consolidating overlapping meanings yielded 126 candidates. We retained 92 clinical concepts, comprising 53 phenomena, 28 conditional indicators and 11 related findings. Nine concepts had Exact and 12 had Close HPO matches (21/92, 22.8\%). HPO was broader for 22, narrower for 11 and related for 33. Three lacked an adequate candidate and two remained unresolved. Eight Exact matches met the identifier reuse criteria. For internal somatic hallucinations, the entry-level definition of visceral hallucination matched, but the external-location restriction of its HPO ancestor precluded automatic reuse.
+\begin{figure*}[tp]
+\centering
+\includegraphics[width=\textwidth,height=.79\textheight,keepaspectratio]{img/Fig1.pdf}
+\caption{Construction and structure of the schizophrenia taxonomy. (a) Screening yielded 92 clinical concepts. Eight reused HPO identifiers, leaving 84 local identifiers alongside 59 HPO identifiers. (b) The tree displays 155 nodes. Two retrieval groups sit outside the tree. Colors correspond to the alignment categories in (c). (c) HPO matches for the 92 clinical concepts. (d) Node counts by deepest level, with the root at level one. (e) A six-level subtype path ends in command auditory hallucinations.}\label{fig:1}
+\end{figure*}
 
 HPO screening yielded 59 clinical identifiers, including 17 that had not been selected as primary targets in the clinical-to-HPO alignment. These included delusional misidentification and delusions of infestation. Merging the 59 HPO identifiers with 84 retained local identifiers yielded 143 clinical identifiers, 89 in the positive and 54 in the negative dimension. These totals include clinical indicators and related findings. All 59 HPO entries had official definitions. Two additional candidates, Poor speech and Incomprehensible speech, lacked definitions and had unresolved scope differences. Their local glosses were retained as proposals.
 
@@ -115,7 +120,12 @@ Across 145 source units we identified 416 evidence spans and screened 312 candid
 
 \subsection*{Language-model judgments}
 
-Both models completed all 80 requests. Each criterion had 20 scores per judge for each applicable group. Both judges gave source fidelity a mean of 3.75. Both gave lower scores for how clearly the definitions guided coding in individual cases. Both gave their highest hierarchy score to the choice of relationship type.
+Both models completed all 80 requests. Each criterion had 20 scores per judge for each applicable group (Figure~\ref{fig:2}). Both judges gave source fidelity a mean of 3.75. Both gave lower scores for how clearly the definitions guided coding in individual cases. Both gave their highest hierarchy score to the choice of relationship type.
+\begin{figure*}[tp]
+\centering
+\includegraphics[width=\textwidth,height=.79\textheight,keepaspectratio]{img/Fig2.pdf}
+\caption{Mean scores from two language-model judges on a five-point scale. Each judge assessed (a) 20 concept definitions, (b) 20 subtype relationships and (c) paired annotations of 20 passages. Panel c compares the full HPO vocabulary with the integrated taxonomy. The weighted mean assigns 30\% each to evidence support and specificity and 20\% each to context fidelity and information preservation.}\label{fig:2}
+\end{figure*}
 
 \begin{table*}[t]\centering\small
 \caption{Mean scores on a five-point scale. Tasks A and B assess the shared resource. Task C compares annotations of the same 20 passages. Differences equal the extension score minus the full HPO score.}
