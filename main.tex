@@ -18,7 +18,7 @@
 \abstractSection
 {We developed a taxonomy to preserve clinically important distinctions when coding positive and negative symptoms in schizophrenia narratives.}
 {We extracted clinical terms and definitions, screened the Human Phenotype Ontology (HPO) and merged the two inventories. We compared annotations from the full HPO vocabulary and the focused taxonomy. Two language models scored 20 definitions, 20 subtype relationships and paired annotations of 20 passages from 14 reports.}
-{The taxonomy combined 59 HPO identifiers with 84 local identifiers. On a five-point scale, GPT and Claude gave the extension higher mean scores for evidence support by 0.25 and 0.30 points, respectively. GPT scored specificity 0.20 points lower and Claude scored it 0.40 points higher. The weighted mean differences favored the extension by 0.015 and 0.270 points, respectively.}
+{The longest path spanned six levels including the root. The taxonomy combined 59 HPO and 84 local identifiers. Its 143 clinical entries included 89 in the positive dimension and 54 in the negative dimension, counting symptoms, indicators and related findings. On a five-point scale, GPT and Claude gave the extension higher mean scores for evidence support by 0.25 and 0.30 points, respectively. GPT scored specificity 0.20 points lower and Claude scored it 0.40 points higher. The weighted mean differences favored the extension by 0.015 and 0.270 points, respectively.}
 {The judges differed in how they handled specific terms outside the permitted candidate lists. Both gave information preservation the lowest mean scores in both arms.}
 {The taxonomy preserved selected clinical distinctions. Limited agreement between judges and reuse of development reports warrant independent clinical evaluation.}
 {Schizophrenia, positive symptoms, negative symptoms, clinical taxonomy, Human Phenotype Ontology (HPO)}
@@ -26,12 +26,12 @@
 \input{body}
 
 \section*{Data availability}
-We provided our taxonomy hierarchy in the supplementary, which includes concept sources, definitions, relationships, and concepet-level mappings with HPO terms. The machine-readable version is available through Github repository: \url{https://github.com/daimm2000/BINF4003Schizophrenia}.
+The supplement lists concept sources, definitions, relationships and mappings to HPO. We provide machine-readable tables on GitHub at \url{https://github.com/daimm2000/BINF4003Schizophrenia}.
 
 \section*{Use of artificial intelligence}
 AI was used via API calls for clinical concept extraction, definition synthesis, and taxonomy evaluation. Additionally, AI was used to assist in revising and editing the manuscript for clarity and readability.
 
 \section*{Supplementary material}
-Appendix A lists concepts and sources, Appendix B lists relationships and Appendix C reports HPO comparisons, case sources and scoring anchors.
+Appendix A lists concepts and sources, Appendix B lists relationships and Appendix C reports HPO comparisons, case sources, worked annotation examples, full scoring rubrics and judge calibration examples.
 \input{references}
 \end{document}
