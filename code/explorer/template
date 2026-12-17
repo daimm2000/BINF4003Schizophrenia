@@ -1,0 +1,61 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Schizophrenia | Circular taxonomy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192f39;background:#f5f7f6;font:14px Arial,sans-serif}header,nav,footer,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;padding:20px 3%}small,.label{color:#49726f;font-size:11px;letter-spacing:1.4px;font-weight:bold;text-transform:uppercase}h1{font-size:clamp(22px,2.4vw,34px);letter-spacing:-1px;margin:6px 0}main{margin:0 3%;display:grid;grid-template-columns:minmax(0,1fr) 350px;background:white;border:1px solid #d3dfdd;border-radius:14px;overflow:hidden}section{position:relative;min-width:0}nav{padding:13px;border-bottom:1px solid #e1e7e6}input,select,button{font:inherit;color:inherit;background:white;border:1px solid #cad8d6;border-radius:7px;padding:9px;cursor:pointer}input{width:100%;cursor:text}button:hover,button.on{color:white;background:#006d66}#search{position:relative;flex:1;min-width:155px}#results{position:absolute;z-index:5;top:42px;width:max(100%,270px);max-width:85vw;background:white;box-shadow:0 7px 30px #16373926;max-height:45vh;overflow:auto}#results button,aside button{width:100%;text-align:left;margin:2px 0}#stage{height:clamp(480px,67vh,980px);position:relative}svg{width:100%;height:100%;touch-action:none;cursor:grab}g.node{cursor:pointer;outline:none}.node:hover circle,.node:focus circle{stroke:#182632;stroke-width:3px}svg text{font:12px Arial;fill:#213846;paint-order:stroke;stroke:white;stroke-width:3px;stroke-linejoin:round}aside{height:calc(clamp(480px,67vh,980px) + 162px);overflow:auto;padding:22px;border-left:1px solid #dce4e2;line-height:1.52}h2{line-height:1.15;font-size:23px;letter-spacing:-.5px;margin:12px 0}h3{font-size:14px;border-top:1px solid #dce4e2;padding-top:15px;margin:18px 0 7px}p{margin:7px 0 12px}summary{cursor:pointer;color:#006d66}details{margin:11px 0;overflow-wrap:anywhere}#zoom{position:absolute;bottom:10px;right:15px}#zoom button{min-width:35px}#legend{display:flex;flex-wrap:wrap;gap:9px 15px;font-size:12px;padding:15px;border-top:1px solid #e1e7e6}i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;border:1px solid #0002}footer{padding:13px 3%;font-size:12px;color:#52686c}#tip{position:fixed;pointer-events:none;background:#152e36;color:white;padding:8px;border-radius:5px;z-index:8;max-width:245px}#tip:empty{display:none}.muted{font-size:12px;color:#587073}.badge{padding:5px 8px;border-radius:5px;background:#eaf4f2;color:#12625d;font-size:12px}a{color:#006d66}button{line-height:1.2}
+@media(max-width:850px){main{display:block}aside{height:auto;border:0;border-top:1px solid #ccc}#stage{height:85vw;min-height:340px}header{padding:14px}nav{gap:5px}select{max-width:45%}}
+</style>
+<header><div><small>Clinical taxonomy &nbsp; / &nbsp; v1.5</small><h1>Schizophrenia symptoms</h1><div class=muted>157 nodes &nbsp; · &nbsp; 331 relationships &nbsp; · &nbsp; 6 levels</div></div><div class=row><button onclick="pick('C002')">Positive · 89</button><button onclick="pick('C003')">Negative · 54</button><button onclick="reset()">Reset view</button></div></header>
+<main><section><nav><div id=search><input id=q placeholder="Find a term or ID…" autocomplete=off aria-label="Search terms"><div id=results hidden></div></div><select id=mode aria-label="Color nodes by"><option value=kind>HPO alignment</option><option value=dimension>Symptom group</option><option value=role>Clinical role</option></select><select id=links aria-label="Relationships"><option value=nav>Navigation</option><option value=sub>Subtype only</option><option value=ind>Indicators</option></select><button id=labels>Labels</button></nav>
+<div id=stage><svg id=svg viewBox="-438 -438 876 876" aria-label="Interactive radial hierarchy"><g id=plot></g></svg><div id=zoom><button id=minus aria-label="Zoom out">−</button> <button id=plus aria-label="Zoom in">+</button> <button id=fit>Fit</button></div></div><div id=legend></div></section><aside id=info></aside></main>
+<footer>Click a node to inspect it. Scroll to zoom and drag to pan. The central root and 154 other nodes form the navigation display. The two symptom groups sit outside it. Research use only.</footer><div id=tip></div>
+<script>
+const [N,E]=DATAHERE;
+const $=id=>document.getElementById(id),svg=$('svg'),plot=$('plot'),q=$('q'),res=$('results'),info=$('info'),mode=$('mode'),links=$('links'),tip=$('tip');
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const colors={Exact:'#006d66',Close:'#36afa1',Broader:'#477bb3',Narrower:'#aa87c4',Related:'#e99142','No adequate match':'#98a5ad',Unresolved:'#bc4d68',HPO:'#c2cfdb',Structure:'#fff',Positive:'#2977ae',Negative:'#cc6044',Phenomenon:'#087b74','Conditional indicator':'#ae76ad','Related finding':'#d69838'};
+let sel='O00',scale=1,x=0,y=0,all=false;
+const nodes=Object.values(N),visible=nodes.filter(n=>n.kind),button=k=>'<button onclick="pick(\''+k+'\')">'+esc(N[k].name)+' · '+k+'</button>';
+function pick(k){sel=k;res.hidden=true;q.value='';tip.textContent='';let n=N[k],m=n.match;
+if(scale>1&&n.kind){x=-n.x*scale;y=-n.y*scale}else{x=y=0;scale=1}
+let html='<small>'+k+' &nbsp; / &nbsp; '+(k==='O00'?'Root':n.level?'Level '+n.level:'Retrieval group')+'</small><h2>'+esc(n.name)+'</h2><div class=row>'+[n.dimension,n.role].filter(Boolean).map(v=>'<span class=badge>'+v+'</span>').join('')+'</div>';
+if(k==='O00')html+='<p>Explore the branches from the center outward. The outer circle shows leaves in the display layout. Leaf position does not indicate depth.</p><div class=label>Try an example</div>'+button('N006')+button('N055');
+for(let [a,b] of [['Clinical definition',n.local_definition],['HPO definition',n.official_definition]])if(b)html+='<h3>'+a+'</h3>'+esc(b);
+if(m)html+='<h3>HPO alignment · '+m.relation+'</h3>'+esc(m.HPO_name)+' '+esc(m.HPO)+'<p>'+esc(m.reason)+'</p><div class=muted>'+m.action+' · '+m.local+'</div>';
+if(n.source)html+='<details><summary>Source references</summary>'+esc(n.source).replaceAll('\n','<br>')+'</details>';
+for(let [type,a,b] of [['is_a','Subtype of','Subtypes'],['browse_under','Browse under','Browse to'],['has_indicator','Indicators','May indicate'],['member_of','Member of','Group members']])for(let rev of [false,true]){
+let list=E.filter(e=>e.relation===type&&e[rev?'object':'subject']===k);
+if(list.length)html+='<h3>'+(rev?b:a)+' · '+list.length+'</h3>'+list.map(e=>button(e[rev?'subject':'object'])+(e.reason&&type!=='member_of'?'<details><summary>Why this link?</summary>'+esc(e.reason)+'</details>':'')).join('')}
+info.innerHTML=html;info.scrollTop=0;draw();if(innerWidth<850&&k!=='O00')info.scrollIntoView({behavior:'smooth'})}
+function transform(){plot.setAttribute('transform','translate('+x+' '+y+') scale('+scale+')')}
+function draw(){
+let group=!N[sel].kind,focus=new Set([sel]),lines=E.filter(e=>links.value==='nav'?['is_a','browse_under'].includes(e.relation):e.relation===(links.value==='sub'?'is_a':'has_indicator'));
+if(group)E.filter(e=>e.object===sel).forEach(e=>focus.add(e.subject));
+else if(sel!=='O00'){function up(k){for(let e of lines)if(e.subject===k&&!focus.has(e.object)){focus.add(e.object);up(e.object)}}up(sel);lines.filter(e=>e.object===sel).forEach(e=>focus.add(e.subject))}
+let used=new Set(lines.flatMap(e=>[e.subject,e.object])),html='';
+for(let hot of [false,true])for(let e of lines){let a=N[e.subject],b=N[e.object];if(hot!==(focus.has(a.id)&&focus.has(b.id)))continue;
+html+='<line x1="'+a.x+'" y1="'+a.y+'" x2="'+b.x+'" y2="'+b.y+'" stroke="'+(hot?'#123f45':sel==='O00'?'#a8bbbf':'#dae2e4')+'" stroke-width="'+(hot?3:1.1)+'" '+(e.relation==='browse_under'?'stroke-dasharray="6 6"':'')+'/>'}
+let kinds=new Set();
+for(let n of visible){let k=n.id,v=n[mode.value]||'Structure',hot=focus.has(k),root=k==='O00',dim=(!used.has(k)&&!hot)||(sel!=='O00'&&!hot);
+if(!root)kinds.add(v);
+let label=all||(hot&&sel!=='O00'&&!group)||(sel==='O00'&&['N045','N006','N055','N064'].includes(k));
+let right=n.x>=0;
+html+='<g class=node data-id="'+k+'" tabindex="0" role="button" aria-label="'+esc(n.name)+'" transform="translate('+n.x+' '+n.y+')" opacity="'+(dim?.22:1)+'">'+(sel===k?'<circle r="13" fill="none" stroke="#112d31" stroke-width="2"/>':'')+'<circle r="'+(root?9:hot?7:6)+'" fill="'+(root?'#112d31':colors[v])+'" stroke="'+(v==='Structure'?'#152d36':'white')+'" stroke-width="1.5"/>'+(label?'<text x="'+(right?-11:11)+'" y="-8" text-anchor="'+(right?'end':'start')+'">'+esc(root?'Root':n.name)+'</text>':'')+'</g>'}
+plot.innerHTML=html;transform();
+$('legend').innerHTML=Object.keys(colors).filter(v=>kinds.has(v)).map(v=>'<span><i style="background:'+colors[v]+';border-color:'+(v==='Structure'?'#193136':colors[v])+'"></i>'+(v==='HPO'?'Additional HPO term':v)+'</span>').join('')+'<div style="width:100%" class=muted>'+({nav:'Solid · subtype &nbsp; &nbsp; Dashed · browsing link',sub:'Only subtype links carry inherited meaning.',ind:'28 links between findings and their indicators. Select a node to see the direction.'})[links.value]+'</div>'}
+mode.onchange=links.onchange=draw;
+$('labels').onclick=()=>{all=!all;$('labels').classList.toggle('on',all);draw()};
+function reset(){mode.selectedIndex=links.selectedIndex=0;all=false;$('labels').classList.remove('on');pick('O00')}
+q.oninput=()=>{let s=q.value.trim().toLowerCase();res.hidden=!s;res.innerHTML=nodes.filter(n=>[n.name,n.id,n.local_id,n.match?.HPO,n.match?.HPO_name].join(' ').toLowerCase().includes(s)).map(n=>button(n.id)).join('')||'No matching terms'};
+q.onkeydown=e=>{if(e.key==='Enter')res.querySelector('button')?.click();if(e.key==='Escape')res.hidden=true};
+document.addEventListener('click',e=>{if(!e.target.closest('#search'))res.hidden=true});
+function zoom(f,a=0,b=0){let z=Math.max(.6,Math.min(9,scale*f));x=a-(a-x)*z/scale;y=b-(b-y)*z/scale;scale=z;transform()}
+$('plus').onclick=()=>zoom(1.4);$('minus').onclick=()=>zoom(1/1.4);$('fit').onclick=()=>{x=y=0;scale=1;transform()};
+const point=e=>new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+svg.onwheel=e=>{e.preventDefault();let p=point(e);zoom(Math.exp(-e.deltaY*.002),p.x,p.y)};
+let drag;
+svg.onpointerdown=e=>{drag={p:point(e),x,y,k:e.target.closest('.node')?.dataset.id};svg.setPointerCapture(e.pointerId)};
+svg.onpointermove=e=>{if(drag){let p=point(e);x=drag.x+p.x-drag.p.x;y=drag.y+p.y-drag.p.y;transform();return}let n=N[e.target.closest('.node')?.dataset.id];tip.textContent=n?n.name+' · '+n.id:'';tip.style.left=Math.min(innerWidth-250,e.clientX+12)+'px';tip.style.top=e.clientY+14+'px'};
+svg.onpointerup=()=>{if(drag?.k&&Math.hypot(x-drag.x,y-drag.y)<4)pick(drag.k);drag=null};
+svg.onpointercancel=()=>drag=null;svg.onpointerleave=()=>tip.textContent='';
+svg.onkeydown=e=>{if(e.key==='Enter'&&e.target.dataset.id)pick(e.target.dataset.id)};
+pick('O00')
+</script></html>
