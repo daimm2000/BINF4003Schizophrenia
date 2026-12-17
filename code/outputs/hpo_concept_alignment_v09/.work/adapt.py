@@ -1,0 +1,15 @@
+from pathlib import Path
+p=Path('b/Reproduction/book.mjs').read_text().replace("idx===0?\"Independent clinical adjudication pending     /     92 clinical concepts     /     230 accepted edges\":idx>=26?\"Carried forward without reclassification\":\"Schizophrenia     /     v0.8.1     /     \"+n","idx===0?'92 clinical concepts     /     HPO 2026-09-01     /     Independent review pending':idx===2?'HPO relative to clinical meaning     /     Human decisions in column O':'HPO alignment     /     v0.9     /     '+n")
+p=p.replace("if(sum){s.tabColor","if(sum){rg(6,5,10).setNumberFormat('0.00%');s.tabColor").replace("if(a[0].includes","if(n==='Coverage Statistics'){a[0].forEach((v,j)=>{if(v.endsWith('%'))rg(6,j+2,a.length-1).setNumberFormat('0.00%')})}\n if(a[0].includes")
+p=p.replace("if([1,2,8,9].includes(idx))","if([2,7,8,14,20].includes(idx))").replace("slice(0,3)","slice(0,3)").replace("'A1:G22'","'A1:F22'")
+Path('book.mjs').write_text(p)
+p=Path('b/Reproduction/save.py').read_text().replace('Schizophrenia_Taxonomy_v081','Schizophrenia_HPO_Alignment_v09')
+p=p.replace('  urls=[','''  if j==1:
+   for i in range(8,15):expr(s,'C'+str(i),f"COUNTIF('All 92 Clinical Mappings'!$D$6:$D$97,B{i})")
+   expr(s,'C6','C8')
+   expr(s,'C7','SUM(C8:C9)')
+   expr(s,'C15','SUM(C8:C12)')
+   for i in range(6,16):expr(s,'E'+str(i),f'IFERROR(C{i}/D{i},"n.a.")')
+  urls=[''')
+p=p.replace("if str(x).startswith('https:'):","if str(x).startswith('https:') and ' ' not in x:")
+Path('save.py').write_text(p)

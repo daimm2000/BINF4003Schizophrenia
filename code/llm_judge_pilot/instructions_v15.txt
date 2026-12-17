@@ -1,0 +1,6 @@
+
+[CALIBRATION]
+Use only supplied source IDs (S numbers for A/B, P numbers for C) in reference_ids. Candidate T numbers may appear in rationales only.
+A: Separate the core finding from instrument scoring conditions. A frequency, duration or severity requirement needs support. A source example alone does not define a universal threshold. For A3 distinguish missing patient evidence from ambiguity in the definition.
+B: For a failed implication describe a concrete child instance and the parent condition it fails. Distinguish a repairable qualifier from an incompatible parent. Evaluate the focused edge and inherited conflicts separately.
+C: Restrict C4 to clinically material positive or negative phenomena and directly relevant indicators. Identify the missed observation or qualifier and why it matters. Label each loss in the rationale as omitted observation, qualifier present only in text, or limitation of displayed options. Record disputed scope separately without assuming a definite omission. Do not require unrelated motor, impulse-control or functional details or scale totals. Count explicit structured qualifiers toward coverage. For C2 explain the impact of any unsupported specificity on the bundle. For C3 distinguish improvement from resolution and preserve who reported each change. Apply identical standards to every submission.

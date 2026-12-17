@@ -1,0 +1,19 @@
+id,source,code,grade,reason
+R054,SCZ20-02:P015,N049,F,The report names hallucinatory voices. N049 explicitly includes voices.
+R079,SCZ20-04:P010,N016,F,The report names reference delusions. N016 retains that subtype without inferring a persecutory belief.
+R091,SCZ20-04:P014,N064,P,N064 conveys reduced expression but loses the specific description of blunted affect. No severity grade was given.
+R096,SCZ20-04:P016,N064,P,N064 generalizes blunted affect to reduced expression. Separate eye contact and movement findings do not establish severity.
+R103,SCZ20-05:P004,N016,F,N016 captures the explicitly named reference delusions. Persecution is a separate finding.
+R113,SCZ20-07:P002,N049,P,N049 captures speech but omits the accusation that the patient caused the deaths.
+R114,SCZ20-07:P002,N035,P,N035 captures nonverbal sound but does not distinguish booing from radio-like sounds. The report does not specify the radio content.
+R159,SCZ20-10:P002,N064,P,N064 conveys reduced expression but does not retain the named affective blunting.
+R162,SCZ20-10:P002,N016,F,N016 preserves the explicitly named delusion of reference.
+R172,SCZ20-11:P002,N040,P,N040 captures a bodily belief but omits the specific conviction that organs stopped working.
+R173,SCZ20-11:P002,N013,F,N013 preserves the explicitly named guilt delusion without requiring a catastrophic outcome.
+R188,SCZ20-12:P005,N049,P,N049 captures voices but loses the contrast between positive and negative messages.
+R191,SCZ20-12:P009,N049,P,N049 captures a speaking voice but omits its demeaning message.
+R197,SCZ20-12:P013,N049,F,N049 captures hearing voices. The reported treatment response is context rather than a different symptom subtype.
+R216,SCZ20-13:P002,N040,P,N040 captures bodily concerns but loses the specific illness theme of the named hypochondriacal delusion.
+R226,SCZ20-14:P006,N040,P,N040 captures a bodily belief but loses the pregnancy theme.
+R294,SCZ20-20:P005,N049,F,N049 captures the reported voice. The perceived sex of the speaker is a contextual attribute.
+R309,SCZ20-16:P004,N040,P,N040 captures a bodily belief but omits internal corrosion attributed to demons.

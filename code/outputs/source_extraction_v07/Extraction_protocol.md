@@ -1,0 +1,5 @@
+Extract schizophrenia positive and negative symptom terms and related clinical phenomena independently from each guideline, diagnostic standard, consensus paper and assessment instrument. Use outputs/source_terms_v06/Sources.md and source_log.csv as source lists only. The DSM-5-TR is at /path/to/home/Documents/BINF 4003/DSM 5 TR.pdf. No source takes priority.
+
+1. Create a separate extraction table for each document. Preserve the original term or descriptive phrase, the source's own definition or description where available, and a precise citation (edition, page, section or item). Mark missing definitions. Keep paraphrases separate from original wording. Distinguish official ICD labels and codes from narrative phrases.
+2. After completing all available sources, deduplicate by comparing the cited terms and definitions in context. Merge only equivalent meanings, flag uncertain overlaps and preserve all original rows, wording and citations.
+3. Save the source tables, combined deduplicated inventory and merge log in a new Excel workbook under outputs/source_extraction_v07/. Report access gaps. Use English for the data and Chinese for updates. Stop before filtering.

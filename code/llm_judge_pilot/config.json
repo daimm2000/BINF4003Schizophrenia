@@ -1,0 +1,23 @@
+{
+  "protocol_version": "0.1-development-pilot",
+  "seed": 20261202,
+  "definitions": ["SCZTX:0001", "SCZTX:0013", "SCZTX:0159", "SCZTX:0018", "SCZTX:0026", "SCZTX:0060"],
+  "edges": [
+    ["SCZTX:0018", "is_a", "SCZTX:SPEECH"],
+    ["SCZTX:0060", "is_a", "SCZTX:EXPRESSION"],
+    ["SCZTX:0128", "is_a", "SCZTX:RELIGIOUS"],
+    ["SCZTX:0159", "is_a", "SCZTX:GRANDIOSE"],
+    ["SCZTX:0018", "has_indicator", "SCZTX:0063"],
+    ["SCZTX:0018", "member_of", "SCZTX:NEG"]
+  ],
+  "case_publications": 6,
+  "case_paragraphs": 12,
+  "context_neighbors": 1,
+  "case_scope": ["positive", "negative"],
+  "hpo_alternative_limit_per_feature": 8,
+  "hierarchy_file": "outputs/hierarchy_definition_review_v04/Schizophrenia_Hierarchy_Definitions_v0.4.json",
+  "case_file": "outputs/case_report_selection_20/case_mapping_pilot/Schizophrenia_20_Case_Mapping_Pilot_v0.2.json",
+  "publication_file": "outputs/case_report_selection_20/Schizophrenia_Case_Report_Candidates_20_2026-12-02.json",
+  "source_directory": "outputs/hierarchy_definition_review_v04",
+  "hpo_file": "/path/to/home/Downloads/hp.obo"
+}

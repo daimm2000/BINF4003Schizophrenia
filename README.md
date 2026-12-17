@@ -1,5 +1,9 @@
 # A Guideline-Driven Taxonomy of Positive and Negative Symptoms in Schizophrenia
 
+**[Explore the interactive circular taxonomy →](https://daimm2000.github.io/BINF4003Schizophrenia/)**
+
+Search by term or identifier, select a node to read its definition, or switch between symptom groups and HPO alignment. [Download the offline HTML](https://github.com/daimm2000/BINF4003Schizophrenia/raw/main/docs/index.html).
+
 ## Abstract
 
 **Objective.** We developed a taxonomy to help researchers identify and compare positive and negative symptoms of schizophrenia across clinical narratives.
@@ -18,5 +22,7 @@
 
 ## Repository structure
 
-- [taxonomy/](taxonomy/) contains the [complete taxonomy (JSON)](taxonomy/Guideline-driven%20taxonomy.json), an [interactive hierarchy](taxonomy/Hierarchy.html), and CSV files for concepts, relationships, and HPO mappings. Download the HTML file and open it in a browser to explore the hierarchy.
+- [code/](code/) contains the research scripts and explorer builder.
+- [analysis/](analysis/) contains the figure scripts, paired scores and checks for the 16-pair sensitivity analysis.
+- [taxonomy/](taxonomy/) contains the [complete taxonomy (JSON)](taxonomy/Guideline-driven%20taxonomy.json), an [interactive hierarchy](taxonomy/Hierarchy.html), and CSV files for concepts, relationships, and HPO mappings.
 - [Latex/](Latex/) contains the manuscript, figures, references, and appendices. Compile [main.tex](Latex/main.tex) with XeLaTeX to render the full paper.

@@ -1,0 +1,17 @@
+model,group,criterion,n,mean
+gpt,HPO,C1,16,4.4375
+gpt,Extended,C1,16,4.75
+gpt,HPO,C2,16,4.625
+gpt,Extended,C2,16,4.5
+gpt,HPO,C3,16,4.6875
+gpt,Extended,C3,16,4.625
+gpt,HPO,C4,16,2.0625
+gpt,Extended,C4,16,2.125
+claude,HPO,C1,16,4.0
+claude,Extended,C1,16,4.375
+claude,HPO,C2,16,3.375
+claude,Extended,C2,16,3.9375
+claude,HPO,C3,16,3.6875
+claude,Extended,C3,16,3.75
+claude,HPO,C4,16,2.375
+claude,Extended,C4,16,2.75

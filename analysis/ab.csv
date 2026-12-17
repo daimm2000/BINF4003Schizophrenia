@@ -1,0 +1,13 @@
+model,group,criterion,n,mean
+gpt,active,B1,20,3.95
+gpt,active,B2,20,4.7
+gpt,active,B3,20,4.4
+gpt,definition,A1,20,3.75
+gpt,definition,A2,20,3.75
+gpt,definition,A3,20,3.3
+claude,active,B1,20,4.2
+claude,active,B2,20,4.35
+claude,active,B3,20,3.7
+claude,definition,A1,20,3.75
+claude,definition,A2,20,3.1
+claude,definition,A3,20,2.9
