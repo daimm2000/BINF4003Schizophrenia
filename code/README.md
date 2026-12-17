@@ -14,6 +14,10 @@ node test.js
 
 The builder reads the three taxonomy CSV files and the figure layout. It writes a self-contained HTML file to docs/index.html. The smoke test checks the graph and search data using a simulated document. GitHub Pages serves the docs directory.
 
+## Concept extraction
+
+[Eight synthetic few-shot examples](concept_extraction/) pair source passages with expected JSON output. The accompanying crosswalk is for review after extraction.
+
 ## Research scripts
 
 | Stage | Source |

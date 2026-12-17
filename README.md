@@ -8,6 +8,10 @@ Search by term or identifier, select a node to read its definition, or switch be
 
 Compare full HPO and integrated taxonomy codes side by side for 216 observations from 75 passages in 20 reports. Search by paper, passage, term or ID and inspect the coding reasons and review notes. [View the CSV](annotations/annotations.csv).
 
+**[Explore eight few-shot examples for concept extraction](code/concept_extraction/)**
+
+See how to retain source wording, mark missing definitions and distinguish symptoms from assessment instructions. These post-study demonstrations use synthetic passages based on the eight concepts that reused HPO identifiers. [Prompt](code/concept_extraction/prompt.txt) · [JSONL](code/concept_extraction/examples.jsonl) · [HPO crosswalk](code/concept_extraction/crosswalk.md)
+
 ## Abstract
 
 **Objective.** We developed a taxonomy to help researchers identify and compare positive and negative symptoms of schizophrenia across clinical narratives.
