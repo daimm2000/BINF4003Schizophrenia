@@ -1,0 +1,11 @@
+id,excerpt,highlight,explanation
+R104,a female voice that commanded him to maintain a certain posture,commanded,The auditory code captures hearing a voice. The extended code also records that the voice gave an instruction.
+R017,"Along with the affective hyporesponsiveness, amotivation and a general psychomotor slowing were observed.",amotivation,The broader code leaves the direction of change open. The extended code specifies reduced motivation.
+R054,"At the admission, he had hallucinatory voices, delusions, somatic hallucinations, and agitation.",hallucinatory voices,"The report identifies voices, a distinction that the general auditory code leaves open."
+R079,the patient reported auditory hallucinations and delusions of reference towards her sisters,delusions of reference,The more specific term preserves the referential theme that the authors named.
+R160,"The main clinical manifestations of this patient are affective blunting, alogia, avolition, attentional impairment, and delusion of reference.",alogia,The authors explicitly name alogia. We found no suitable HPO code for this observation and avoided substituting a change in speech rate or volume.
+R168,"When he was 18, disorganized behavior and delusions of prejudice were added",disorganized behavior,The selected HPO code indicates atypical behavior. The extended code identifies disorganization.
+R218,"Disorganization of thinking, bizarre behavior and a high level of anxiety was noticed.",Disorganization of thinking,The extended term follows the wording of the report without requiring a particular pattern of thought disorder.
+R259,"C was grossly oriented, with psychomotor agitation, mildly pressured speech, anxious mood, and restricted affect.",restricted affect,The report specifies a restricted range of affect. The broader code captures reduced expression without this distinction.
+R281,His affect was markedly flat.,markedly flat,The extended code retains the description of flat affect. The HPO selection describes reduced expression more generally.
+R294,auditory hallucinations of a male voice,voice,The extended code preserves the presence of a voice. The description of the speaker remains in the narrative.

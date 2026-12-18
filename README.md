@@ -4,9 +4,9 @@
 
 Search by term or identifier, select a node to read its definition, or switch between symptom groups and HPO alignment. [Download the offline HTML](https://github.com/daimm2000/BINF4003Schizophrenia/raw/main/docs/index.html).
 
-**[Browse paired case annotations →](https://daimm2000.github.io/BINF4003Schizophrenia/annotations/)**
+**[Explore 10 selected annotation examples →](https://daimm2000.github.io/BINF4003Schizophrenia/annotations/)**
 
-Compare full HPO and integrated taxonomy codes side by side for 216 observations from 75 passages in 20 reports. Search by paper, passage, term or ID and inspect the coding reasons and review notes. [View the CSV](annotations/annotations.csv).
+Each example pairs a short published excerpt with both annotations and explains the extra detail the integrated taxonomy captured. We selected favorable examples for illustration. [All 216 observations and coding reasons](annotations/annotations.csv).
 
 **[Explore eight few-shot examples for concept extraction](code/concept_extraction/)**
 

@@ -25,33 +25,33 @@ papers={r['paper']:r for r in data}
 assert len(papers)==20 and len(set(i['paragraph'] for i in data))==75 and len(set(i['observation'] for i in data))==len(data)==216
 assert sum(bool(i['review_note']) for i in data)==18 and all(i['coding_reason'] for i in data)
 assert [sum(bool(i['extended_grade']) for i in data),sum(i['hpo_grade']=='F' for i in data),sum(i['extended_grade']=='F' for i in data)]==[152,98,134]
-page='''<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Case annotations | Schizophrenia taxonomy</title>
+byid={r['observation']:r for r in data}
+examples=read('annotations/examples.csv')
+assert len(examples)==len(set(byid[i['id']]['paper'] for i in examples))==10
+assert sum(r['extended_grade']=='F' and r['hpo_grade']!='F' for r in data)==36
+page='''<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Selected annotation examples | Schizophrenia taxonomy</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1260px;padding:24px 3%;color:#1a3239;font:15px/1.5 Arial,sans-serif}a{color:#006960}h1{letter-spacing:-1px;margin:24px 0 0;font-size:32px}p{max-width:85ch}nav{display:flex;gap:9px;flex-wrap:wrap;background:#edf5f3;padding:12px;position:sticky;top:0;z-index:2}input,select,button{padding:9px;font:inherit;min-width:0;border:1px solid #bdd1cb;border-radius:5px;background:white;max-width:100%}input{flex:1;min-width:160px}h2{font-size:18px;margin:28px 0 12px}h3{background:#203a44;color:white;padding:8px 12px;font-size:14px;margin:18px 0 0}article{display:grid;grid-template-columns:24% 20% 20% 36%;border:1px solid #dae4e2;border-top:none}article div{padding:12px;overflow-wrap:anywhere}article div:nth-child(3){background:#f1f8f6}small,b{display:block}small{font-size:12px;color:#536b72;margin:5px 0}b{font-size:11px;letter-spacing:1px;color:#006960;text-transform:uppercase;margin-bottom:5px}[hidden]{display:none}#count{display:block;margin:10px 0;color:#006960;font-weight:bold}em{font-style:normal;color:#735298;font-weight:bold} @media(max-width:760px){article{grid-template-columns:50% 50%}article div:first-child,article div:last-child{grid-column:1/-1}nav{position:static}}
-</style><a href="../">← Circular taxonomy</a> &nbsp; · &nbsp; <a href="https://github.com/daimm2000/BINF4003Schizophrenia/blob/main/annotations/annotations.csv">View CSV on GitHub</a>
-<h1>Case annotations</h1><p>20 published reports · 75 source passages · 216 observations</p>
-<p>Each row compares the same observation across two vocabularies. Passage IDs refer to the study extraction. Findings summarize the text. Follow the paper title to PubMed for the original source.</p>
-<details><summary>How to read the grades</summary><p>Only 152 affirmed or historical symptom observations received grades in the main analysis. Full means the code preserves the key feature. Partial means it loses detail or implies more than the text supports. Uncoded means no suitable code was assigned. These preliminary grades are separate from the paragraph judges’ scores. Review notes document 18 AI-assisted reassessments and take precedence over earlier coding reasons.</p></details>
-<nav><select id=paper aria-label="Paper"><option value="">All papers</option>'''+''.join('<option>'+k+'</option>' for k in papers)+'''</select><input id=q placeholder="Search terms, IDs or reasons" aria-label="Search"><select id=scope aria-label="Subset"><option value="">All observations</option><option value="graded">Graded symptoms</option><option value="review">Reassessed</option><option value="Positive">Positive</option><option value="Negative">Negative</option></select><button id=clear>Reset</button></nav><output id=count></output>'''
-last=prev=''
-for r in data:
- i={k:h(v) for k,v in r.items()}
- if last!=i['paper']:
-  if last:page+='</section></main>'
-  last=i['paper'];prev=''
-  page+=f"""<main data-paper="{last}"><h2>{last} · <a href="{i['pubmed']}" target="_blank" rel="noopener">{i['title']}</a></h2>"""
- if prev!=i['paragraph']:
-  if prev:page+='</section>'
-  prev=i['paragraph'];page+=f'<section><h3>{prev}</h3>'
- tags=i['dimension']+(' graded' if i['hpo_grade'] else '')+(' review' if i['review_note'] else '')
- page+=f"""<article data-tags="{tags}"><div><b>{i['observation']} · {i['status']}</b>{i['finding']}<small>{i['dimension']} · {i['role']}</small></div>"""
+blockquote{margin:0;padding:18px;background:#f1f6f6;font:18px/1.5 Georgia,serif}mark{background:#f9e6a7;color:inherit}main{margin:36px 0}h2{font-size:16px}main h2 a{font-weight:400}article div:first-child{background:#fafafa}body{max-width:1100px}nav{position:static}section{border:1px solid #dce6e5;padding:15px;border-radius:10px}strong{color:#006960}</style><a href="../">← Circular taxonomy</a> &nbsp; · &nbsp; <a href="https://github.com/daimm2000/BINF4003Schizophrenia/blob/main/annotations/annotations.csv">View CSV on GitHub</a>
+<h1>Ten selected annotation examples</h1>
+<p>We chose these examples from ten published reports to illustrate where the integrated taxonomy captured a symptom detail that the selected HPO code missed. All ten favor the integrated taxonomy by design. They do not estimate how often it performed better.</p>
+<section><b>How the examples relate to the study</b>
+<p>Of 216 observations, 152 described affirmed or historical symptoms. In our preliminary review, both vocabularies fully represented 98 of those observations. The integrated taxonomy fully represented another 36, for a total of 134. Neither fully represented the remaining 18.</p>
+<strong>Full HPO 98/152 (64.5%) &nbsp; · &nbsp; Integrated taxonomy 134/152 (88.2%)</strong>
+<p>We rated whether the code captured the key symptom feature. These ratings are separate from the language models’ paragraph scores. Each quotation is a short excerpt. Passage IDs refer to our extraction.</p>
+<a href="https://github.com/daimm2000/BINF4003Schizophrenia/blob/main/annotations/annotations.csv">All 216 observations and coding reasons</a></section>
+<nav><select id="jump" aria-label="Jump to example" onchange="if(this.value) location.hash=this.value"><option value="">Jump to an example</option>'''
+for j,r in enumerate(examples,1):
+ page+=f'<option value="{r["id"]}">{j}. {h(byid[r["id"]]["extended_term"])}</option>'
+page+='</select></nav>'
+for j,r in enumerate(examples,1):
+ i={k:h(v) for k,v in byid[r['id']].items()}
+ assert i['extended_grade']=='F' and i['hpo_grade'] in ('P','U')
+ word=h(r['highlight']);quote=h(r['excerpt']).replace(word,'<mark>'+word+'</mark>',1)
+ page+=f'''<main id="{r['id']}"><b>Example {j:02} / 10 · {i['dimension']} symptom</b><h2>{i['extended_term']} · <a href="{i['pubmed']}" target="_blank" rel="noopener">{i['title']}</a></h2><h3>{i['paragraph']} · {i['observation']} · {i['status']}</h3><blockquote>“{quote}”</blockquote><article><div><b>Finding</b>{i['finding']}</div>'''
  for a,label in [('hpo','Full HPO'),('extended','Integrated taxonomy')]:
-  grade={'F':'Full','P':'Partial','U':'Uncoded','':''}[i[a+'_grade']]
+  grade={'F':'Full','P':'Partial','U':'Uncoded'}[i[a+'_grade']]
   page+=f"""<div><b>{label}</b>{i[a+'_term'] or 'No code assigned'}<small>{i[a+'_id']}</small><em>{grade}</em></div>"""
- page+='<div><b>Coding reason</b>'+i['coding_reason']+('<p><b>Review note</b>'+i['review_note']+'</p>' if i['review_note'] else '')+'</div></article>'
-page+='''</section></main><script>
-const el=id=>document.getElementById(id),p=el('paper'),q=el('q'),s=el('scope');
-function filter(){let n=0,m=0,t=0;for(let a of document.querySelectorAll('main')){let before=n;for(let b of a.querySelectorAll('section')){let old=n;for(let c of b.querySelectorAll('article')){c.hidden=!!((p.value&&a.dataset.paper!==p.value)||!c.dataset.tags.includes(s.value)||!(a.querySelector('h2').textContent+' '+b.querySelector('h3').textContent+' '+c.textContent).toLowerCase().includes(q.value.trim().toLowerCase()));if(!c.hidden)n++}b.hidden=n===old;if(!b.hidden)m++}a.hidden=n===before;if(!a.hidden)t++}el('count').textContent=t+' reports · '+m+' passages · '+n+' observations'}
-p.onchange=s.onchange=q.oninput=filter;el('clear').onclick=()=>{p.value=s.value=q.value='';filter()};filter()
-</script></html>'''
+ page+='<div><b>Why the ratings differ</b>'+h(r['explanation'])+'</div></article><a href="#jump">Back to examples ↑</a></main>'
+page+='</body></html>'
 out=Path('docs/annotations/index.html');out.parent.mkdir(exist_ok=True);out.write_text(page)
