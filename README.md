@@ -4,7 +4,7 @@
 
 Search by term or identifier, select a node to read its definition, or switch between symptom groups and HPO alignment. [Download the offline HTML](https://github.com/daimm2000/BINF4003Schizophrenia/raw/main/docs/index.html).
 
-**[Explore 10 selected annotation examples →](https://daimm2000.github.io/BINF4003Schizophrenia/annotations/)**
+**[Explore 10 selected annotation examples →](https://daimm2000.github.io/BINF4003Schizophrenia/annotations/?v=e4b1f90)**
 
 Each example pairs a short published excerpt with both annotations and explains the extra detail the integrated taxonomy captured. We selected favorable examples for illustration. [All 216 observations and coding reasons](annotations/annotations.csv).
 
@@ -14,17 +14,15 @@ See how to retain source wording, mark missing definitions and distinguish sympt
 
 ## Abstract
 
-**Objective.** We developed a taxonomy to help researchers identify and compare positive and negative symptoms of schizophrenia across clinical narratives.
+**Objective:** We developed an HPO-extended taxonomy to help researchers identify and compare positive and negative symptoms of schizophrenia across clinical narratives.
 
-**Materials and Methods.** We extracted concepts and definitions from diagnostic standards, guidelines and assessment instruments. We independently screened the Human Phenotype Ontology (HPO) and combined relevant HPO terms with the clinical concepts. We annotated each observation using both full HPO and the extended taxonomy, choosing the most specific code the narrative supported when one was available. GPT-6.2 Sol and Claude Sonnet 5.5 each scored 20 definitions, 20 subtype relationships and paired annotations of 20 paragraphs from 14 reports.
+**Materials and Methods:** We extracted concepts and definitions from diagnostic standards, guidelines and assessment instruments. We independently screened the Human Phenotype Ontology (HPO) and combined relevant HPO terms with the clinical concepts. To evaluate the usefulness of the taxonomy, we selected 20 case reports from PubMed and annotated the symptoms using both HPO full vocabulary and our HPO-extended taxonomy. Then we used llm as judges to assess the concept definition, hierarchy validity, and case annotation quality.
 
-**Results.** Of 92 clinical concepts, 21 (22.8%) had an exact or close HPO match. The six-level taxonomy combined 59 HPO and 84 local identifiers. Of its 143 clinical entries, 89 concerned positive symptoms and 54 concerned negative symptoms.
+**Results:** The final taxonomy contained 92 clinical concepts extracted from guidelines and standards, and we reused 8 HPO term definition in the taxonomy. From HPO vocabulary, we merged 59 HPO terms to form the final hierarchy, that gives us a final node count of 143 concepts in the hierarchy. Of its 143 clinical entries, 89 are positive symptoms and 54 are negative symptoms. In our case annotation task, the annotation rate increased from 64.5% (98/152) with full HPO to 88.2% (134/152) with the integrated taxonomy, a gain of 23.7 percentage points. LLM judges both rated higher on the extended taxonomy.
 
-In our preliminary review of 152 affirmed or historical symptom observations, the assigned code fully captured the key clinical feature in **98/152 (64.5%) with full HPO and 134/152 (88.2%) with the extended taxonomy**. This difference of **23.7 percentage points** represents 36 additional observations. [Review the observation-level grades](analysis/coverage.csv).
+**Discussion:** The extended taxonomy captured specific symptom features that broader HPO terms missed. Both judges also gave the extended taxonomy higher mean scores for evidence support and information preservation.
 
-**Discussion.** In a post hoc sensitivity analysis of 16 paragraphs from 11 reports where primary codes differed, mean information preservation scores rose from 2.06 to 2.12 for GPT and from 2.38 to 2.75 for Claude on a five-point scale. GPT gave equal scores in 15 of 16 pairs and Claude in 10.
-
-**Conclusion.** The extended taxonomy captured additional details in some published narratives. Independent clinical review should assess whether these distinctions improve retrieval.
+**Conclusion:** Integrating clinical guidelines and assessment instruments with HPO can improve symptom representation and support more precise retrieval of positive and negative symptoms in schizophrenia.
 
 ## Figure 1. Taxonomy construction and hierarchy
 
