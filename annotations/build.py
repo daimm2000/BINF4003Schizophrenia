@@ -32,18 +32,7 @@ assert sum(r['extended_grade']=='F' and r['hpo_grade']!='F' for r in data)==36
 page='''<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Selected annotation examples | Schizophrenia taxonomy</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1260px;padding:24px 3%;color:#1a3239;font:15px/1.5 Arial,sans-serif}a{color:#006960}h1{letter-spacing:-1px;margin:24px 0 0;font-size:32px}p{max-width:85ch}nav{display:flex;gap:9px;flex-wrap:wrap;background:#edf5f3;padding:12px;position:sticky;top:0;z-index:2}input,select,button{padding:9px;font:inherit;min-width:0;border:1px solid #bdd1cb;border-radius:5px;background:white;max-width:100%}input{flex:1;min-width:160px}h2{font-size:18px;margin:28px 0 12px}h3{background:#203a44;color:white;padding:8px 12px;font-size:14px;margin:18px 0 0}article{display:grid;grid-template-columns:24% 20% 20% 36%;border:1px solid #dae4e2;border-top:none}article div{padding:12px;overflow-wrap:anywhere}article div:nth-child(3){background:#f1f8f6}small,b{display:block}small{font-size:12px;color:#536b72;margin:5px 0}b{font-size:11px;letter-spacing:1px;color:#006960;text-transform:uppercase;margin-bottom:5px}[hidden]{display:none}#count{display:block;margin:10px 0;color:#006960;font-weight:bold}em{font-style:normal;color:#735298;font-weight:bold} @media(max-width:760px){article{grid-template-columns:50% 50%}article div:first-child,article div:last-child{grid-column:1/-1}nav{position:static}}
-blockquote{margin:0;padding:18px;background:#f1f6f6;font:18px/1.5 Georgia,serif}mark{background:#f9e6a7;color:inherit}main{margin:36px 0}h2{font-size:16px}main h2 a{font-weight:400}article div:first-child{background:#fafafa}body{max-width:1100px}nav{position:static}section{border:1px solid #dce6e5;padding:15px;border-radius:10px}strong{color:#006960}</style><a href="../">← Circular taxonomy</a> &nbsp; · &nbsp; <a href="https://github.com/daimm2000/BINF4003Schizophrenia/blob/main/annotations/annotations.csv">View CSV on GitHub</a>
-<h1>Ten selected annotation examples</h1>
-<p>We chose these examples from ten published reports to illustrate where the integrated taxonomy captured a symptom detail that the selected HPO code missed. All ten favor the integrated taxonomy by design. They do not estimate how often it performed better.</p>
-<section><b>How the examples relate to the study</b>
-<p>Of 216 observations, 152 described affirmed or historical symptoms. In our preliminary review, both vocabularies fully represented 98 of those observations. The integrated taxonomy fully represented another 36, for a total of 134. Neither fully represented the remaining 18.</p>
-<strong>Full HPO 98/152 (64.5%) &nbsp; · &nbsp; Integrated taxonomy 134/152 (88.2%)</strong>
-<p>We rated whether the code captured the key symptom feature. These ratings are separate from the language models’ paragraph scores. Each quotation is a short excerpt. Passage IDs refer to our extraction.</p>
-<a href="https://github.com/daimm2000/BINF4003Schizophrenia/blob/main/annotations/annotations.csv">All 216 observations and coding reasons</a></section>
-<nav><select id="jump" aria-label="Jump to example" onchange="if(this.value) location.hash=this.value"><option value="">Jump to an example</option>'''
-for j,r in enumerate(examples,1):
- page+=f'<option value="{r["id"]}">{j}. {h(byid[r["id"]]["extended_term"])}</option>'
-page+='</select></nav>'
+blockquote{margin:0;padding:18px;background:#f1f6f6;font:18px/1.5 Georgia,serif}mark{background:#f9e6a7;color:inherit}main{margin:36px 0}h2{font-size:16px}main h2 a{font-weight:400}article div:first-child{background:#fafafa}body{max-width:1100px}nav{position:static}section{border:1px solid #dce6e5;padding:15px;border-radius:10px}strong{color:#006960}main:first-of-type{margin-top:0}main:last-of-type{margin-bottom:0}</style><body>'''
 for j,r in enumerate(examples,1):
  i={k:h(v) for k,v in byid[r['id']].items()}
  assert i['extended_grade']=='F' and i['hpo_grade'] in ('P','U')
@@ -52,6 +41,6 @@ for j,r in enumerate(examples,1):
  for a,label in [('hpo','Full HPO'),('extended','Integrated taxonomy')]:
   grade={'F':'Full','P':'Partial','U':'Uncoded'}[i[a+'_grade']]
   page+=f"""<div><b>{label}</b>{i[a+'_term'] or 'No code assigned'}<small>{i[a+'_id']}</small><em>{grade}</em></div>"""
- page+='<div><b>Why the ratings differ</b>'+h(r['explanation'])+'</div></article><a href="#jump">Back to examples ↑</a></main>'
+ page+='<div><b>Why the ratings differ</b>'+h(r['explanation'])+'</div></article></main>'
 page+='</body></html>'
 out=Path('docs/annotations/index.html');out.parent.mkdir(exist_ok=True);out.write_text(page)
