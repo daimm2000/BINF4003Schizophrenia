@@ -6,7 +6,7 @@ Search by term or identifier, select a node to read its definition, or switch be
 
 **[Explore 10 selected annotation examples →](https://daimm2000.github.io/BINF4003Schizophrenia/annotations/?v=e4b1f90)**
 
-Each example pairs a short published excerpt with both annotations and explains the extra detail the integrated taxonomy captured. We selected favorable examples for illustration. [All 216 observations and coding reasons](annotations/annotations.csv).
+Each example pairs a short published excerpt with both annotations and explains the extra detail the integrated taxonomy captured. We selected favorable examples for illustration. [All observations and coding reasons](annotations/annotations.csv).
 
 **[Explore eight few-shot examples for concept extraction](code/concept_extraction/)**
 
